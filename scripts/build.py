@@ -386,7 +386,9 @@ def main():
         big, sub = REGION_MAP[cc]
         n["bucket"] = {"big": big, "sub": sub, "cc": cc.lower()}
         buckets[cc.lower()].append(n)
-        buckets[sub].append(n)
+        # 欧洲 / 中东的 sub 与 big 同名，不能重复 append，否则订阅里每个节点出现两次
+        if sub != big:
+            buckets[sub].append(n)
         buckets[big].append(n)
     buckets["all"] = alive
 
@@ -415,7 +417,7 @@ def main():
             "level": level,
             "parent": parent,
             "count": len(nodes),
-            "alive_rate": round(len(nodes) / tested, 3) if tested else None,
+            "share": round(len(nodes) / len(alive), 3) if alive else None,
             "median_latency": round(statistics.median(lats)) if lats else None,
             "sub_yaml": f"subs/{bid}.yaml",
             "sub_txt": f"subs/{bid}.txt",
