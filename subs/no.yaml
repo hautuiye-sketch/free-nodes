@@ -1,0 +1,6 @@
+proxies:
+- name: NO - zhuhai.uk
+  type: http
+  server: 146.70.170.210
+  port: 9443
+  udp: true

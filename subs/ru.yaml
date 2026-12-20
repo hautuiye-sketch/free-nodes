@@ -20,18 +20,6 @@ proxies:
   reality-opts:
     public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
     short-id: 4a6efd81
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: xhttp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
 - name: RU VLESS-45 | free-nodes
   type: vless
   server: 5k7bjl.edge-assets.ru

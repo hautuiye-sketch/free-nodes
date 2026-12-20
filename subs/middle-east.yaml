@@ -23,26 +23,6 @@ proxies:
   reality-opts:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  type: vless
-  server: 109.66.98.59
-  port: 443
-  udp: true
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
-  network: tcp
-  tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  flow: xtls-rprx-vision
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  type: vless
-  server: 109.66.98.59
-  port: 443
-  udp: true
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
-  network: tcp
-  tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  flow: xtls-rprx-vision
 - name: 🇳🇱_荷兰
   type: vless
   server: 109.66.98.89
@@ -69,14 +49,14 @@ proxies:
   reality-opts:
     public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
     short-id: e4df9a46ae4246b7
-- name: '🇮🇱 以色列 | ISR #1'
+- name: 🇮🇱[www.v2nodes.com] ss-IL-1626...
   type: ss
   server: 79.176.255.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇮🇱 以色列 | ISR #1'
+- name: 🇮🇱[www.v2nodes.com] ss-IL-1626...
   type: ss
   server: 79.176.255.18
   port: 19999
@@ -123,32 +103,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇮🇷 伊朗 | IRN
-  type: vless
-  server: cache.loyalsmile.net
-  port: 2053
-  udp: true
-  uuid: ce7917cd-ec91-4839-9fc2-544d51d747ea
-  network: ws
-  tls: true
-  servername: cache.loyalsmile.net
-  ws-opts:
-    path: /cache
-    headers:
-      Host: cache.loyalsmile.net
-- name: 🇮🇷 伊朗 | IRN
-  type: vless
-  server: cache.loyalsmile.net
-  port: 2053
-  udp: true
-  uuid: ce7917cd-ec91-4839-9fc2-544d51d747ea
-  network: ws
-  tls: true
-  servername: cache.loyalsmile.net
-  ws-opts:
-    path: /cache
-    headers:
-      Host: cache.loyalsmile.net
 - name: 🇳🇱_荷兰 (2)
   type: vless
   server: 5d0319t.nl7.h1clayd.click

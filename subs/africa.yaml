@@ -27,23 +27,25 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-- name: '🇿🇦 南非 | ZAF #1'
-  type: vless
-  server: 102.209.116.7
-  port: 52014
+- name: 🇿🇦 南非 | ZAF
+  type: vmess
+  server: 217.217.207.6
+  port: 11371
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
   tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: '🇿🇦 南非 | ZAF #1'
-  type: vless
-  server: 102.209.116.7
-  port: 52014
+  servername: xmfhlpy.com
+- name: 🇿🇦 南非 | ZAF
+  type: vmess
+  server: 217.217.207.6
+  port: 11371
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
   tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
+  servername: xmfhlpy.com

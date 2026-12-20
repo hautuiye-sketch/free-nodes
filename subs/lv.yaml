@@ -1,12 +1,11 @@
 proxies:
-- name: 🇱🇻 拉脱维亚 | LVA
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
+- name: 🇮🇹[www.v2nodes.com] vless-IT-1...
+  type: vless
+  server: 94.183.234.245
+  port: 443
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
   network: tcp
   tls: true
-  servername: ''
+  servername: www.bing.com
+  flow: xtls-rprx-vision

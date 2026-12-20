@@ -1,0 +1,6 @@
+proxies:
+- name: ID - zhuhai.uk
+  type: socks5
+  server: 203.84.138.59
+  port: 62000
+  udp: true

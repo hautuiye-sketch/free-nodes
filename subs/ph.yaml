@@ -1,0 +1,12 @@
+proxies:
+- name: 🇵🇭 菲律宾 | PHL
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''

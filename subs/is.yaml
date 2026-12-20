@@ -1,4 +1,15 @@
 proxies:
+- name: 🇮🇸 冰岛 | ISL
+  type: vmess
+  server: 158.173.199.17
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
 - name: 🇮🇸[www.v2nodes.com] ss-IS-1625...
   type: ss
   server: 158.173.199.9

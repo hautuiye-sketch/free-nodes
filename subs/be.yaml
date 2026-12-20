@@ -1,31 +1,7 @@
 proxies:
-- name: 🇧🇪 比利时 | BEL
-  type: vmess
-  server: 82.152.192.201
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: 🇧🇪_比利时 (3)
+- name: 🇧🇪_比利时 (5)
   type: vless
-  server: 82.152.192.192
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇧🇪_比利时 (4)
-  type: vless
-  server: 82.152.192.216
+  server: 82.152.192.208
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -38,7 +14,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇧🇪 比利时 | BEL
   type: vmess
-  server: 82.152.192.108
+  server: 82.152.192.223
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -60,9 +36,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇧🇪_比利时 (5)
+- name: 🇧🇪_比利时 (3)
   type: vless
-  server: 82.152.192.208
+  server: 82.152.192.192
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -86,25 +62,16 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇧🇪 比利时 | BEL
-  type: vmess
-  server: 82.152.192.207
-  port: 11371
+- name: 🇧🇪_比利时 (4)
+  type: vless
+  server: 82.152.192.216
+  port: 52014
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
-  servername: ''
-- name: 🇧🇪 比利时 | BEL
-  type: vmess
-  server: 82.152.192.191
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
