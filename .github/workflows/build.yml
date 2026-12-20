@@ -36,3 +36,12 @@ jobs:
             git commit -m "chore: rebuild $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
+      - name: Trigger site rebuild
+        env:
+          CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$CF_DEPLOY_HOOK" ]; then
+            curl -fsS -X POST "$CF_DEPLOY_HOOK" -H "Content-Type: application/json" -d '{}'
+          else
+            echo "CF_DEPLOY_HOOK 未配置，跳过"
+          fi
