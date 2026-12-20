@@ -11,51 +11,6 @@ proxies:
   reality-opts:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
-- name: 🇳🇱_荷兰 (10)
-  type: vless
-  server: 109.66.98.46
-  port: 443
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  tls: true
-  servername: 15b171g.nl7.h1clayd.click
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-- name: 🇳🇱_荷兰
-  type: vless
-  server: 109.66.98.89
-  port: 443
-  udp: true
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  network: tcp
-  tls: true
-  servername: f0d6a8t.fi11.hopnode.icu
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-- name: 🇳🇱_荷兰
-  type: vless
-  server: 109.66.98.89
-  port: 443
-  udp: true
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  network: tcp
-  tls: true
-  servername: f0d6a8t.fi11.hopnode.icu
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-- name: 🇮🇱[www.v2nodes.com] ss-IL-1626...
-  type: ss
-  server: 79.176.255.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇱[www.v2nodes.com] ss-IL-1626...
   type: ss
   server: 79.176.255.18
@@ -70,13 +25,19 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇱[www.v2nodes.com] ss-IL-1625...
-  type: ss
-  server: 79.176.255.9
-  port: 19999
+- name: 🇳🇱_荷兰
+  type: vless
+  server: 109.66.98.89
+  port: 443
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
+  network: tcp
+  tls: true
+  servername: f0d6a8t.fi11.hopnode.icu
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   type: vless
   server: 95.174.68.188
@@ -90,43 +51,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪[www.v2nodes.com] vless-AE-1...
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  udp: true
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  tls: false
-  servername: 95.174.68.188
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇳🇱_荷兰 (2)
-  type: vless
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- name: 🇳🇱_荷兰 (2)
-  type: vless
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
 - name: 🇳🇱_荷兰 (11)
   type: vless
   server: 15b171g.nl7.h1clayd.click
@@ -139,15 +63,15 @@ proxies:
   reality-opts:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
-- name: 🇳🇱_荷兰 (11)
+- name: 🇳🇱_荷兰 (2)
   type: vless
-  server: 15b171g.nl7.h1clayd.click
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
+  network: tcp
   tls: true
-  servername: 15b171g.nl7.h1clayd.click
+  servername: 5d0319t.nl7.h1clayd.click
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f

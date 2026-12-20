@@ -1,22 +1,4 @@
 proxies:
-- name: 🇳🇿 新西兰 | NZL
-  type: vmess
-  server: 151.241.36.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: 🇳🇿_新西兰
-  type: ss
-  server: 151.241.36.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇿[www.v2nodes.com] ss-NZ-1626...
   type: ss
   server: 151.241.36.9
@@ -37,3 +19,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇿 新西兰 | NZL
+  type: vmess
+  server: 151.241.36.6
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: 🇳🇿_新西兰
+  type: ss
+  server: 151.241.36.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

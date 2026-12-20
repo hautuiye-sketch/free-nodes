@@ -1,4 +1,12 @@
 proxies:
+- name: 🇫🇮_芬兰
+  type: trojan
+  server: 31.76.102.62
+  port: 443
+  udp: true
+  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
+  sni: static.anmbl.com
+  skip-cert-verify: true
 - name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
   type: ss
   server: 213.176.92.148
@@ -13,14 +21,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮_芬兰
-  type: trojan
-  server: 31.76.102.62
-  port: 443
-  udp: true
-  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
-  sni: static.anmbl.com
-  skip-cert-verify: true
 - name: 未知 VLESS-34 | free-nodes
   type: vless
   server: fin1.nfnpx.online

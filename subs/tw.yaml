@@ -13,6 +13,19 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TW TROJAN-29 | free-nodes
+  type: trojan
+  server: zephyr-tw2.bpca2026.top
+  port: 443
+  udp: true
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: zephyr-tw2.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zephyr-tw2.bpca2026.top
 - name: 台湾1|@ripaojiedian
   type: trojan
   server: zhilegelian444.bpca2026.top

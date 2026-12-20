@@ -1,18 +1,4 @@
 proxies:
-- name: 🇿🇦[www.v2nodes.com] ss-ZA-1333...
-  type: ss
-  server: 102.133.165.160
-  port: 16233
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-- name: 🇿🇦[www.v2nodes.com] ss-ZA-1333...
-  type: ss
-  server: 102.133.165.160
-  port: 16233
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
 - name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   type: ss
   server: 102.37.156.224
@@ -20,24 +6,13 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+- name: 🇿🇦[www.v2nodes.com] ss-ZA-1333...
   type: ss
-  server: 102.37.156.224
-  port: 443
+  server: 102.133.165.160
+  port: 16233
   udp: true
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇿🇦 南非 | ZAF
-  type: vmess
-  server: 217.217.207.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
 - name: 🇿🇦 南非 | ZAF
   type: vmess
   server: 217.217.207.6

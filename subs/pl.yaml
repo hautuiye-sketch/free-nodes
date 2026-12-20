@@ -13,14 +13,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 未知 HY2-42 | free-nodes
-  type: hysteria2
-  server: pl-reserv.alderfield.apruxdomain.xyz
-  port: 443
-  udp: true
-  password: ''
-  sni: pl-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
 - name: 未知 VLESS-44 | free-nodes
   type: vless
   server: media-pl2.starmy.store
@@ -34,6 +26,14 @@ proxies:
   reality-opts:
     public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
     short-id: c47eebaddf019503
+- name: 未知 HY2-42 | free-nodes
+  type: hysteria2
+  server: pl-reserv.alderfield.apruxdomain.xyz
+  port: 443
+  udp: true
+  password: ''
+  sni: pl-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
 - name: 🇳🇱[www.v2nodes.com] vless-NL-1...
   type: vless
   server: 212.2.39.52

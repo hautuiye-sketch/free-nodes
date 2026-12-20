@@ -6,13 +6,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦[www.v2nodes.com] ss-UA-1625...
-  type: ss
-  server: 178.94.237.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 | UKR
   type: vmess
   server: 178.94.237.8
@@ -24,3 +17,10 @@ proxies:
   network: tcp
   tls: true
   servername: ''
+- name: 🇺🇦[www.v2nodes.com] ss-UA-1625...
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
