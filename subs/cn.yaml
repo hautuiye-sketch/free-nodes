@@ -1,0 +1,6 @@
+proxies:
+- name: HK - zhuhai.uk
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  udp: true

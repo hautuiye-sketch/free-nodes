@@ -1,26 +1,11 @@
 proxies:
-- name: 🇲🇽 墨西哥 | MEX
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
+- name: 🇲🇽MX_1|2.5MB/s
+  type: ss
+  server: 151.242.20.27
+  port: 19999
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇲🇽 墨西哥 | MEX
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇽MX_2|3.0MB/s
   type: ss
   server: 151.242.20.9
@@ -39,10 +24,25 @@ proxies:
   network: tcp
   tls: true
   servername: ''
-- name: 🇲🇽MX_1|2.5MB/s
-  type: ss
-  server: 151.242.20.27
-  port: 19999
+- name: 🇲🇽 墨西哥 | MEX
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: 🇲🇽 墨西哥 | MEX
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com

@@ -22,8 +22,10 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
+- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  type: ss
+  server: 115.161.136.145
+  port: 10099
   udp: true
+  cipher: chacha20-ietf-poly1305
+  password: '12242'

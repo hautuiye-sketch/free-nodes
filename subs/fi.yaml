@@ -1,13 +1,4 @@
 proxies:
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: 65.109.210.149
-  port: 8080
-  udp: true
-  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
-  network: http
-  tls: false
-  servername: ''
 - name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
   type: ss
   server: 213.176.92.148
@@ -46,24 +37,3 @@ proxies:
   reality-opts:
     public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
     short-id: c47eebaddf019503
-- name: Telegram:@v2rayng3
-  type: hysteria2
-  server: 31.76.80.69
-  port: 443
-  udp: true
-  password: ''
-  sni: fiproxy1.lockdwn.com
-  skip-cert-verify: true
-- name: 芬兰+V2CROSS.COM
-  type: vless
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  network: tcp
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
