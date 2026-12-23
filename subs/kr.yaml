@@ -9,26 +9,6 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   flow: xtls-rprx-vision
-- name: 日期：12-19
-  type: vless
-  server: 123.111.169.70
-  port: 443
-  udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  network: ws
-  tls: true
-  servername: cj1-e06.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: cj1-e06.pages.dev
-- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   type: vless
   server: 152.69.226.63
@@ -42,3 +22,8 @@ proxies:
     path: /
     headers:
       Host: ''
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  udp: true

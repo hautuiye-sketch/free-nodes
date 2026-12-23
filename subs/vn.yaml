@@ -15,3 +15,20 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: VN - zhuhai.uk
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  udp: true
+- name: 🇻🇳 越南 | VNM
+  type: vless
+  server: 103.162.14.250
+  port: 25272
+  udp: true
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
+  network: http
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+    short-id: f3a10622fe

@@ -1,18 +1,37 @@
 proxies:
-- name: 🇺🇸_美国 (85)
-  type: vless
-  server: 150.241.87.52
-  port: 443
+- name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  type: ss
+  server: 151.247.88.9
+  port: 19999
   udp: true
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 | SWE
+  type: vmess
+  server: 151.247.88.15
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
   tls: true
-  servername: pl.galacticworld.online
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-    short-id: ''
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  servername: ''
+- name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] vless- #2'
   type: vless
   server: 138.124.86.230
   port: 48115
@@ -21,6 +40,49 @@ proxies:
   network: grpc
   tls: true
   servername: 138-124-86-230.sslip.io
+- name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 | SWE 2
+  type: vmess
+  server: 45.159.13.15
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '🇸🇪 瑞典 | SWE #1'
+  type: vless
+  server: 151.247.88.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '@VPsave #1'
+  type: hysteria2
+  server: 48.102.166.185
+  port: 443
+  udp: true
+  password: ''
+  sni: ''
+  skip-cert-verify: true
 - name: 未知 VLESS-10 | free-nodes
   type: vless
   server: 177.3.209.36
@@ -34,120 +96,3 @@ proxies:
     path: /ws-direct-se3
     headers:
       Host: se3.mmgse.dynv6.net
-- name: 🇦🇪_阿拉伯联合酋长国
-  type: ss
-  server: 151.247.88.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 | SWE
-  type: vless
-  server: 151.247.88.88
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇦🇪_阿拉伯联合酋长国 (2)
-  type: vless
-  server: 151.247.88.25
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪SE_1|1.4MB/s
-  type: vless
-  server: 151.247.88.61
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision-udp443
-- name: 伊朗 V2CROSS.COM
-  type: vmess
-  server: 151.247.88.80
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 瑞典 | SWE 2
-  type: vmess
-  server: 151.247.88.35
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 瑞典 | SWE
-  type: vmess
-  server: 151.247.88.42
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: '🇸🇪 瑞典 | SWE #1'
-  type: ss
-  server: 151.247.88.81
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 英国+V2CROSS.COM
-  type: vless
-  server: c739cet.pl6.hopnode.icu
-  port: 443
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  network: tcp
-  tls: true
-  servername: c739cet.pl6.hopnode.icu
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
-    short-id: 4fe1be6dc5eb3a59

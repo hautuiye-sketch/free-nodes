@@ -1,21 +1,14 @@
 proxies:
-- name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
+- name: 未知 SS-06 | free-nodes
   type: ss
-  server: 57.131.27.21
-  port: 8388
-  udp: true
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇮🇹_意大利 (6)
-  type: ss
-  server: 202.50.253.36
+  server: 202.50.253.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹IT_6|1.9MB/s
+- name: 🇮🇹IT_4|3.6MB/s
   type: vless
-  server: 202.50.253.106
+  server: 202.50.253.52
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -23,177 +16,44 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision-udp443
-- name: '🇮🇹 意大利 | ITA #2'
-  type: ss
-  server: 202.50.253.9
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利
-  type: ss
-  server: 202.50.253.45
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (2)
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇮🇹 意大利 | ITA #5'
-  type: vless
-  server: 202.50.253.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: 🇮🇹 意大利 | ITA 6
-  type: vmess
-  server: 185.164.175.98
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇮🇹_意大利 (13)
-  type: vless
-  server: 45.147.250.39
-  port: 443
-  udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  network: ws
-  tls: true
-  servername: cj1-e06.pages.dev
-  ws-opts:
-    path: /?ed=2560fp=random
-    headers:
-      Host: cj1-e06.pages.dev
-- name: 🇺🇦_乌克兰 (7)
-  type: vless
-  server: 185.164.175.97
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇮🇹_意大利 (8)
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (9)
-  type: ss
-  server: 202.50.253.27
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (11)
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (12)
-  type: ss
-  server: 202.50.253.36
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (16)
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (14)
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1625... #1'
   type: ss
   server: 202.50.253.119
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (15)
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
   type: ss
-  server: 202.50.253.54
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇮🇹 意大利 | ITA #8'
-  type: ss
-  server: 202.50.253.29
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #7'
-  type: ss
-  server: 202.50.253.54
+  server: 202.50.253.36
   port: 2999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦_乌克兰 (9)
-  type: vless
-  server: 185.164.175.115
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇮🇹[www.v2nodes.com] ss-IT-1625...
-  type: ss
-  server: 202.50.253.108
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇮🇹 意大利 | ITA #1'
-  type: vless
-  server: 185.164.175.88
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: 🇮🇹_意大利 (5)
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
   type: ss
   server: 202.50.253.81
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹IT_7|1.1MB/s
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #4'
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹IT_1|1.6MB/s
   type: vmess
-  server: 202.50.253.6
+  server: 202.50.253.141
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -202,81 +62,62 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇮🇹 意大利 | ITA
-  type: vless
-  server: 202.50.253.43
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '🇮🇹 意大利 | ITA #3'
-  type: vless
-  server: 202.50.253.16
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: 🇮🇹 意大利 | ITA
+- name: 🇮🇹IT_2|3.0MB/s
   type: ss
-  server: 202.50.253.47
+  server: 202.50.253.137
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT - zhuhai.uk
-  type: vmess
-  server: 202.50.253.123
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: 🇮🇹_意大利 (4)
-  type: vless
-  server: 202.50.253.133
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇮🇹_意大利 (3)
+- name: 未知 SS-05 | free-nodes
   type: ss
-  server: 202.50.253.72
+  server: 202.50.253.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (10)
+- name: DE SS-48 | free-nodes
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE SS-52 | free-nodes
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹[www.v2nodes.com] ss-IT-1625...
+  type: ss
+  server: 202.50.253.101
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 未知 SS-04 | free-nodes
   type: ss
   server: 202.50.253.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹_意大利 (7)
+- name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
   type: ss
-  server: 202.50.253.99
-  port: 19999
+  server: 57.131.27.21
+  port: 8388
   udp: true
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: itzvpn@321
 - name: 🇮🇹[www.v2nodes.com] ss-IT-1597...
   type: ss
   server: 185.164.175.81
@@ -284,34 +125,17 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 | ITA 7
+- name: 🇮🇹[www.v2nodes.com] ss-IT-1619...
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹IT_3|2.2MB/s
   type: vmess
-  server: 202.50.253.42
+  server: 185.164.175.133
   port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇺🇦_乌克兰 (6)
-  type: vless
-  server: 185.164.175.34
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇮🇹 意大利 | ITA 4
-  type: vmess
-  server: 185.164.175.153
-  port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -321,8 +145,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇹 意大利 | ITA
   type: vmess
-  server: 185.164.175.89
-  port: 1270
+  server: 185.164.175.114
+  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -330,3 +154,15 @@ proxies:
   network: tcp
   tls: true
   servername: ''
+- name: DE VLESS-09 | free-nodes
+  type: vless
+  server: 3e043ex.de40.hopnode.icu
+  port: 443
+  udp: true
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  network: xhttp
+  tls: true
+  servername: 3e043ex.de40.hopnode.icu
+  reality-opts:
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: 8c69d2534718cd95

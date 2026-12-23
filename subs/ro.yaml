@@ -1,10 +1,10 @@
 proxies:
-- name: 🇬🇷[www.v2nodes.com] vless-GR-1...
+- name: 🇷🇴[www.v2nodes.com] vless-RO-1...
   type: vless
-  server: 85.90.197.220
+  server: 46.28.67.55
   port: 443
   udp: true
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
   network: tcp
   tls: true
   servername: www.cloudflare.com

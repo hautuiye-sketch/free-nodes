@@ -1,5 +1,5 @@
 proxies:
-- name: 🇳🇱_荷兰 (10)
+- name: 🇳🇱[www.v2nodes.com] vless-NL-1...
   type: vless
   server: 109.66.98.46
   port: 443
@@ -8,9 +8,6 @@ proxies:
   network: grpc
   tls: true
   servername: 15b171g.nl7.h1clayd.click
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
 - name: 🇮🇱[www.v2nodes.com] ss-IL-1626...
   type: ss
   server: 79.176.255.18
@@ -18,39 +15,35 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇱[www.v2nodes.com] ss-IL-1625...
+- name: '🏳[www.v2nodes.com] ss- #10'
   type: ss
   server: 79.176.255.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱_荷兰
+- name: 🇪🇸ES_1|1.0MB/s
   type: vless
-  server: 109.66.98.89
+  server: ec5a2bg.es2.hopnode.icu
   port: 443
   udp: true
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: grpc
   tls: true
-  servername: f0d6a8t.fi11.hopnode.icu
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-- name: 🇳🇱_荷兰 (11)
+  servername: ''
+- name: 🇳🇱 荷兰 | NLD
   type: vless
-  server: 15b171g.nl7.h1clayd.click
+  server: 717252g.nl8.h1clayd.click
   port: 443
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   network: grpc
   tls: true
-  servername: 15b171g.nl7.h1clayd.click
+  servername: 717252g.nl8.h1clayd.click
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-- name: 🇳🇱_荷兰 (2)
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+- name: 🇳🇱NL_7|1.5MB/s
   type: vless
   server: 5d0319t.nl7.h1clayd.click
   port: 443
@@ -59,6 +52,24 @@ proxies:
   network: tcp
   tls: true
   servername: 5d0319t.nl7.h1clayd.click
+- name: 以色列+V2CROSS.COM
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
+  tls: true
+  servername: 76574ct.nl8.h1clayd.click
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+- name: 🇳🇱NL_2|1.0MB/s
+  type: vless
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: grpc
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click

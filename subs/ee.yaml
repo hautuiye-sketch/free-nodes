@@ -1,25 +1,45 @@
 proxies:
-- name: 🇪🇪_爱沙尼亚
-  type: vless
-  server: 79.182.72.87
-  port: 443
+- name: 🇪🇪 爱沙尼亚 | EST
+  type: vmess
+  server: 158.173.197.8
+  port: 1270
   udp: true
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
   tls: true
-  servername: 0dbe20t.pl9.pellwick.top
-  reality-opts:
-    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
-    short-id: a0b179dd8354b7b2
-- name: 🇪🇪_爱沙尼亚 (2)
+  servername: xmfhlpy.com
+- name: 🇪🇪[www.v2nodes.com] ss-EE-1626...
+  type: ss
+  server: 158.173.197.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: EE - zhuhai.uk
+  type: http
+  server: 95.153.31.66
+  port: 9443
+  udp: true
+- name: 🇮🇱 以色列 | ISR
   type: vless
-  server: 79.182.72.116
+  server: daa92e0e9a3f276b529e6a07.excloud.fun
+  port: 25012
+  udp: true
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  network: grpc
+  tls: true
+  servername: daa92e0e9a3f276b529e6a07.excloud.fun
+- name: 🇵🇱 波兰 | POL
+  type: vless
+  server: 5852aax.pl7.fernpath.top
   port: 443
   udp: true
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  network: tcp
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  network: xhttp
   tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
+  servername: 5852aax.pl7.fernpath.top
   reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
