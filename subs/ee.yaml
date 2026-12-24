@@ -1,8 +1,0 @@
-proxies:
-- name: 🇪🇪[www.v2nodes.com] ss-EE-1626...
-  type: ss
-  server: 158.173.197.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
