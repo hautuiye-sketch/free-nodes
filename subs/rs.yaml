@@ -1,6 +1,0 @@
-proxies:
-- name: RS - zhuhai.uk
-  type: http
-  server: 146.70.221.18
-  port: 443
-  udp: true

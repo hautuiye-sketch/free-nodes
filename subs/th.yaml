@@ -1,11 +1,16 @@
 proxies:
 - name: TH - zhuhai.uk
   type: socks5
-  server: 45.201.36.125
-  port: 62000
+  server: 104.234.70.136
+  port: 42000
   udp: true
 - name: TH - zhuhai.uk 02
   type: socks5
-  server: 87.81.70.250
+  server: 87.84.49.206
+  port: 62000
+  udp: true
+- name: TH - zhuhai.uk 03
+  type: socks5
+  server: 103.14.164.202
   port: 42000
   udp: true

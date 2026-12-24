@@ -6,16 +6,3 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮FI_1|2.2MB/s
-  type: vless
-  server: moadab-bash-lashi.dunnexa.ir
-  port: 2096
-  udp: true
-  uuid: 76603821-674f-4381-9cac-6c1d69d01d76
-  network: ws
-  tls: true
-  servername: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir

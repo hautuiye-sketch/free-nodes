@@ -1,4 +1,14 @@
 proxies:
+- name: 🇱🇹[www.v2nodes.com] vless-LT-1...
+  type: vless
+  server: app.streamru19.net
+  port: 443
+  udp: true
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  network: tcp
+  tls: true
+  servername: app.streamru19.net
+  flow: xtls-rprx-vision
 - name: 未知 VLESS-20 | free-nodes
   type: vless
   server: 89.40.1.66

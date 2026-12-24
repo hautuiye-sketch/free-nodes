@@ -1,12 +1,14 @@
 proxies:
-- name: SE - zhuhai.uk
-  type: http
-  server: 77.221.136.60
-  port: 8443
-  udp: true
 - name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
   type: ss
   server: 138.199.55.243
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #15'
+  type: ss
+  server: 151.247.88.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -18,14 +20,7 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] vless- #2'
+- name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   type: vless
   server: 138.124.86.230
   port: 48115
@@ -34,6 +29,13 @@ proxies:
   network: grpc
   tls: true
   servername: 138-124-86-230.sslip.io
+- name: '🏳[www.v2nodes.com] ss- #16'
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   type: ss
   server: 151.247.88.63
@@ -41,45 +43,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 | SWE 2
-  type: vmess
-  server: 45.159.13.15
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 瑞典 | SWE
-  type: vmess
-  server: 151.247.88.15
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: '🇸🇪 瑞典 | SWE #1'
-  type: vless
-  server: 151.247.88.34
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
 - name: 未知 VLESS-10 | free-nodes
   type: vless
   server: 177.3.209.36
@@ -93,3 +56,15 @@ proxies:
     path: /ws-direct-se3
     headers:
       Host: se3.mmgse.dynv6.net
+- name: DE VLESS-09 | free-nodes
+  type: vless
+  server: 3e043ex.de40.hopnode.icu
+  port: 443
+  udp: true
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  network: xhttp
+  tls: true
+  servername: 3e043ex.de40.hopnode.icu
+  reality-opts:
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: 8c69d2534718cd95

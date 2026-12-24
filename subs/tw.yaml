@@ -20,8 +20,13 @@ proxies:
     path: /images
     headers:
       Host: zephyr-tw2.bpca2026.top
+- name: TW - zhuhai.uk 02
+  type: anytls
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
 - name: TW - zhuhai.uk
   type: anytls
-  server: rtifgjdr.df6h451rh.xin
+  server: er8u54dh.df6h451rh.xin
   port: 443
   udp: true

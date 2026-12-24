@@ -1,16 +1,4 @@
 proxies:
-- name: 🇻🇳 越南 | VNM
-  type: vless
-  server: 103.162.14.250
-  port: 25272
-  udp: true
-  uuid: f592a058-bfb6-447e-b849-fd169b65b301
-  network: http
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
-    short-id: f3a10622fe
 - name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
   type: ss
   server: 123.31.38.177
@@ -20,7 +8,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: VN - zhuhai.uk
   type: socks5
-  server: 103.184.113.236
+  server: 103.184.113.164
   port: 62000
   udp: true
 - name: 🇻🇳[www.v2nodes.com] vless-VN-1...

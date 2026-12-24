@@ -1,11 +1,4 @@
 proxies:
-- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇩[www.v2nodes.com] ss-MD-1626...
   type: ss
   server: 158.173.196.82
@@ -13,7 +6,14 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: AL - zhuhai.uk
+- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: AL - zhuhai.uk 02
   type: http
   server: 91.92.250.33
   port: 443
@@ -25,6 +25,11 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: AL - zhuhai.uk
+  type: http
+  server: 87.120.103.226
+  port: 443
+  udp: true
 - name: 未知 VLESS-02 | free-nodes
   type: vless
   server: 196.196.148.227
@@ -37,3 +42,29 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
+- name: 爱沙尼亚+V2CROSS.COM
+  type: vless
+  server: 196.196.148.187
+  port: 443
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: tcp
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+- name: 伊朗+V2CROSS.COM
+  type: vless
+  server: 176.12.79.55
+  port: 443
+  udp: true
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+  network: tcp
+  tls: true
+  servername: kz2.s812331.shop
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: a42edba9fd083572

@@ -1,14 +1,14 @@
 proxies:
-- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  type: vless
-  server: 47.80.19.173
-  port: 2053
+- name: KR - zhuhai.uk 02
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
   udp: true
-  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-  network: tcp
-  tls: true
-  servername: gateway.icloud.com
-  flow: xtls-rprx-vision
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  udp: true
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   type: vless
   server: 152.69.226.63
@@ -22,10 +22,3 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: '12242'

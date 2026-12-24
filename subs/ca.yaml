@@ -1,37 +1,31 @@
 proxies:
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: 162.159.128.248
-  port: 8443
+- name: 巴西圣保罗+CloudFlare节点
+  type: trojan
+  server: 188.114.96.3
+  port: 2096
   udp: true
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  password: vP%21XvZBNdw.e%2AddSgmH%21
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  skip-cert-verify: true
   network: ws
-  tls: true
-  servername: uk.safebridge.ir
   ws-opts:
-    path: /
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
     headers:
-      Host: uk.safebridge.ir
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+      Host: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
   type: ss
-  server: 178.93.212.18
+  server: 51.222.12.127
+  port: 445
+  udp: true
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  type: ss
+  server: 178.93.212.153
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 | CAN
-  type: vless
-  server: 178.93.212.214
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
   type: ss
   server: 178.93.212.27
@@ -39,7 +33,7 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+- name: '🏳[www.v2nodes.com] ss- #1'
   type: ss
   server: 178.93.212.117
   port: 19999
@@ -53,52 +47,13 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大2|@ripaojiedian
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇨🇦CA_1|1.1MB/s
-  type: vmess
-  server: 178.93.212.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
   type: ss
-  server: 178.93.212.36
+  server: 178.93.212.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🏳[www.v2nodes.com] ss-
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  udp: true
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: '🇨🇦 加拿大 | CAN #1'
-  type: vless
-  server: 178.93.212.169
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
 - name: '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
   type: vless
   server: 178.93.212.106
@@ -109,45 +64,13 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-- name: 🇨🇦 加拿大3|@ripaojiedian
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: '🇨🇦 加拿大 | CAN #2'
-  type: vless
-  server: 178.93.212.178
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: 加拿大|@ripaojiedian
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
   type: ss
-  server: 178.93.212.144
+  server: 178.93.212.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 | CAN 3
-  type: vmess
-  server: 178.93.212.206
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
   type: ss
   server: 178.93.212.198
@@ -155,14 +78,7 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  udp: true
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
+- name: 🏳[www.v2nodes.com] ss-
   type: ss
   server: 178.93.212.63
   port: 19999
