@@ -1,0 +1,15 @@
+proxies:
+- name: 🇮🇸[www.v2nodes.com] ss-IS-1625...
+  type: ss
+  server: 158.173.199.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇮🇸[www.v2nodes.com] ss-IS-1625... #1'
+  type: ss
+  server: 45.133.192.254
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

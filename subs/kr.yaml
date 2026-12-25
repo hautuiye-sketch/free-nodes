@@ -1,0 +1,53 @@
+proxies:
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  udp: true
+- name: 🇰🇷 韩国 | KOR
+  type: hysteria2
+  server: 52.79.200.27
+  port: 443
+  udp: true
+  password: ''
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: KR - zhuhai.uk 02
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  udp: true
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  tls: false
+  servername: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: DE VLESS-09 | free-nodes
+  type: vless
+  server: 3e043ex.de40.hopnode.icu
+  port: 443
+  udp: true
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  network: xhttp
+  tls: true
+  servername: 3e043ex.de40.hopnode.icu
+  reality-opts:
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: 8c69d2534718cd95
+- name: '🇵🇱 波兰 | POL #2'
+  type: vless
+  server: 5852aax.pl7.fernpath.top
+  port: 443
+  udp: true
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  network: tcp
+  tls: true
+  servername: 5852aax.pl7.fernpath.top

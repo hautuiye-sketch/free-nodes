@@ -1,0 +1,172 @@
+proxies:
+- name: '🇩🇪 德国 | DEU #3'
+  type: vless
+  server: 162.159.153.209
+  port: 443
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: xx.jimobenpao.com
+- name: 巴西圣保罗+CloudFlare节点
+  type: trojan
+  server: 188.114.96.3
+  port: 2096
+  udp: true
+  password: vP%21XvZBNdw.e%2AddSgmH%21
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+    headers:
+      Host: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+- name: 🇺🇸 美国 | USA
+  type: vless
+  server: 173.245.49.24
+  port: 443
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇺🇸 美国 | USA
+  type: vless
+  server: 162.159.237.72
+  port: 443
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
+  type: vless
+  server: 178.93.212.106
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  type: ss
+  server: 178.93.212.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  type: ss
+  server: 178.93.212.153
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #2'
+  type: ss
+  server: 178.93.212.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  type: ss
+  server: 178.93.212.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
+  type: ss
+  server: 178.93.212.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
+  type: ss
+  server: 178.93.212.63
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  udp: true
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: '🇨🇦 加拿大 | CAN #1'
+  type: ss
+  server: 178.93.212.144
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: www.musinsa.com
+  port: 443
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: '🇩🇪 德国 | DEU #13'
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  udp: true
+  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  network: ws
+  tls: true
+  servername: djdjdj-7wo.pages.dev
+  ws-opts:
+    path: /?ed=2560fp=firefox
+    headers:
+      Host: djdjdj-7wo.pages.dev
+- name: 🇩🇪 德国 | DEU 5
+  type: trojan
+  server: saas.sin.fan
+  port: 443
+  udp: true
+  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  sni: djdjdj-7wo.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: djdjdj-7wo.pages.dev

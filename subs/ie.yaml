@@ -1,0 +1,15 @@
+proxies:
+- name: 🇩🇪 德国 | DEU
+  type: ss
+  server: 34.244.181.74
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: vVa973vgk9WS+wcjL7DujT0DBtTelUl6hUJLjX3Noe8=
+- name: 🇩🇪 德国 | DEU
+  type: ss
+  server: 34.242.86.74
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs=

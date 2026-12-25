@@ -1,0 +1,36 @@
+proxies:
+- name: 🇱🇹 立陶宛 | LTU
+  type: vless
+  server: 84.32.215.27
+  port: 443
+  udp: true
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  network: tcp
+  tls: true
+  servername: lt.bvps.cloud
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
+    short-id: 8cb4b6e9719e
+- name: 未知 VLESS-20 | free-nodes
+  type: vless
+  server: 89.40.1.66
+  port: 443
+  udp: true
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  network: grpc
+  tls: true
+  servername: 4f008dg.pl9.nodegate.club
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+- name: 🇱🇹[www.v2nodes.com] vless-LT-1...
+  type: vless
+  server: app.streamru19.net
+  port: 443
+  udp: true
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  network: tcp
+  tls: true
+  servername: app.streamru19.net
+  flow: xtls-rprx-vision

@@ -1,0 +1,27 @@
+proxies:
+- name: 台湾1|@ripaojiedian
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+- name: TW TROJAN-29 | free-nodes
+  type: trojan
+  server: zephyr-tw2.bpca2026.top
+  port: 443
+  udp: true
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: zephyr-tw2.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zephyr-tw2.bpca2026.top
+- name: TW - zhuhai.uk
+  type: anytls
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  udp: true

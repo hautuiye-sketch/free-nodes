@@ -1,0 +1,11 @@
+proxies:
+- name: 🇹🇷[www.v2nodes.com] vless-TR-1...
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  network: tcp
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  flow: xtls-rprx-vision

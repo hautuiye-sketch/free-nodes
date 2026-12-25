@@ -1,0 +1,34 @@
+proxies:
+- name: Telegram:@v2rayng3
+  type: hysteria2
+  server: 31.76.80.69
+  port: 443
+  udp: true
+  password: ''
+  sni: fiproxy1.lockdwn.com
+  skip-cert-verify: true
+- name: 未知 VLESS-34 | free-nodes
+  type: vless
+  server: fin1.nfnpx.online
+  port: 443
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  network: tcp
+  tls: true
+  servername: fin1.nfnpx.online
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+- name: 未知 VLESS-32 | free-nodes
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  network: tcp
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
