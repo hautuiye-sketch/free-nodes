@@ -1,7 +1,14 @@
 proxies:
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
   type: ss
-  server: 149.88.106.74
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  type: ss
+  server: 149.88.107.74
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -13,22 +20,13 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   type: ss
-  server: 158.173.142.9
+  server: 149.88.106.74
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] vless- #3'
-  type: vless
-  server: 163.128.99.186
-  port: 443
-  udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  network: tcp
-  tls: false
-  servername: ''
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   type: vless
   server: 149.88.106.72
@@ -38,18 +36,19 @@ proxies:
   network: tcp
   tls: false
   servername: ''
-- name: 🇸🇬 新加坡 | SGP
-  type: hysteria2
-  server: 13.229.94.83
+- name: '🏳[www.v2nodes.com] vless- #3'
+  type: vless
+  server: 163.128.99.186
   port: 443
   udp: true
-  password: ''
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: SG - zhuhai.uk 02
-  type: http
-  server: 38.55.192.122
-  port: 443
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  network: tcp
+  tls: false
+  servername: ''
+- name: SG - zhuhai.uk
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
   udp: true
 - name: 🇲🇾[www.v2nodes.com] ss-MY-1625...
   type: ss
@@ -66,34 +65,6 @@ proxies:
   password: 5931134d1cde66bf83a54acdfebe7ab2
   sni: ''
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 | SGP
-  type: ss
-  server: 13.229.94.83
-  port: 8443
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  udp: true
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  type: vless
-  server: 5.34.177.164
-  port: 443
-  udp: true
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  network: tcp
-  tls: false
-  servername: ''
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '@OutlineReleasedKey #3'
   type: hysteria2
   server: 66.90.116.144
@@ -112,18 +83,23 @@ proxies:
   tls: true
   servername: www.apple.com
   flow: xtls-rprx-vision
-- name: TH - zhuhai.uk 12
-  type: vless
-  server: 119.59.98.52
+- name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
+  type: ss
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 168.222.8.119
+  port: 42000
+  udp: true
+- name: SG - zhuhai.uk 02
+  type: http
+  server: 154.26.138.248
   port: 443
   udp: true
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  network: tcp
-  tls: true
-  servername: ''
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-    short-id: a6d88500078b6e0e
 - name: 🇻🇳[www.v2nodes.com] vless-VN-1...
   type: vless
   server: 150.95.109.109
@@ -133,15 +109,12 @@ proxies:
   network: tcp
   tls: false
   servername: ''
-- name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  type: ss
-  server: 123.31.38.177
-  port: 19999
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  type: vless
+  server: 5.34.177.164
+  port: 443
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: VN - zhuhai.uk
-  type: socks5
-  server: 221.133.22.195
-  port: 62000
-  udp: true
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  network: tcp
+  tls: false
+  servername: ''

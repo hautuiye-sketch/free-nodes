@@ -6,6 +6,11 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+- name: HK - zhuhai.uk
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  udp: true
 - name: '🏳[www.v2nodes.com] ss- #7'
   type: ss
   server: 151.247.44.9
@@ -13,14 +18,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国+V2CROSS.COM
-  type: hysteria2
-  server: 204.115.18.151
-  port: 8443
-  udp: true
-  password: ''
-  sni: hk01.static-s3.org
-  skip-cert-verify: true
 - name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   type: ss
   server: 38.207.142.92
@@ -46,14 +43,6 @@ proxies:
   password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
   sni: www.biliimg.com
   skip-cert-verify: true
-- name: 🇦🇺[www.v2nodes.com] trojan-AU-...
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1
-  sni: www.biliimg.com
-  skip-cert-verify: true
 - name: 🇦🇪[www.v2nodes.com] trojan-AE-...
   type: trojan
   server: 152.175.12.244
@@ -62,44 +51,12 @@ proxies:
   password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   sni: www.biliimg.com
   skip-cert-verify: true
-- name: 🇿🇦[www.v2nodes.com] trojan-ZA-...
+- name: 🇪🇸[www.v2nodes.com] trojan-ES-...
   type: trojan
   server: 152.175.12.244
   port: 55619
   udp: true
-  password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇺🇦[www.v2nodes.com] trojan-UA-...
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇹🇷[www.v2nodes.com] trojan-TR-...
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇮🇹[www.v2nodes.com] trojan-IT-...
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇸🇪[www.v2nodes.com] trojan-SE-...
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
   sni: www.biliimg.com
   skip-cert-verify: true
 - name: 🇫🇷[www.v2nodes.com] trojan-FR-...
@@ -110,6 +67,30 @@ proxies:
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   sni: www.biliimg.com
   skip-cert-verify: true
+- name: 🇵🇱[www.v2nodes.com] trojan-PL-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇹🇷[www.v2nodes.com] trojan-TR-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - name: 🇬🇧[www.v2nodes.com] trojan-GB-...
   type: trojan
   server: 152.175.12.244
@@ -118,11 +99,35 @@ proxies:
   password: e2f2d48f-de70-4854-a877-61accde2ede8
   sni: www.biliimg.com
   skip-cert-verify: true
-- name: 🇪🇸[www.v2nodes.com] trojan-ES-...
+- name: 🇸🇪[www.v2nodes.com] trojan-SE-...
   type: trojan
   server: 152.175.12.244
   port: 55619
   udp: true
-  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇮🇹[www.v2nodes.com] trojan-IT-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇺🇦[www.v2nodes.com] trojan-UA-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇳🇴[www.v2nodes.com] trojan-NO-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
   sni: www.biliimg.com
   skip-cert-verify: true

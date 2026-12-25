@@ -6,16 +6,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: EE - zhuhai.uk
-  type: http
-  server: 95.153.32.2
-  port: 9443
-  udp: true
-- name: EE - zhuhai.uk 02
-  type: http
-  server: 95.153.32.2
-  port: 443
-  udp: true
 - name: 🇨🇭 瑞士 | CHE
   type: vless
   server: 79.182.72.14

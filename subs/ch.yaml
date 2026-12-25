@@ -1,46 +1,7 @@
 proxies:
-- name: GB - zhuhai.uk
-  type: vless
-  server: 194.147.173.117
-  port: 443
-  udp: true
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  network: ws
-  tls: true
-  servername: uk1.connectsuite.org
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
 - name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
   type: ss
   server: 178.94.213.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CH - zhuhai.uk
-  type: http
-  server: 169.150.197.247
-  port: 9443
-  udp: true
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
-  type: ss
-  server: 23.166.88.65
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #3'
-  type: ss
-  server: 79.127.184.75
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
-  type: ss
-  server: 186.190.215.60
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -59,13 +20,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
-  type: ss
-  server: 186.190.215.25
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #4'
   type: ss
   server: 23.166.88.63
@@ -73,9 +27,30 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
   type: ss
-  server: 186.190.215.177
+  server: 23.166.88.65
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
+  type: ss
+  server: 23.166.88.147
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #3'
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  type: ss
+  server: 186.190.215.60
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -87,9 +62,16 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
   type: ss
-  server: 23.166.88.147
+  server: 186.190.215.177
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  type: ss
+  server: 186.190.215.25
   port: 19999
   udp: true
   cipher: aes-256-gcm

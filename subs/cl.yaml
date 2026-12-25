@@ -1,0 +1,6 @@
+proxies:
+- name: CL - zhuhai.uk
+  type: http
+  server: 149.88.104.225
+  port: 9443
+  udp: true

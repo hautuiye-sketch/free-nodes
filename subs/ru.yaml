@@ -1,13 +1,4 @@
 proxies:
-- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
-  type: vless
-  server: 189.74.114.126
-  port: 443
-  udp: true
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  network: grpc
-  tls: true
-  servername: portal.noordeno.space
 - name: 未知 VLESS-22 | free-nodes
   type: vless
   server: 196.240.4.22
@@ -17,6 +8,15 @@ proxies:
   network: xhttp
   tls: true
   servername: 4c922a45.ferrin.uk
+- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  type: vless
+  server: 189.74.114.126
+  port: 443
+  udp: true
+  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+  network: grpc
+  tls: true
+  servername: portal.noordeno.space
 - name: 🇨🇿[www.v2nodes.com] vless-CZ-1...
   type: vless
   server: 189.74.118.19
@@ -26,6 +26,14 @@ proxies:
   network: grpc
   tls: true
   servername: api.visteno.site
+- name: '@meliproxyy'
+  type: hysteria2
+  server: 84.38.185.57
+  port: 443
+  udp: true
+  password: ''
+  sni: us3.lumacache.com
+  skip-cert-verify: true
 - name: FR VLESS-15 | free-nodes
   type: vless
   server: 46.8.220.11
@@ -38,14 +46,6 @@ proxies:
   reality-opts:
     public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
     short-id: 4a6efd81
-- name: '@meliproxyy'
-  type: hysteria2
-  server: 84.38.185.57
-  port: 443
-  udp: true
-  password: ''
-  sni: us3.lumacache.com
-  skip-cert-verify: true
 - name: 🇩🇪 德国 | DEU
   type: vless
   server: r8.pythonmakemigreat.wiki

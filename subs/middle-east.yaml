@@ -8,13 +8,6 @@ proxies:
   network: grpc
   tls: true
   servername: 15b171g.nl7.h1clayd.click
-- name: 🇮🇱[www.v2nodes.com] ss-IL-1625...
-  type: ss
-  server: 79.176.255.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇱[www.v2nodes.com] ss-IL-1626...
   type: ss
   server: 79.176.255.18
@@ -22,19 +15,13 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  type: vless
-  server: 84.235.244.108
-  port: 22573
+- name: 🇮🇱[www.v2nodes.com] ss-IL-1625...
+  type: ss
+  server: 79.176.255.9
+  port: 19999
   udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  tls: false
-  servername: uae.unixzone.us
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   type: vless
   server: 95.174.68.188
@@ -48,25 +35,3 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: tcp
-  tls: true
-  servername: c3c488t.de27.hopnode.icu
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-- name: 🇹🇷[www.v2nodes.com] vless-TR-1...
-  type: vless
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  network: tcp
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  flow: xtls-rprx-vision

@@ -1,22 +1,4 @@
 proxies:
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  udp: true
-- name: 🇰🇷 韩国 | KOR
-  type: hysteria2
-  server: 52.79.200.27
-  port: 443
-  udp: true
-  password: ''
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: KR - zhuhai.uk 02
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-  udp: true
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   type: vless
   server: 152.69.226.63
