@@ -1,23 +1,10 @@
 proxies:
-- name: 请加电报群防止失联
+- name: 日本3|@ripaojiedian
   type: vless
-  server: 43.170.8.95
+  server: 139.162.91.182
   port: 443
   udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 日本1|@ripaojiedian
-  type: vless
-  server: 45.76.100.165
-  port: 443
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
   network: ws
   tls: true
   servername: itunes.apple.com
@@ -25,26 +12,6 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: 日本2|@ripaojiedian
-  type: vless
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
-  type: ss
-  server: 8.211.174.60
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
 - name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
   type: ss
   server: 8.216.17.52
@@ -52,16 +19,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   type: ss
-  server: 8.216.9.42
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
-  type: ss
-  server: 8.216.6.19
+  server: 8.216.18.189
   port: 5555
   udp: true
   cipher: aes-256-gcm
@@ -73,33 +33,19 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+- name: '🏳[www.v2nodes.com] ss- #20'
   type: ss
-  server: 47.74.17.125
+  server: 8.216.6.223
   port: 5555
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
-  type: ss
-  server: 8.216.7.10
-  port: 6666
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 日本3|@ripaojiedian
+- name: 日本1|@ripaojiedian
   type: vless
-  server: 139.162.91.182
+  server: 45.76.100.165
   port: 443
   udp: true
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   network: ws
   tls: true
   servername: itunes.apple.com
@@ -114,16 +60,16 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
   type: ss
-  server: 8.216.18.189
+  server: 8.216.15.30
   port: 5555
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
   type: ss
-  server: 8.216.15.30
+  server: 8.216.6.19
   port: 5555
   udp: true
   cipher: aes-256-gcm
@@ -135,16 +81,30 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🏳[www.v2nodes.com] ss- #20'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
   type: ss
-  server: 8.216.6.223
+  server: 47.74.17.125
   port: 5555
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
   type: ss
-  server: 8.216.9.217
+  server: 8.216.7.10
+  port: 6666
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
+  type: ss
+  server: 8.216.17.189
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  type: ss
+  server: 8.216.9.42
   port: 5555
   udp: true
   cipher: aes-256-gcm
@@ -156,30 +116,42 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🏳[www.v2nodes.com] ss- #21'
+- name: 日本2|@ripaojiedian
+  type: vless
+  server: 139.162.91.137
+  port: 443
+  udp: true
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: 请加电报群防止失联
+  type: vless
+  server: 43.170.8.95
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
   type: ss
-  server: 8.209.249.190
+  server: 8.211.174.60
   port: 5555
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🏳[www.v2nodes.com] ss- #22'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
   type: ss
-  server: 8.209.221.90
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
-  type: ss
-  server: 8.216.17.189
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  type: ss
-  server: 8.216.9.151
+  server: 8.216.16.102
   port: 5555
   udp: true
   cipher: aes-256-gcm
@@ -198,13 +170,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
 - name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   type: ss
   server: 8.216.18.167
@@ -212,13 +177,48 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: JP - zhuhai.uk
-  type: socks5
-  server: 103.248.150.238
-  port: 42000
+- name: '🏳[www.v2nodes.com] ss- #22'
+  type: ss
+  server: 8.209.221.90
+  port: 5555
   udp: true
+  cipher: aes-256-gcm
+  password: '123456'
 - name: JP - zhuhai.uk 02
   type: socks5
   server: 103.248.150.166
+  port: 42000
+  udp: true
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  type: ss
+  server: 8.216.9.151
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🏳[www.v2nodes.com] ss- #21'
+  type: ss
+  server: 8.209.249.190
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP - zhuhai.uk
+  type: socks5
+  server: 103.248.150.238
   port: 42000
   udp: true

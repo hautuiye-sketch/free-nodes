@@ -1,13 +1,4 @@
 proxies:
-- name: 未知 VLESS-22 | free-nodes
-  type: vless
-  server: 196.240.4.22
-  port: 443
-  udp: true
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  network: xhttp
-  tls: true
-  servername: 4c922a45.ferrin.uk
 - name: 🇨🇿[www.v2nodes.com] vless-CZ-1...
   type: vless
   server: 189.74.118.19
@@ -17,42 +8,6 @@ proxies:
   network: grpc
   tls: true
   servername: api.visteno.site
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: xhttp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: xhttp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: xhttp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
 - name: FR VLESS-15 | free-nodes
   type: vless
   server: 46.8.220.11
@@ -74,3 +29,39 @@ proxies:
   network: xhttp
   tls: true
   servername: 5k7bjl.edge-assets.ru
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: kx7.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: xhttp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: r8.pythonmakemigreat.wiki
+  port: 443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: xhttp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: r8.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: xhttp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''

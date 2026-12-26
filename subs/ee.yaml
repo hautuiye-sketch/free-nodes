@@ -8,15 +8,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 | EST
   type: vless
-  server: 132.243.65.220
-  port: 8443
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  network: xhttp
-  tls: true
-  servername: ee3.relayhub.icu
-- name: 🇪🇪 爱沙尼亚 | EST
-  type: vless
   server: 132.243.65.76
   port: 8443
   udp: true
@@ -24,6 +15,15 @@ proxies:
   network: xhttp
   tls: true
   servername: ee2.relaysurf.icu
+- name: 🇪🇪 爱沙尼亚 | EST
+  type: vless
+  server: 132.243.65.220
+  port: 8443
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  network: xhttp
+  tls: true
+  servername: ee3.relayhub.icu
 - name: 🇪🇪 爱沙尼亚 | EST
   type: vless
   server: 132.243.65.36

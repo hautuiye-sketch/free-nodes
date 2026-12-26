@@ -13,6 +13,11 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IL - zhuhai.uk
+  type: http
+  server: 62.90.77.30
+  port: 443
+  udp: true
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   type: vless
   server: 95.174.68.188
@@ -26,6 +31,15 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
+- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  network: tcp
+  tls: true
+  servername: c3c488t.de27.hopnode.icu
 - name: 🇩🇪 德国 | DEU
   type: vless
   server: ab9f61x.de27.hopnode.icu
@@ -38,27 +52,6 @@ proxies:
   reality-opts:
     public-key: dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s
     short-id: e7679b0c4e887974
-- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
-  type: vless
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: tcp
-  tls: true
-  servername: c3c488t.de27.hopnode.icu
-- name: 🇸🇪 瑞典 | SWE
-  type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  network: tcp
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
 - name: 🇵🇱 波兰 | POL
   type: vless
   server: 19636dx.pl15.hollins.pics
@@ -71,3 +64,15 @@ proxies:
   reality-opts:
     public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
     short-id: 466cbc3ae8aac71c
+- name: 🇸🇪 瑞典 | SWE
+  type: vless
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7

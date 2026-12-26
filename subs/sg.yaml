@@ -1,11 +1,4 @@
 proxies:
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 新加坡2|@ripaojiedian
   type: ss
   server: 91.124.168.9
@@ -13,9 +6,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #24'
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   type: ss
-  server: 158.173.142.9
+  server: 149.88.106.74
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -27,6 +20,49 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 新加坡3|@ripaojiedian
+  type: vless
+  server: 91.124.168.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: false
+  servername: ''
+- name: '🏳[www.v2nodes.com] ss- #24'
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SG - zhuhai.uk
+  type: http
+  server: 154.26.138.253
+  port: 443
+  udp: true
+- name: SG - zhuhai.uk 03
+  type: http
+  server: 154.26.139.7
+  port: 443
+  udp: true
 - name: 🇸🇬 新加坡|@ripaojiedian 2
   type: vmess
   server: 91.124.168.6
@@ -38,40 +74,9 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 新加坡3|@ripaojiedian
-  type: vless
-  server: 91.124.168.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: false
-  servername: ''
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: SG - zhuhai.uk 02
   type: http
-  server: 154.26.138.216
-  port: 443
-  udp: true
-- name: SG - zhuhai.uk
-  type: http
-  server: 154.26.138.248
+  server: 154.26.138.166
   port: 443
   udp: true
 - name: '@OutlineReleasedKey #3'

@@ -20,3 +20,8 @@ proxies:
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
+- name: TW - zhuhai.uk
+  type: http
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
+  udp: true
