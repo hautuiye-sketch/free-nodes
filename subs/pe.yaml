@@ -1,0 +1,6 @@
+proxies:
+- name: PE - zhuhai.uk
+  type: http
+  server: 95.173.223.78
+  port: 443
+  udp: true

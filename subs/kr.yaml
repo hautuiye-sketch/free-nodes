@@ -1,4 +1,9 @@
 proxies:
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  udp: true
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   type: vless
   server: 152.69.226.63
@@ -24,7 +29,7 @@ proxies:
   reality-opts:
     public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
     short-id: 8c69d2534718cd95
-- name: '🇵🇱 波兰 | POL #2'
+- name: '🇵🇱 波兰 | POL #1'
   type: vless
   server: 5852aax.pl7.fernpath.top
   port: 443

@@ -1,0 +1,10 @@
+proxies:
+- name: 🇦🇷[www.v2nodes.com] vless-AR-1...
+  type: vless
+  server: 89.40.166.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: false
+  servername: ''

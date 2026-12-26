@@ -1,0 +1,14 @@
+proxies:
+- name: 🇱🇻 拉脱维亚 | LVA
+  type: vless
+  server: 195.123.213.218
+  port: 443
+  udp: true
+  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
+    short-id: 3893b2c91ed5b2e3

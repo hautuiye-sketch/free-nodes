@@ -1,8 +1,17 @@
 proxies:
-- name: '🏳[www.v2nodes.com] ss- #1'
+- name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
   type: ss
   server: 152.53.1.57
   port: 8388
   udp: true
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇦🇹 奥地利 | AUT
+  type: vless
+  server: austria3.tofreedom.ru
+  port: 8443
+  udp: true
+  uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
+  network: xhttp
+  tls: true
+  servername: austria3.tofreedom.ru

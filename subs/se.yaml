@@ -1,14 +1,5 @@
 proxies:
-- name: 🇸🇪[www.v2nodes.com] vless-SE-1...
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  network: grpc
-  tls: true
-  servername: 138-124-86-230.sslip.io
-- name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+- name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
   type: ss
   server: 151.247.88.27
   port: 19999
@@ -22,11 +13,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SE - zhuhai.uk
-  type: http
-  server: 149.50.216.65
-  port: 443
-  udp: true
 - name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
   type: ss
   server: 151.247.88.9
@@ -34,7 +20,7 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #23'
+- name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   type: ss
   server: 151.247.88.63
   port: 19999
@@ -48,6 +34,15 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
 - name: 未知 VLESS-10 | free-nodes
   type: vless
   server: 177.3.209.36

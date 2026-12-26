@@ -1,0 +1,12 @@
+proxies:
+- name: 🇺🇸 美国 | USA
+  type: vmess
+  server: hs.tkgcloud.cn
+  port: 55590
+  udp: true
+  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  servername: hs.tkgcloud.cn

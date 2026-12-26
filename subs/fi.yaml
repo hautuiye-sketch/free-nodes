@@ -1,16 +1,24 @@
 proxies:
-- name: 芬兰+V2CROSS.COM
-  type: vless
-  server: 164.5.225.144
-  port: 443
+- name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  type: ss
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  network: xhttp
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: FR - zhuhai.uk 03
+  type: vless
+  server: 164.138.2.35
+  port: 8443
+  udp: true
+  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+  network: tcp
   tls: true
-  servername: ba59b8x.nl9.hopnode.icu
+  servername: ''
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: 6ba85179e30d4fc2
 - name: 未知 VLESS-32 | free-nodes
   type: vless
   server: 164.5.225.125
@@ -36,6 +44,19 @@ proxies:
   reality-opts:
     public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
     short-id: c47eebaddf019503
+- name: 🇹🇷 土耳其 | TUR
+  type: vless
+  server: 164.5.225.111
+  port: 443
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  network: tcp
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
 - name: 🇹🇷[www.v2nodes.com] vless-TR-1...
   type: vless
   server: 6eceedt.tr2.safetunn.shop

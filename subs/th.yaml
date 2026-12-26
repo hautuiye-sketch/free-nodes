@@ -1,6 +1,20 @@
 proxies:
+- name: TH_speednode_0150
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  udp: true
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
 - name: TH - zhuhai.uk
   type: socks5
-  server: 168.222.8.119
-  port: 42000
+  server: 87.84.49.206
+  port: 62000
+  udp: true
+- name: TH - zhuhai.uk 02
+  type: http
+  server: 103.22.182.254
+  port: 443
   udp: true

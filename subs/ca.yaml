@@ -1,5 +1,5 @@
 proxies:
-- name: '🇩🇪 德国 | DEU #3'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   type: vless
   server: 162.159.153.209
   port: 443
@@ -12,42 +12,27 @@ proxies:
     path: /fp=chrome
     headers:
       Host: xx.jimobenpao.com
-- name: 🇺🇸 美国 | USA
-  type: vless
-  server: 173.245.49.24
-  port: 443
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  type: ss
+  server: 178.93.212.153
+  port: 19999
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  tls: true
-  servername: xx.jimobenpao.com
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇺🇸 美国 | USA
-  type: vless
-  server: 162.159.237.72
-  port: 443
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #2'
+  type: ss
+  server: 178.93.212.18
+  port: 19999
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  tls: true
-  servername: xx.jimobenpao.com
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
-  type: vless
-  server: 178.93.212.106
-  port: 52014
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  type: ss
+  server: 178.93.212.63
+  port: 19999
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
   type: ss
   server: 178.93.212.36
@@ -56,6 +41,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  type: ss
+  server: 178.93.212.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #3'
   type: ss
   server: 178.93.212.198
   port: 19999
@@ -69,44 +61,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  type: ss
-  server: 178.93.212.153
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #2'
-  type: ss
-  server: 178.93.212.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  type: ss
-  server: 178.93.212.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   type: ss
   server: 178.93.212.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦 加拿大 | CAN #1'
-  type: ss
-  server: 178.93.212.144
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -118,29 +75,16 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
-- name: '🇩🇪 德国 | DEU #13'
+- name: 🇩🇪 德国 | DEU
   type: vless
-  server: saas.sin.fan
-  port: 443
+  server: bin.khirss.ir
+  port: 80
   udp: true
-  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  uuid: 0be2a8a5-4f28-4944-d196-799559e02469
   network: ws
-  tls: true
-  servername: djdjdj-7wo.pages.dev
+  tls: false
+  servername: clo.khirss.ir
   ws-opts:
-    path: /?ed=2560fp=firefox
+    path: /er=2048
     headers:
-      Host: djdjdj-7wo.pages.dev
-- name: 🇩🇪 德国 | DEU 5
-  type: trojan
-  server: saas.sin.fan
-  port: 443
-  udp: true
-  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  sni: djdjdj-7wo.pages.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: djdjdj-7wo.pages.dev
+      Host: clo.khirss.ir
