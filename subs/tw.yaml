@@ -1,27 +1,21 @@
 proxies:
-- name: TW TROJAN-29 | free-nodes
-  type: trojan
-  server: zephyr-tw2.bpca2026.top
+- name: 台湾|@ripaojiedian
+  type: vless
+  server: 130.94.36.68
   port: 443
   udp: true
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  sni: zephyr-tw2.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zephyr-tw2.bpca2026.top
-- name: 台湾1|@ripaojiedian
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  udp: true
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
 - name: TW - zhuhai.uk
   type: http
   server: tw4-cdn-route.couldflare-cdn.com
   port: 443
+  udp: true
+- name: TW - zhuhai.uk 02
+  type: http
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  port: 1443
   udp: true

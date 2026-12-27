@@ -1,9 +1,4 @@
 proxies:
-- name: PL - zhuhai.uk
-  type: http
-  server: 151.115.54.133
-  port: 443
-  udp: true
 - name: 🇵🇱[www.v2nodes.com] ss-PL-1626...
   type: ss
   server: 84.20.4.84
@@ -18,25 +13,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-- name: '🇳🇱 荷兰 | NLD #1'
-  type: vless
-  server: 212.2.34.190
-  port: 443
-  udp: true
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  network: tcp
-  tls: true
-  servername: 3f5607t.nl16.dunmore.icu
-  flow: xtls-rprx-vision
 - name: 未知 VLESS-44 | free-nodes
   type: vless
   server: media-pl2.starmy.store
@@ -50,6 +26,15 @@ proxies:
   reality-opts:
     public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
     short-id: c47eebaddf019503
+- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  type: vless
+  server: 212.2.39.52
+  port: 443
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  network: tcp
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
 - name: 🇵🇱[www.v2nodes.com] vless-PL-1...
   type: vless
   server: daa92e0e9a3f276b529e6a07.excloud.fun
@@ -59,6 +44,16 @@ proxies:
   network: grpc
   tls: true
   servername: daa92e0e9a3f276b529e6a07.excloud.fun
+- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  type: vless
+  server: 212.2.34.190
+  port: 443
+  udp: true
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  network: tcp
+  tls: true
+  servername: 3f5607t.nl16.dunmore.icu
+  flow: xtls-rprx-vision
 - name: 未知 HY2-42 | free-nodes
   type: hysteria2
   server: pl-reserv.alderfield.apruxdomain.xyz
@@ -67,3 +62,16 @@ proxies:
   password: ''
   sni: pl-reserv.alderfield.apruxdomain.xyz
   skip-cert-verify: true
+- name: NG - zhuhai.uk
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: tcp
+  tls: true
+  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3

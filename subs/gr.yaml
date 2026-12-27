@@ -1,0 +1,11 @@
+proxies:
+- name: 🇬🇷[www.v2nodes.com] vless-GR-1...
+  type: vless
+  server: 85.90.197.220
+  port: 443
+  udp: true
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision

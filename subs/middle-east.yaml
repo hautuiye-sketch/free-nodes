@@ -1,4 +1,29 @@
 proxies:
+- name: 以色列+V2CROSS.COM
+  type: vless
+  server: 109.66.98.63
+  port: 443
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: tcp
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+- name: 🇸🇪 瑞典 | SWE
+  type: vless
+  server: 109.66.98.61
+  port: 443
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
 - name: 🇮🇱[www.v2nodes.com] ss-IL-1625...
   type: ss
   server: 79.176.255.9
@@ -6,18 +31,13 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #17'
+- name: 🇮🇱[www.v2nodes.com] ss-IL-1626...
   type: ss
   server: 79.176.255.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IL - zhuhai.uk
-  type: http
-  server: 62.90.77.30
-  port: 443
-  udp: true
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   type: vless
   server: 95.174.68.188
@@ -31,15 +51,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
-  type: vless
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: tcp
-  tls: true
-  servername: c3c488t.de27.hopnode.icu
 - name: 🇩🇪 德国 | DEU
   type: vless
   server: ab9f61x.de27.hopnode.icu
@@ -52,27 +63,25 @@ proxies:
   reality-opts:
     public-key: dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s
     short-id: e7679b0c4e887974
-- name: 🇵🇱 波兰 | POL
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   type: vless
-  server: 19636dx.pl15.hollins.pics
+  server: c3c488t.de27.hopnode.icu
   port: 443
   udp: true
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
-  network: xhttp
-  tls: true
-  servername: 19636dx.pl15.hollins.pics
-  reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
-- name: 🇸🇪 瑞典 | SWE
-  type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   network: tcp
   tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
+  servername: c3c488t.de27.hopnode.icu
+- name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  udp: true
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  tls: false
+  servername: uae.unixzone.us
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us

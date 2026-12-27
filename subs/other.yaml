@@ -1,11 +1,4 @@
 proxies:
-- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇩[www.v2nodes.com] ss-MD-1626...
   type: ss
   server: 158.173.196.82
@@ -13,14 +6,26 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🏳[www.v2nodes.com] ss-
+- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: AL - zhuhai.uk
+  type: http
+  server: 87.120.103.226
+  port: 443
+  udp: true
+- name: 🇦🇱[www.v2nodes.com] ss-AL-1490...
   type: ss
   server: 130.49.189.158
   port: 43558
   udp: true
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 爱沙尼亚+V2CROSS.COM
+- name: 🇸🇪 瑞典 | SWE
   type: vless
   server: 196.196.148.227
   port: 443
@@ -32,7 +37,20 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-- name: 🇩🇪 德国 | DEU
+- name: MD - zhuhai.uk
+  type: vless
+  server: 195.20.19.203
+  port: 443
+  udp: true
+  uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
+  network: tcp
+  tls: true
+  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
+    short-id: 5b98ad2859b5669b
+- name: 爱沙尼亚+V2CROSS.COM
   type: vless
   server: 196.196.148.187
   port: 443
@@ -45,3 +63,34 @@ proxies:
   reality-opts:
     public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
     short-id: 217d9020b82aa769
+- name: 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  type: vless
+  server: 2.27.130.64
+  port: 443
+  udp: true
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  network: tcp
+  tls: false
+  servername: ''
+- name: DE VLESS-14 | free-nodes
+  type: vless
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+  network: tcp
+  tls: true
+  servername: storage.yandexcloud.net
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+- name: 🇩🇪DE_5|3.1MB/s
+  type: vless
+  server: 510c2143.wetaeach.ir
+  port: 443
+  udp: true
+  uuid: 53594aba-9128-4b89-b7c8-43f04dda950b
+  network: tcp
+  tls: true
+  servername: up.arvanpc.site

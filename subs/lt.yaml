@@ -11,3 +11,13 @@ proxies:
   reality-opts:
     public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
     short-id: 5a315c38f545398e
+- name: 🇱🇹[www.v2nodes.com] vless-LT-1...
+  type: vless
+  server: app.streamru19.net
+  port: 443
+  udp: true
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  network: tcp
+  tls: true
+  servername: app.streamru19.net
+  flow: xtls-rprx-vision

@@ -1,0 +1,10 @@
+proxies:
+- name: 🇮🇪[www.v2nodes.com] vless-IE-1...
+  type: vless
+  server: aws32-6220.ir-learn.com
+  port: 443
+  udp: true
+  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
+  network: tcp
+  tls: false
+  servername: ''

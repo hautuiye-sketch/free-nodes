@@ -1,14 +1,18 @@
 proxies:
-- name: '🇧🇷 巴西 | BRA #3'
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 | BRA
+- name: 🇧🇷 巴西 | BRA 9
   type: vmess
-  server: 151.244.213.26
+  server: 151.244.213.33
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '🇧🇷 巴西 | BRA #13'
+  type: vmess
+  server: 151.244.213.62
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -16,10 +20,64 @@ proxies:
   cipher: auto
   network: tcp
   tls: true
-  servername: ''
-- name: 🇧🇷 巴西 | BRA 7
+  servername: xmfhlpy.com
+- name: '🇧🇷 巴西 | BRA #7'
+  type: vless
+  server: 151.244.213.52
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: BR - zhuhai.uk
+  type: http
+  server: 134.65.17.77
+  port: 443
+  udp: true
+- name: '🇧🇷 巴西 | BRA #2'
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇧🇷 巴西 | BRA #4'
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇧🇷 巴西 | BRA #1'
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇧🇷 巴西 | BRA #12'
   type: vmess
-  server: 151.244.213.24
+  server: 151.244.213.60
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇧🇷BR_8|1.9MB/s
+  type: ss
+  server: 151.244.213.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 | ARE
+  type: vmess
+  server: 151.244.213.51
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -38,18 +96,27 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-- name: 🇧🇷 巴西 | BRA
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
+- name: '🇧🇷 巴西 | BRA #8'
+  type: vless
+  server: 151.244.213.7
+  port: 52014
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
-  servername: ''
-- name: 🇧🇷 巴西 | BRA
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: 🇧🇷BR_6|1.2MB/s
+  type: vless
+  server: 151.244.213.61
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision-udp443
+- name: 🇧🇷 巴西 | BRA 10
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -59,38 +126,37 @@ proxies:
   cipher: auto
   network: tcp
   tls: true
-  servername: ''
-- name: BR - zhuhai.uk 01
-  type: vless
-  server: 151.244.213.61
-  port: 52014
+  servername: xmfhlpy.com
+- name: 伊朗 V2CROSS.COM
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇧🇷 巴西 | BRA
+  type: vmess
+  server: 151.244.213.44
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
   tls: true
   servername: ''
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '🇧🇷 巴西 | BRA #2'
+- name: '🇧🇷 巴西 | BRA #3'
   type: ss
-  server: 151.244.213.45
+  server: 151.244.213.54
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇧🇷 巴西 | BRA #6'
-  type: vless
-  server: 151.244.213.43
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: 🇧🇷 巴西 | BRA 9
+- name: 🇧🇷 巴西 | BRA 11
   type: vmess
   server: 151.244.213.53
   port: 1270
@@ -101,20 +167,9 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇧🇷 巴西 | BRA 10
-  type: vmess
-  server: 151.244.213.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - name: 🇧🇷 巴西 | BRA
   type: vless
-  server: 151.244.213.52
+  server: 151.244.213.34
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -125,16 +180,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '🇧🇷 巴西 | BRA #1'
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 | BRA
+- name: '🇧🇷 巴西 | BRA #6'
   type: vless
-  server: 151.244.213.7
+  server: 151.244.213.43
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -142,46 +190,3 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '🇧🇷 巴西 | BRA #4'
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 | BRA 8
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇧🇷 巴西 | BRA
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: 🇧🇷 巴西 | BRA
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''

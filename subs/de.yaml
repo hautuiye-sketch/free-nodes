@@ -1,21 +1,45 @@
 proxies:
-- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: 46.28.65.25
+  port: 443
+  udp: true
+  uuid: ec1195e3-3dba-455b-b289-87c54b105c73
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pp79bTIQXSXzBRV2xisOMCq_XABcnbcJHPve3sPdHww
+    short-id: bcc73a37f53824d1
+- name: '🏳[www.v2nodes.com] ss- #4'
   type: ss
-  server: 64.204.147.81
+  server: 151.242.31.117
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇩🇪 德国 | DEU #2'
+- name: 德国|@ripaojiedian
   type: vless
-  server: 151.242.31.25
-  port: 52014
+  server: 46.28.69.209
+  port: 443
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: f129b529-b45c-4c42-887f-9c311e157b5d
   network: tcp
   tls: true
-  servername: cloudflare.com
+  servername: www.ubuntu.com
   flow: xtls-rprx-vision
+- name: '🇩🇪 德国 | DEU #3'
+  type: vmess
+  server: 64.204.147.161
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: 免费VPN：tt.vg/FJOE2Mm
   type: vless
   server: 31.76.127.59
@@ -29,18 +53,7 @@ proxies:
     path: /
     headers:
       Host: v9-eim.pages.dev
-- name: 🇩🇪 德国 | DEU 4
-  type: vmess
-  server: 64.204.147.161
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: '🇩🇪 德国 | DEU #3'
+- name: '🇩🇪 德国 | DEU #2'
   type: vless
   server: 64.204.147.25
   port: 52014
@@ -50,7 +63,21 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 | DEU 6
+- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  type: ss
+  server: 64.204.147.135
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  type: ss
+  server: 64.204.147.180
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 | DEU 5
   type: vmess
   server: 64.204.147.53
   port: 1270
@@ -61,25 +88,24 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
+- name: 🇩🇪DE_13|2.4MB/s
   type: ss
-  server: 95.177.109.35
+  server: 64.204.147.90
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: DE HY2-43 | free-nodes
-  type: hysteria2
-  server: 177.3.221.167
-  port: 443
+- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
+  type: ss
+  server: 64.204.147.81
+  port: 19999
   udp: true
-  password: ''
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 7
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 | DEU 4
   type: vmess
-  server: 64.204.147.69
-  port: 11371
+  server: 64.204.147.251
+  port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,27 +113,7 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: FR VLESS-03 | free-nodes
-  type: vless
-  server: 104.224.47.81
-  port: 443
-  udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  network: tcp
-  tls: true
-  servername: crops-video.download
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  type: ss
-  server: 64.204.147.135
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 8
+- name: 🇩🇪 德国 | DEU 7
   type: vmess
   server: 64.204.147.89
   port: 1270
@@ -118,15 +124,47 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 | FRA
+- name: 🇩🇪DE_12|1.9MB/s
   type: vless
-  server: 193.148.253.228
-  port: 443
+  server: 151.242.31.25
+  port: 52014
   udp: true
-  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
-  network: xhttp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
   tls: true
-  servername: mama7a.baklajann.ru
+  servername: cloudflare.com
+  flow: xtls-rprx-vision-udp443
+- name: DE - zhuhai.uk 02
+  type: vless
+  server: 151.242.31.160
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 德国 | DEU 6
+  type: vmess
+  server: 64.204.147.69
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  type: ss
+  server: 152.233.20.235
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 停止更新，进群重新获取订阅
   type: vless
   server: 130.17.13.115
@@ -140,14 +178,59 @@ proxies:
     path: /ws?ip=130.17.13.115:443
     headers:
       Host: app-base-njw3ky.pages.dev
-- name: '🏳[www.v2nodes.com] ss- #6'
+- name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   type: ss
-  server: 64.204.147.180
+  server: 95.177.109.35
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: 185.235.137.80
+  port: 443
+  udp: true
+  uuid: 06a3a1e6-5ab7-425c-8e25-15a7845dc59a
+  network: tcp
+  tls: true
+  servername: de9.hagrid-connected.com
+  flow: xtls-rprx-vision
+- name: 🇩🇪 德国 | DEU
+  type: ss
+  server: 47.245.170.82
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE HY2-43 | free-nodes
+  type: hysteria2
+  server: 177.3.221.167
+  port: 443
+  udp: true
+  password: ''
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
+- name: 🇩🇪DE_6|2.1MB/s
+  type: vless
+  server: 37.120.188.7
+  port: 443
+  udp: true
+  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+  network: ws
+  tls: false
+  servername: 37.120.188.7
+  ws-opts:
+    path: /
+    headers:
+      Host: 37.120.188.7
+- name: 🇩🇪 德国 | DEU
+  type: ss
+  server: 8.211.31.20
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   type: trojan
   server: 159.69.25.32
   port: 2053
@@ -160,17 +243,43 @@ proxies:
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-- name: 🇩🇪 德国 | DEU 5
-  type: vmess
-  server: 64.204.147.251
-  port: 1270
+- name: 🇩🇪 德国 | DEU
+  type: ss
+  server: 3.79.185.165
+  port: 443
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: 169.40.37.229
+  port: 443
+  udp: true
+  uuid: 71200edc-e9b3-427c-bb41-e0fee2e09e99
   network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: d881bct.de2.tamberly.top
+  reality-opts:
+    public-key: FS3he8pg_DRM0PMS_9YZbiH3GWLPYLzQYVXmex3D-zA
+    short-id: 603bdde62cf6c62d
+- name: FR VLESS-03 | free-nodes
+  type: vless
+  server: 104.224.47.81
+  port: 443
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  network: tcp
+  tls: true
+  servername: crops-video.download
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: DE - zhuhai.uk
+  type: http
+  server: 64.31.39.228
+  port: 443
+  udp: true
 - name: 未知 VLESS-19 | free-nodes
   type: vless
   server: 153.56.231.249
@@ -195,37 +304,21 @@ proxies:
   reality-opts:
     public-key: Hbx0qgK7c4tZRCeMw5zSGIuDPUxuheA5wy2DF0uwEmc
     short-id: cb695ffa6f1d4924
-- name: 🇩🇪 德国 | DEU
+- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   type: vless
-  server: static1.berluno.ir
-  port: 1155
+  server: leviko-de2771.shopingggg.ir
+  port: 443
   udp: true
-  uuid: 276bc563-7acd-4199-9e0b-d19a5ab14ba9
+  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
   network: tcp
-  tls: true
-  servername: tgju.org
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-- name: 🇩🇪 德国 | DEU
-  type: vless
-  server: 83ba93671d.xorvia.ir
-  port: 2091
-  udp: true
-  uuid: 152a0c84-82e4-4013-87f0-9389077dcb70
-  network: http
   tls: false
   servername: ''
-- name: DE VLESS-14 | free-nodes
+- name: 🇩🇪DE_4|2.4MB/s
   type: vless
-  server: vde.b.qaz.it.com
-  port: 9543
+  server: vroute.noafra.ir
+  port: 80
   udp: true
-  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+  uuid: 333f362a-d02f-4edb-b4da-0341666c6763
   network: tcp
-  tls: true
-  servername: storage.yandexcloud.net
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
+  tls: false
+  servername: ''

@@ -1,4 +1,9 @@
 proxies:
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 168.222.8.119
+  port: 42000
+  udp: true
 - name: TH_speednode_0150
   type: vless
   server: 119.59.98.52
@@ -8,13 +13,3 @@ proxies:
   network: tcp
   tls: true
   servername: www.cloudflare.com
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 87.81.70.254
-  port: 42000
-  udp: true
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 102.129.139.224
-  port: 42000
-  udp: true

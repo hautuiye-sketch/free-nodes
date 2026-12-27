@@ -1,12 +1,16 @@
 proxies:
-- name: 🇺🇸 美国 | USA
+- name: CN - zhuhai.uk
   type: vmess
-  server: hs.tkgcloud.cn
-  port: 55590
+  server: 120.48.133.162
+  port: 10086
   udp: true
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
   alterId: 0
   cipher: auto
-  network: tcp
+  network: ws
   tls: false
-  servername: hs.tkgcloud.cn
+  servername: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
