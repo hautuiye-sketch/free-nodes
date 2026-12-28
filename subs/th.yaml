@@ -8,8 +8,13 @@ proxies:
   network: tcp
   tls: true
   servername: www.cloudflare.com
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 131.143.142.68
+  port: 62000
+  udp: true
 - name: TH - zhuhai.uk
   type: socks5
-  server: 151.246.108.69
+  server: 103.14.164.30
   port: 42000
   udp: true

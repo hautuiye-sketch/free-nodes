@@ -1,15 +1,4 @@
 proxies:
-- name: 🇰🇿 哈萨克斯坦 | KAZ 2
-  type: vmess
-  server: 136.176.125.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - name: '🇰🇿 哈萨克斯坦 | KAZ #1'
   type: ss
   server: 136.176.125.9
@@ -24,13 +13,17 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇩[www.v2nodes.com] ss-MD-1626...
-  type: ss
-  server: 158.173.196.82
-  port: 19999
+- name: 🇰🇿 哈萨克斯坦 | KAZ 2
+  type: vmess
+  server: 136.176.125.8
+  port: 1270
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: 🇰🇿 哈萨克斯坦 | KAZ
   type: vless
   server: 136.176.125.7
@@ -44,13 +37,13 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🏳[www.v2nodes.com] ss-
+- name: 🇲🇩[www.v2nodes.com] ss-MD-1626...
   type: ss
-  server: 130.49.189.158
-  port: 43558
+  server: 158.173.196.82
+  port: 19999
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   type: vless
   server: 196.196.148.227
@@ -60,19 +53,13 @@ proxies:
   network: tcp
   tls: true
   servername: 6d0d3ct.se5.h1clayd.shop
-- name: 爱沙尼亚+V2CROSS.COM
-  type: vless
-  server: 196.196.148.187
-  port: 443
+- name: 🏳[www.v2nodes.com] ss-
+  type: ss
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  network: tcp
-  tls: true
-  servername: 33999at.de22.hopnode.icu
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇰🇿[www.v2nodes.com] vless-KZ-1...
   type: vless
   server: 2.27.130.64

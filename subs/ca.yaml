@@ -1,39 +1,4 @@
 proxies:
-- name: '🏳[www.v2nodes.com] ss- #5'
-  type: ss
-  server: 178.93.212.117
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  type: ss
-  server: 178.93.212.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  type: ss
-  server: 178.93.212.153
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  type: ss
-  server: 178.93.212.198
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  type: ss
-  server: 178.93.212.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
   type: ss
   server: 51.79.85.185
@@ -48,9 +13,37 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
   type: ss
-  server: 178.93.212.18
+  server: 178.93.212.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #5'
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  type: ss
+  server: 178.93.212.153
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  type: ss
+  server: 178.93.212.72
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -62,9 +55,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
   type: ss
-  server: 178.93.212.72
+  server: 178.93.212.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -79,3 +72,10 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   flow: xtls-rprx-vision
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  type: ss
+  server: 178.93.212.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

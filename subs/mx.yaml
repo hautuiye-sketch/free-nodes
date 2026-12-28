@@ -10,3 +10,13 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
+- name: MX - zhuhai.uk
+  type: socks5
+  server: 144.225.47.8
+  port: 42000
+  udp: true
+- name: MX - zhuhai.uk 02
+  type: socks5
+  server: 144.225.47.82
+  port: 42000
+  udp: true
