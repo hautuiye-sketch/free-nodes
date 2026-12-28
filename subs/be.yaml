@@ -1,0 +1,11 @@
+proxies:
+- name: '🇧🇪 比利时 | BEL #1'
+  type: vless
+  server: 82.152.192.192
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision

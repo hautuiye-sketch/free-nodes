@@ -1,0 +1,30 @@
+proxies:
+- name: 🇨🇿[www.v2nodes.com] ss-CZ-1625...
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 捷克 | CZE
+  type: vless
+  server: 46.28.70.173
+  port: 443
+  udp: true
+  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
+    short-id: 2c15383bd35ced09
+- name: 🏳[www.v2nodes.com] vless-
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  udp: true
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  network: tcp
+  tls: true
+  servername: arubcheck2.footballfantasyforum.com

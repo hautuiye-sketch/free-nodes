@@ -1,0 +1,67 @@
+proxies:
+- name: '🇵🇱 波兰 | POL #2'
+  type: vless
+  server: 82.41.188.145
+  port: 443
+  udp: true
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  network: tcp
+  tls: true
+  servername: 5852aax.pl7.fernpath.top
+- name: '🏳[www.v2nodes.com] vless- #1'
+  type: vless
+  server: 47.80.19.173
+  port: 2053
+  udp: true
+  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
+  network: tcp
+  tls: true
+  servername: gateway.icloud.com
+  flow: xtls-rprx-vision
+- name: 🇰🇷 韩国 | KOR
+  type: trojan
+  server: 3.38.185.207
+  port: 443
+  udp: true
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  sni: 3.38.185.207
+  skip-cert-verify: true
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  udp: true
+- name: 韩国|@ripaojiedian
+  type: vless
+  server: 89.19.49.175
+  port: 443
+  udp: true
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+- name: DE VLESS-09 | free-nodes
+  type: vless
+  server: 3e043ex.de40.hopnode.icu
+  port: 443
+  udp: true
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  network: xhttp
+  tls: true
+  servername: 3e043ex.de40.hopnode.icu
+  reality-opts:
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: 8c69d2534718cd95
+- name: 🇱🇻 拉脱维亚 | LVA
+  type: vless
+  server: 302fe5g.lv2.velvetoak.icu
+  port: 443
+  udp: true
+  uuid: a9a6b3f3-c09c-439d-96d0-95853027987c
+  network: xhttp
+  tls: true
+  servername: 302fe5g.lv2.velvetoak.icu
+  reality-opts:
+    public-key: f7pwkUsSU6hmB9bA9XovkXcpRf3_3QM231ZN_D1uK2E
+    short-id: 2c7761afdc8e0830

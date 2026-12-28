@@ -1,0 +1,8 @@
+proxies:
+- name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6

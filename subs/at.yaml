@@ -1,0 +1,8 @@
+proxies:
+- name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx

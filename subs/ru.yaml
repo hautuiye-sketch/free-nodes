@@ -1,0 +1,90 @@
+proxies:
+- name: 🇳🇱NL_13|1.3MB/s
+  type: vless
+  server: 196.240.6.128
+  port: 443
+  udp: true
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  network: tcp
+  tls: true
+  servername: bc28780a.ferrin.uk
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: 45.88.182.244
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: xhttp
+  tls: true
+  servername: stream.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+- name: 🇫🇮FI_3|1.2MB/s
+  type: vless
+  server: 45.88.182.244
+  port: 443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: tcp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+- name: '🇩🇪 德国 | DEU #17'
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+- name: FR VLESS-15 | free-nodes
+  type: vless
+  server: 46.8.220.11
+  port: 443
+  udp: true
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  network: tcp
+  tls: true
+  servername: tvsportslive.fr
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+- name: 🇷🇺 俄罗斯 | RUS
+  type: vless
+  server: sowt-analitics.me
+  port: 443
+  udp: true
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  network: ws
+  tls: true
+  servername: sowt-analitics.me
+  ws-opts:
+    path: /gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9
+    headers:
+      Host: sowt-analitics.me
+- name: '🇩🇪 德国 | DEU #3'
+  type: vless
+  server: r9.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: tcp
+  tls: true
+  servername: stream.study.golangwikito.cfd
+- name: RU VLESS-45 | free-nodes
+  type: vless
+  server: 5k7bjl.edge-assets.ru
+  port: 443
+  udp: true
+  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  network: xhttp
+  tls: true
+  servername: 5k7bjl.edge-assets.ru
+- name: '🇩🇪 德国 | DEU #1'
+  type: vless
+  server: r8.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: tcp
+  tls: true
+  servername: cdn.study.golangwikito.cfd

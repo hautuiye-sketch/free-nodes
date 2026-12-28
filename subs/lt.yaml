@@ -1,0 +1,13 @@
+proxies:
+- name: 未知 VLESS-20 | free-nodes
+  type: vless
+  server: 89.40.1.66
+  port: 443
+  udp: true
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  network: grpc
+  tls: true
+  servername: 4f008dg.pl9.nodegate.club
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e

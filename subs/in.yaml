@@ -1,0 +1,24 @@
+proxies:
+- name: 🇮🇳 印度 | IND
+  type: vless
+  server: 103.227.210.196
+  port: 443
+  udp: true
+  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
+    short-id: 8a3e55808583dedd
+- name: '🇮🇳 印度 | IND #1'
+  type: vless
+  server: 217.217.250.170
+  port: 443
+  udp: true
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision

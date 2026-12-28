@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T09:28Z",
+  "updated_at": "2026-12-28T02:00Z",
   "probe": {
     "type": "tcp",
     "location": "github-actions runner (overseas)",
     "note": "延迟是海外探针到节点的 TCP 握手耗时，只代表存活，不代表国内晚高峰速度"
   },
-  "total": 392,
-  "tested": 481,
+  "total": 384,
+  "tested": 482,
   "sources": [
     {
       "name": "free18/v2ray",
@@ -17,7 +17,7 @@
     {
       "name": "ermaozi/get_subscribe",
       "ok": true,
-      "count": 426,
+      "count": 436,
       "error": ""
     },
     {
@@ -35,21 +35,593 @@
     {
       "name": "zhuhaiuk/free-nodes",
       "ok": true,
-      "count": 32,
+      "count": 27,
       "error": ""
     }
   ],
   "buckets": [
     {
+      "id": "europe",
+      "name": "欧洲",
+      "level": "big",
+      "parent": null,
+      "count": 193,
+      "share": 0.503,
+      "median_latency": 126,
+      "sub_yaml": "subs/europe.yaml",
+      "sub_txt": "subs/europe.txt"
+    },
+    {
+      "id": "americas",
+      "name": "美洲",
+      "level": "big",
+      "parent": null,
+      "count": 89,
+      "share": 0.232,
+      "median_latency": 49,
+      "sub_yaml": "subs/americas.yaml",
+      "sub_txt": "subs/americas.txt"
+    },
+    {
+      "id": "asia",
+      "name": "亚洲",
+      "level": "big",
+      "parent": null,
+      "count": 79,
+      "share": 0.206,
+      "median_latency": 181,
+      "sub_yaml": "subs/asia.yaml",
+      "sub_txt": "subs/asia.txt"
+    },
+    {
+      "id": "americas-north",
+      "name": "北美",
+      "level": "sub",
+      "parent": null,
+      "count": 67,
+      "share": 0.174,
+      "median_latency": 44,
+      "sub_yaml": "subs/americas-north.yaml",
+      "sub_txt": "subs/americas-north.txt"
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "level": "country",
+      "parent": "americas",
+      "count": 55,
+      "share": 0.143,
+      "median_latency": 39,
+      "sub_yaml": "subs/us.yaml",
+      "sub_txt": "subs/us.txt"
+    },
+    {
+      "id": "asia-east",
+      "name": "东亚",
+      "level": "sub",
+      "parent": null,
+      "count": 51,
+      "share": 0.133,
+      "median_latency": 131,
+      "sub_yaml": "subs/asia-east.yaml",
+      "sub_txt": "subs/asia-east.txt"
+    },
+    {
+      "id": "de",
+      "name": "DE",
+      "level": "country",
+      "parent": "europe",
+      "count": 38,
+      "share": 0.099,
+      "median_latency": 123,
+      "sub_yaml": "subs/de.yaml",
+      "sub_txt": "subs/de.txt"
+    },
+    {
+      "id": "gb",
+      "name": "GB",
+      "level": "country",
+      "parent": "europe",
+      "count": 31,
+      "share": 0.081,
+      "median_latency": 115,
+      "sub_yaml": "subs/gb.yaml",
+      "sub_txt": "subs/gb.txt"
+    },
+    {
+      "id": "jp",
+      "name": "JP",
+      "level": "country",
+      "parent": "asia",
+      "count": 31,
+      "share": 0.081,
+      "median_latency": 128,
+      "sub_yaml": "subs/jp.yaml",
+      "sub_txt": "subs/jp.txt"
+    },
+    {
+      "id": "asia-se",
+      "name": "东南亚",
+      "level": "sub",
+      "parent": null,
+      "count": 25,
+      "share": 0.065,
+      "median_latency": 204,
+      "sub_yaml": "subs/asia-se.yaml",
+      "sub_txt": "subs/asia-se.txt"
+    },
+    {
+      "id": "nl",
+      "name": "NL",
+      "level": "country",
+      "parent": "europe",
+      "count": 25,
+      "share": 0.065,
+      "median_latency": 125,
+      "sub_yaml": "subs/nl.yaml",
+      "sub_txt": "subs/nl.txt"
+    },
+    {
+      "id": "americas-south",
+      "name": "南美",
+      "level": "sub",
+      "parent": null,
+      "count": 22,
+      "share": 0.057,
+      "median_latency": 148,
+      "sub_yaml": "subs/americas-south.yaml",
+      "sub_txt": "subs/americas-south.txt"
+    },
+    {
+      "id": "br",
+      "name": "BR",
+      "level": "country",
+      "parent": "americas",
+      "count": 22,
+      "share": 0.057,
+      "median_latency": 148,
+      "sub_yaml": "subs/br.yaml",
+      "sub_txt": "subs/br.txt"
+    },
+    {
+      "id": "fr",
+      "name": "FR",
+      "level": "country",
+      "parent": "europe",
+      "count": 18,
+      "share": 0.047,
+      "median_latency": 121,
+      "sub_yaml": "subs/fr.yaml",
+      "sub_txt": "subs/fr.txt"
+    },
+    {
+      "id": "it",
+      "name": "IT",
+      "level": "country",
+      "parent": "europe",
+      "count": 16,
+      "share": 0.042,
+      "median_latency": 138,
+      "sub_yaml": "subs/it.yaml",
+      "sub_txt": "subs/it.txt"
+    },
+    {
+      "id": "sg",
+      "name": "SG",
+      "level": "country",
+      "parent": "asia",
+      "count": 15,
+      "share": 0.039,
+      "median_latency": 202,
+      "sub_yaml": "subs/sg.yaml",
+      "sub_txt": "subs/sg.txt"
+    },
+    {
+      "id": "ca",
+      "name": "CA",
+      "level": "country",
+      "parent": "americas",
+      "count": 11,
+      "share": 0.029,
+      "median_latency": 48,
+      "sub_yaml": "subs/ca.yaml",
+      "sub_txt": "subs/ca.txt"
+    },
+    {
+      "id": "es",
+      "name": "ES",
+      "level": "country",
+      "parent": "europe",
+      "count": 10,
+      "share": 0.026,
+      "median_latency": 128,
+      "sub_yaml": "subs/es.yaml",
+      "sub_txt": "subs/es.txt"
+    },
+    {
+      "id": "hk",
+      "name": "HK",
+      "level": "country",
+      "parent": "asia",
+      "count": 10,
+      "share": 0.026,
+      "median_latency": 180,
+      "sub_yaml": "subs/hk.yaml",
+      "sub_txt": "subs/hk.txt"
+    },
+    {
+      "id": "ch",
+      "name": "CH",
+      "level": "country",
+      "parent": "europe",
+      "count": 9,
+      "share": 0.023,
+      "median_latency": 135,
+      "sub_yaml": "subs/ch.yaml",
+      "sub_txt": "subs/ch.txt"
+    },
+    {
       "id": "other",
       "name": "other",
       "level": "big",
       "parent": null,
-      "count": 392,
-      "share": 1.0,
-      "median_latency": 161,
+      "count": 9,
+      "share": 0.023,
+      "median_latency": 123,
       "sub_yaml": "subs/other.yaml",
       "sub_txt": "subs/other.txt"
+    },
+    {
+      "id": "ru",
+      "name": "RU",
+      "level": "country",
+      "parent": "europe",
+      "count": 9,
+      "share": 0.023,
+      "median_latency": 159,
+      "sub_yaml": "subs/ru.yaml",
+      "sub_txt": "subs/ru.txt"
+    },
+    {
+      "id": "se",
+      "name": "SE",
+      "level": "country",
+      "parent": "europe",
+      "count": 9,
+      "share": 0.023,
+      "median_latency": 139,
+      "sub_yaml": "subs/se.yaml",
+      "sub_txt": "subs/se.txt"
+    },
+    {
+      "id": "fi",
+      "name": "FI",
+      "level": "country",
+      "parent": "europe",
+      "count": 7,
+      "share": 0.018,
+      "median_latency": 163,
+      "sub_yaml": "subs/fi.yaml",
+      "sub_txt": "subs/fi.txt"
+    },
+    {
+      "id": "il",
+      "name": "IL",
+      "level": "country",
+      "parent": "middle-east",
+      "count": 7,
+      "share": 0.018,
+      "median_latency": 347,
+      "sub_yaml": "subs/il.yaml",
+      "sub_txt": "subs/il.txt"
+    },
+    {
+      "id": "kr",
+      "name": "KR",
+      "level": "country",
+      "parent": "asia",
+      "count": 7,
+      "share": 0.018,
+      "median_latency": 154,
+      "sub_yaml": "subs/kr.yaml",
+      "sub_txt": "subs/kr.txt"
+    },
+    {
+      "id": "middle-east",
+      "name": "中东",
+      "level": "sub",
+      "parent": null,
+      "count": 7,
+      "share": 0.018,
+      "median_latency": 347,
+      "sub_yaml": "subs/middle-east.yaml",
+      "sub_txt": "subs/middle-east.txt"
+    },
+    {
+      "id": "pl",
+      "name": "PL",
+      "level": "country",
+      "parent": "europe",
+      "count": 6,
+      "share": 0.016,
+      "median_latency": 178,
+      "sub_yaml": "subs/pl.yaml",
+      "sub_txt": "subs/pl.txt"
+    },
+    {
+      "id": "oceania",
+      "name": "大洋洲",
+      "level": "big",
+      "parent": null,
+      "count": 5,
+      "share": 0.013,
+      "median_latency": 169,
+      "sub_yaml": "subs/oceania.yaml",
+      "sub_txt": "subs/oceania.txt"
+    },
+    {
+      "id": "au",
+      "name": "AU",
+      "level": "country",
+      "parent": "oceania",
+      "count": 4,
+      "share": 0.01,
+      "median_latency": 168,
+      "sub_yaml": "subs/au.yaml",
+      "sub_txt": "subs/au.txt"
+    },
+    {
+      "id": "asia-south",
+      "name": "南亚",
+      "level": "sub",
+      "parent": null,
+      "count": 3,
+      "share": 0.008,
+      "median_latency": 216,
+      "sub_yaml": "subs/asia-south.yaml",
+      "sub_txt": "subs/asia-south.txt"
+    },
+    {
+      "id": "cz",
+      "name": "CZ",
+      "level": "country",
+      "parent": "europe",
+      "count": 3,
+      "share": 0.008,
+      "median_latency": 127,
+      "sub_yaml": "subs/cz.yaml",
+      "sub_txt": "subs/cz.txt"
+    },
+    {
+      "id": "ee",
+      "name": "EE",
+      "level": "country",
+      "parent": "europe",
+      "count": 3,
+      "share": 0.008,
+      "median_latency": 136,
+      "sub_yaml": "subs/ee.yaml",
+      "sub_txt": "subs/ee.txt"
+    },
+    {
+      "id": "tw",
+      "name": "TW",
+      "level": "country",
+      "parent": "asia",
+      "count": 3,
+      "share": 0.008,
+      "median_latency": 229,
+      "sub_yaml": "subs/tw.yaml",
+      "sub_txt": "subs/tw.txt"
+    },
+    {
+      "id": "vn",
+      "name": "VN",
+      "level": "country",
+      "parent": "asia",
+      "count": 3,
+      "share": 0.008,
+      "median_latency": 243,
+      "sub_yaml": "subs/vn.yaml",
+      "sub_txt": "subs/vn.txt"
+    },
+    {
+      "id": "africa",
+      "name": "非洲",
+      "level": "big",
+      "parent": null,
+      "count": 2,
+      "share": 0.005,
+      "median_latency": 231,
+      "sub_yaml": "subs/africa.yaml",
+      "sub_txt": "subs/africa.txt"
+    },
+    {
+      "id": "id",
+      "name": "ID",
+      "level": "country",
+      "parent": "asia",
+      "count": 2,
+      "share": 0.005,
+      "median_latency": 206,
+      "sub_yaml": "subs/id.yaml",
+      "sub_txt": "subs/id.txt"
+    },
+    {
+      "id": "ie",
+      "name": "IE",
+      "level": "country",
+      "parent": "europe",
+      "count": 2,
+      "share": 0.005,
+      "median_latency": 120,
+      "sub_yaml": "subs/ie.yaml",
+      "sub_txt": "subs/ie.txt"
+    },
+    {
+      "id": "in",
+      "name": "IN",
+      "level": "country",
+      "parent": "asia",
+      "count": 2,
+      "share": 0.005,
+      "median_latency": 221,
+      "sub_yaml": "subs/in.yaml",
+      "sub_txt": "subs/in.txt"
+    },
+    {
+      "id": "is",
+      "name": "IS",
+      "level": "country",
+      "parent": "europe",
+      "count": 2,
+      "share": 0.005,
+      "median_latency": 133,
+      "sub_yaml": "subs/is.yaml",
+      "sub_txt": "subs/is.txt"
+    },
+    {
+      "id": "my",
+      "name": "MY",
+      "level": "country",
+      "parent": "asia",
+      "count": 2,
+      "share": 0.005,
+      "median_latency": 202,
+      "sub_yaml": "subs/my.yaml",
+      "sub_txt": "subs/my.txt"
+    },
+    {
+      "id": "th",
+      "name": "TH",
+      "level": "country",
+      "parent": "asia",
+      "count": 2,
+      "share": 0.005,
+      "median_latency": 220,
+      "sub_yaml": "subs/th.yaml",
+      "sub_txt": "subs/th.txt"
+    },
+    {
+      "id": "at",
+      "name": "AT",
+      "level": "country",
+      "parent": "europe",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 131,
+      "sub_yaml": "subs/at.yaml",
+      "sub_txt": "subs/at.txt"
+    },
+    {
+      "id": "be",
+      "name": "BE",
+      "level": "country",
+      "parent": "europe",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 118,
+      "sub_yaml": "subs/be.yaml",
+      "sub_txt": "subs/be.txt"
+    },
+    {
+      "id": "lk",
+      "name": "LK",
+      "level": "country",
+      "parent": "asia",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 195,
+      "sub_yaml": "subs/lk.yaml",
+      "sub_txt": "subs/lk.txt"
+    },
+    {
+      "id": "lt",
+      "name": "LT",
+      "level": "country",
+      "parent": "europe",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 183,
+      "sub_yaml": "subs/lt.yaml",
+      "sub_txt": "subs/lt.txt"
+    },
+    {
+      "id": "lv",
+      "name": "LV",
+      "level": "country",
+      "parent": "europe",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 139,
+      "sub_yaml": "subs/lv.yaml",
+      "sub_txt": "subs/lv.txt"
+    },
+    {
+      "id": "mx",
+      "name": "MX",
+      "level": "country",
+      "parent": "americas",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 41,
+      "sub_yaml": "subs/mx.yaml",
+      "sub_txt": "subs/mx.txt"
+    },
+    {
+      "id": "ng",
+      "name": "NG",
+      "level": "country",
+      "parent": "africa",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 218,
+      "sub_yaml": "subs/ng.yaml",
+      "sub_txt": "subs/ng.txt"
+    },
+    {
+      "id": "nz",
+      "name": "NZ",
+      "level": "country",
+      "parent": "oceania",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 169,
+      "sub_yaml": "subs/nz.yaml",
+      "sub_txt": "subs/nz.txt"
+    },
+    {
+      "id": "ph",
+      "name": "PH",
+      "level": "country",
+      "parent": "asia",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 196,
+      "sub_yaml": "subs/ph.yaml",
+      "sub_txt": "subs/ph.txt"
+    },
+    {
+      "id": "pt",
+      "name": "PT",
+      "level": "country",
+      "parent": "europe",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 136,
+      "sub_yaml": "subs/pt.yaml",
+      "sub_txt": "subs/pt.txt"
+    },
+    {
+      "id": "za",
+      "name": "ZA",
+      "level": "country",
+      "parent": "africa",
+      "count": 1,
+      "share": 0.003,
+      "median_latency": 244,
+      "sub_yaml": "subs/za.yaml",
+      "sub_txt": "subs/za.txt"
     }
   ]
 }
