@@ -22,8 +22,3 @@ proxies:
     path: /images
     headers:
       Host: zephyr-tw2.bpca2026.top
-- name: TW - zhuhai.uk
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-  udp: true

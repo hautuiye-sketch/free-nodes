@@ -1,11 +1,9 @@
 proxies:
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
-  type: ss
-  server: 23.166.88.65
-  port: 19999
+- name: CH - zhuhai.uk
+  type: http
+  server: 169.150.197.247
+  port: 9443
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
   type: ss
   server: 178.94.213.18
@@ -20,34 +18,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
   type: ss
-  server: 186.190.215.25
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 | CHE
-  type: vmess
-  server: 178.83.209.69
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
-  type: ss
-  server: 186.190.215.60
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #4'
-  type: ss
-  server: 23.166.88.63
+  server: 23.166.88.65
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -59,9 +32,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
+- name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
   type: ss
-  server: 186.190.215.177
+  server: 186.190.215.60
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -79,3 +52,35 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  type: ss
+  server: 186.190.215.25
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
+  type: ss
+  server: 186.190.215.177
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #4'
+  type: ss
+  server: 23.166.88.63
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 | CHE
+  type: vmess
+  server: 178.83.209.69
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
