@@ -6,7 +6,7 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇿 捷克 | CZE
+- name: CZ - zhuhai.uk
   type: vless
   server: 46.28.70.173
   port: 443
@@ -14,12 +14,12 @@ proxies:
   uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
   network: tcp
   tls: true
-  servername: www.ubuntu.com
+  servername: ''
   flow: xtls-rprx-vision
   reality-opts:
     public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
     short-id: 2c15383bd35ced09
-- name: 🏳[www.v2nodes.com] vless-
+- name: 🇨🇿[www.v2nodes.com] vless-CZ-1...
   type: vless
   server: arubcheck2.footballfantasyforum.com
   port: 8443

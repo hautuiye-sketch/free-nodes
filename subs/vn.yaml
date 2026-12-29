@@ -1,4 +1,9 @@
 proxies:
+- name: VN - zhuhai.uk
+  type: http
+  server: 14.225.71.128
+  port: 443
+  udp: true
 - name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
   type: ss
   server: 123.31.38.177

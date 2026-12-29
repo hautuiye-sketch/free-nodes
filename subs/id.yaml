@@ -1,24 +1,14 @@
 proxies:
-- name: 🇮🇩[www.v2nodes.com] vless-ID-1...
+- name: 🇮🇩 印尼 | IDN
   type: vless
-  server: 168.110.215.172
-  port: 8443
-  udp: true
-  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
-  network: ws
-  tls: false
-  servername: 168.110.215.172
-  ws-opts:
-    path: /
-    headers:
-      Host: 168.110.215.172
-- name: ID - zhuhai.uk
-  type: http
-  server: 103.86.117.202
+  server: 103.77.106.197
   port: 443
   udp: true
-- name: ID - zhuhai.uk 02
-  type: socks5
-  server: 202.155.99.119
-  port: 62000
-  udp: true
+  uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
+    short-id: d89f9c220834f97d

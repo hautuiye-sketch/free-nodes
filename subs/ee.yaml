@@ -8,14 +8,23 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇪🇪 爱沙尼亚 | EST #1'
   type: vless
-  server: 132.243.65.76
+  server: 132.243.65.220
   port: 8443
   udp: true
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   network: tcp
   tls: true
-  servername: ee2.relaysurf.icu
-- name: '🇵🇱 波兰 | POL #1'
+  servername: ee3.relayhub.icu
+- name: '🇵🇱 波兰 | POL #2'
+  type: vless
+  server: 79.182.72.177
+  port: 443
+  udp: true
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  network: tcp
+  tls: true
+  servername: 736ad4x.pl9.pellwick.top
+- name: '🇮🇱 以色列 | ISR #1'
   type: vless
   server: 79.182.72.100
   port: 443

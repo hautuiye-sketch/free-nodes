@@ -1,5 +1,5 @@
 proxies:
-- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+- name: 🇳🇴[www.v2nodes.com] vless-NO-1...
   type: vless
   server: 94.183.234.245
   port: 443

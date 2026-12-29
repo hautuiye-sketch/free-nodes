@@ -1,4 +1,11 @@
 proxies:
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
   type: ss
   server: 158.173.142.9
@@ -13,13 +20,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡2|@ripaojiedian
-  type: ss
-  server: 91.124.168.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   type: ss
   server: 149.88.106.74
@@ -27,78 +27,29 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡|@ripaojiedian 2
-  type: vmess
-  server: 91.124.168.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  udp: true
-- name: 🇸🇬 新加坡3|@ripaojiedian
+- name: 🇸🇬 新加坡 | SGP
   type: vless
-  server: 91.124.168.7
-  port: 52014
+  server: 138.2.102.168
+  port: 45119
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision-udp443
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
+  network: ws
+  tls: false
+  servername: 138.2.102.168
+  ws-opts:
+    path: /
+    headers:
+      Host: 138.2.102.168
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1627...
   type: ss
-  server: 149.88.107.74
+  server: 91.124.168.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  type: vless
-  server: 217.142.185.237
-  port: 2053
-  udp: true
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  network: ws
-  tls: false
-  servername: 217.142.185.237
-  ws-opts:
-    path: /
-    headers:
-      Host: 217.142.185.237
-- name: 新加坡|@ripaojiedian
-  type: vless
-  server: 38.127.216.82
-  port: 443
-  udp: true
-  uuid: 89900e62-0bb3-410e-991f-73001837294c
-  network: tcp
-  tls: true
-  servername: www.ubuntu.com
-  flow: xtls-rprx-vision
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
-  type: vless
-  server: 213.35.126.38
-  port: 443
-  udp: true
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  network: ws
-  tls: false
-  servername: 213.35.126.38
-  ws-opts:
-    path: /
-    headers:
-      Host: 213.35.126.38
-- name: SG - zhuhai.uk 02
+- name: SG - zhuhai.uk
   type: http
-  server: 154.26.138.248
+  server: 213.35.107.110
   port: 443
   udp: true
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
@@ -110,3 +61,26 @@ proxies:
   network: tcp
   tls: true
   servername: m.zoom.us
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: zhenti.zalize.com
+  port: 443
+  udp: true
+  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
+  network: ws
+  tls: true
+  servername: ded1.ircdn.lat
+  ws-opts:
+    path: /30262/api
+    headers:
+      Host: ded1.ircdn.lat
+- name: 🇸🇬 新加坡 | SGP
+  type: vless
+  server: of.interviewpig.xyz
+  port: 443
+  udp: true
+  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+  network: tcp
+  tls: true
+  servername: of.interviewpig.xyz
+  flow: xtls-rprx-vision

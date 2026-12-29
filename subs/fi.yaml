@@ -1,18 +1,15 @@
 proxies:
-- name: 🇩🇪 德国 | DEU
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   type: vless
-  server: 85.192.31.110
-  port: 11443
+  server: 164.138.2.35
+  port: 8443
   udp: true
-  uuid: 05522c21-2c05-47eb-824c-75aaa8f2b718
+  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
   network: tcp
   tls: true
-  servername: library.noralvio.com
+  servername: apple.com
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0
-    short-id: c51cb1633e08f229
-- name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+- name: '🏳[www.v2nodes.com] ss- #1'
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -44,19 +41,6 @@ proxies:
   reality-opts:
     public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
     short-id: c47eebaddf019503
-- name: 🇹🇷 土耳其 | TUR
-  type: vless
-  server: 164.5.225.111
-  port: 443
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  network: tcp
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
 - name: 🇹🇷[www.v2nodes.com] vless-TR-1...
   type: vless
   server: 6eceedt.tr2.safetunn.shop

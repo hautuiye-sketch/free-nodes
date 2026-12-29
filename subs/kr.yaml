@@ -1,14 +1,10 @@
 proxies:
-- name: '🇵🇱 波兰 | POL #2'
-  type: vless
-  server: 82.41.188.145
-  port: 443
+- name: KR - zhuhai.uk 02
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
   udp: true
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  network: tcp
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-- name: '🏳[www.v2nodes.com] vless- #1'
+- name: 🏳[www.v2nodes.com] vless-
   type: vless
   server: 47.80.19.173
   port: 2053
@@ -19,58 +15,21 @@ proxies:
   servername: gateway.icloud.com
   flow: xtls-rprx-vision
 - name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-  udp: true
-- name: 🇰🇷 韩国 | KOR
-  type: trojan
-  server: 3.38.185.207
+  type: hysteria2
+  server: 141.164.47.186
   port: 443
   udp: true
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  sni: 3.38.185.207
+  password: mCA__Wc8BaGMwbXur6mu7JiSJuPuNU3f1hO3kbUUuXc
+  sni: www.bing.com
   skip-cert-verify: true
-- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  tls: false
-  servername: ''
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: KR - zhuhai.uk 02
-  type: tuic
-  server: kr1.629630.xyz
+- name: 🇰🇷KR_1|3.1MB/s
+  type: hysteria2
+  server: 158.180.78.108
   port: 443
   udp: true
-- name: 韩国|@ripaojiedian
-  type: vless
-  server: 89.19.49.175
-  port: 443
-  udp: true
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
-  network: tcp
-  tls: true
-  servername: www.ubuntu.com
-  flow: xtls-rprx-vision
-- name: 🇱🇻 拉脱维亚 | LVA
-  type: vless
-  server: 302fe5g.lv2.velvetoak.icu
-  port: 443
-  udp: true
-  uuid: a9a6b3f3-c09c-439d-96d0-95853027987c
-  network: xhttp
-  tls: true
-  servername: 302fe5g.lv2.velvetoak.icu
-  reality-opts:
-    public-key: f7pwkUsSU6hmB9bA9XovkXcpRf3_3QM231ZN_D1uK2E
-    short-id: 2c7761afdc8e0830
+  password: ''
+  sni: www.bing.com
+  skip-cert-verify: true
 - name: DE VLESS-09 | free-nodes
   type: vless
   server: 3e043ex.de40.hopnode.icu
@@ -83,3 +42,12 @@ proxies:
   reality-opts:
     public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
     short-id: 8c69d2534718cd95
+- name: '🇵🇱 波兰 | POL #4'
+  type: vless
+  server: 736ad4x.pl9.pellwick.top
+  port: 443
+  udp: true
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  network: tcp
+  tls: true
+  servername: 736ad4x.pl9.pellwick.top

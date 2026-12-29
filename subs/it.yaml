@@ -6,9 +6,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
   type: ss
-  server: 202.50.253.63
+  server: 202.50.253.90
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -20,16 +20,16 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #12'
+- name: 未知 SS-04 | free-nodes
   type: ss
-  server: 202.50.253.81
+  server: 202.50.253.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #13'
+- name: 未知 SS-05 | free-nodes
   type: ss
-  server: 185.164.175.81
+  server: 202.50.253.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -48,23 +48,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹[www.v2nodes.com] ss-IT-1619...
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
   type: ss
-  server: 202.50.253.36
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 未知 SS-04 | free-nodes
-  type: ss
-  server: 202.50.253.18
+  server: 202.50.253.81
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -76,9 +62,23 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: DE SS-53 | free-nodes
+- name: 🇮🇹[www.v2nodes.com] ss-IT-1597...
   type: ss
-  server: 202.50.253.72
+  server: 185.164.175.81
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹[www.v2nodes.com] ss-IT-1619...
+  type: ss
+  server: 202.50.253.36
+  port: 2999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  type: ss
+  server: 202.50.253.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -90,27 +90,16 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 | ITA
-  type: vmess
-  server: 202.50.253.69
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: 未知 SS-05 | free-nodes
+- name: DE SS-48 | free-nodes
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: DE SS-48 | free-nodes
+- name: DE SS-53 | free-nodes
   type: ss
-  server: 202.50.253.36
+  server: 202.50.253.72
   port: 19999
   udp: true
   cipher: aes-256-gcm
