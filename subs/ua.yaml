@@ -1,0 +1,14 @@
+proxies:
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: 45.135.235.1
+  port: 443
+  udp: true
+  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
+  network: ws
+  tls: true
+  servername: permskiykray.click
+  ws-opts:
+    path: /
+    headers:
+      Host: permskiykray.click

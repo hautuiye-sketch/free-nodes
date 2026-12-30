@@ -1,0 +1,11 @@
+proxies:
+- name: NL_speednode_0069
+  type: vless
+  server: 217.119.143.9
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision-udp443

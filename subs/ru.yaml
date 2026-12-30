@@ -1,0 +1,144 @@
+proxies:
+- name: 🇳🇱 荷兰 | NLD
+  type: vless
+  server: 196.240.4.36
+  port: 443
+  udp: true
+  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  network: xhttp
+  tls: true
+  servername: 267ace9f.ferrin.uk
+- name: 🇳🇱NL_2|1.9MB/s
+  type: vless
+  server: 196.240.7.7
+  port: 443
+  udp: true
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  network: tcp
+  tls: true
+  servername: bc28780a.ferrin.uk
+- name: '@monix_shop8 🇰🇿'
+  type: hysteria2
+  server: 84.38.185.57
+  port: 443
+  udp: true
+  password: ''
+  sni: kz2.lumacache.com
+  skip-cert-verify: true
+- name: '@monix_shop8 🇺🇸'
+  type: hysteria2
+  server: 84.38.185.57
+  port: 443
+  udp: true
+  password: ''
+  sni: us3.lumacache.com
+  skip-cert-verify: true
+- name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  type: vless
+  server: 201.24.113.15
+  port: 7443
+  udp: true
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  network: ws
+  tls: true
+  servername: rockdash113.argonaft2.online
+  ws-opts:
+    path: /apifp=chrome
+    headers:
+      Host: rockdash113.argonaft2.online
+- name: FR VLESS-15 | free-nodes
+  type: vless
+  server: 46.8.220.11
+  port: 443
+  udp: true
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  network: tcp
+  tls: true
+  servername: tvsportslive.fr
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+- name: '🇩🇪 德国 | DEU #9'
+  type: vless
+  server: kx7.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: tcp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: xhttp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+- name: 🇷🇺 俄罗斯 | RUS
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  udp: true
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: ws
+  tls: true
+  servername: cdn.playremote.stream
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: RU VLESS-45 | free-nodes
+  type: vless
+  server: 5k7bjl.edge-assets.ru
+  port: 443
+  udp: true
+  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  network: xhttp
+  tls: true
+  servername: 5k7bjl.edge-assets.ru
+- name: '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  type: vless
+  server: hub.victoriamet.net
+  port: 443
+  udp: true
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  network: ws
+  tls: true
+  servername: hub.victoriamet.net
+  ws-opts:
+    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588fp=chrome
+    headers:
+      Host: hub.victoriamet.net
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: r9.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: xhttp
+  tls: true
+  servername: stream.study.golangwikito.cfd
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+- name: '🇩🇪 德国 | DEU #14'
+  type: vless
+  server: r8.pythonmakemigreat.wiki
+  port: 443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: tcp
+  tls: true
+  servername: cdn.study.golangwikito.cfd

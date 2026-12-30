@@ -1,0 +1,24 @@
+proxies:
+- name: '🇱🇻 拉脱维亚 | LVA #1'
+  type: vless
+  server: 31.76.104.19
+  port: 2083
+  udp: true
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  network: ws
+  tls: true
+  servername: onecloudstream.com
+  ws-opts:
+    path: /vless-wsfp=firefox
+    headers:
+      Host: onecloudstream.com
+- name: 🇳🇴[www.v2nodes.com] vless-NO-1...
+  type: vless
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  network: tcp
+  tls: true
+  servername: www.bing.com
+  flow: xtls-rprx-vision

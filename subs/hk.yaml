@@ -1,0 +1,56 @@
+proxies:
+- name: '🇭🇰 香港 | HKG #1'
+  type: vless
+  server: 157.254.25.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: 香港3|@ripaojiedian
+  type: vless
+  server: 191.223.39.187
+  port: 443
+  udp: true
+  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  flow: xtls-rprx-vision
+- name: '🇭🇰 香港 | HKG #2'
+  type: vmess
+  server: 47.86.198.75
+  port: 80
+  udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  servername: realname.chinatelecomhk.com
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- name: HK - zhuhai.uk 02
+  type: socks5
+  server: 47.76.186.28
+  port: 11408
+  udp: true
+- name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇮🇳 印度 | IND #1'
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  sni: www.biliimg.com
+  skip-cert-verify: true
