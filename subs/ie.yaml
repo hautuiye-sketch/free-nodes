@@ -1,0 +1,8 @@
+proxies:
+- name: 爱尔兰+都柏林Amazon数据中心
+  type: ss
+  server: 34.245.193.127
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: crQ%2Fu2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8%3D

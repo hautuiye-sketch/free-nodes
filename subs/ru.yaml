@@ -1,11 +1,11 @@
 proxies:
-- name: '@monix_shop8 🇺🇸'
+- name: '@monix_shop8 🇰🇿'
   type: hysteria2
   server: 84.38.185.57
   port: 443
   udp: true
   password: ''
-  sni: us3.lumacache.com
+  sni: kz2.lumacache.com
   skip-cert-verify: true
 - name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
   type: vless
@@ -20,23 +20,14 @@ proxies:
     path: /apifp=chrome
     headers:
       Host: rockdash113.argonaft2.online
-- name: '@monix_shop8 🇰🇿'
+- name: '@monix_shop8 🇺🇸'
   type: hysteria2
   server: 84.38.185.57
   port: 443
   udp: true
   password: ''
-  sni: kz2.lumacache.com
+  sni: us3.lumacache.com
   skip-cert-verify: true
-- name: '🇩🇪 德国 | DEU #16'
-  type: vless
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: tcp
-  tls: true
-  servername: stream.study.golangwikito.cfd
 - name: '🇩🇪 德国 | DEU #8'
   type: vless
   server: r8.pythonmakemigreat.wiki
@@ -46,6 +37,15 @@ proxies:
   network: tcp
   tls: true
   servername: cdn.study.golangwikito.cfd
+- name: '🇩🇪 德国 | DEU #16'
+  type: vless
+  server: r9.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: tcp
+  tls: true
+  servername: stream.study.golangwikito.cfd
 - name: '🇩🇪 德国 | DEU #2'
   type: vless
   server: starling.antiviruses.cc
@@ -56,15 +56,6 @@ proxies:
   tls: true
   servername: starling.antiviruses.cc
   flow: xtls-rprx-vision
-- name: '🇩🇪 德国 | DEU #6'
-  type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: tcp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
 - name: '🇫🇮[www.v2nodes.com] vless-FI-1... #3'
   type: vless
   server: hub.victoriamet.net
@@ -78,3 +69,12 @@ proxies:
     path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588fp=chrome
     headers:
       Host: hub.victoriamet.net
+- name: '🇩🇪 德国 | DEU #6'
+  type: vless
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: tcp
+  tls: true
+  servername: cdn.study.golangwikito.cfd

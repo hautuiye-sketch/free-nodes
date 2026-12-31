@@ -1,9 +1,4 @@
 proxies:
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-  udp: true
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   type: vless
   server: 152.69.226.63
@@ -17,6 +12,18 @@ proxies:
     path: /
     headers:
       Host: ''
+- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  udp: true
 - name: 韩国|@ripaojiedian
   type: vless
   server: 107.149.126.51
@@ -27,10 +34,16 @@ proxies:
   tls: true
   servername: www.17173.com
   flow: xtls-rprx-vision
-- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  type: ss
-  server: 115.161.136.145
-  port: 10099
+- name: NL - zhuhai.uk 04
+  type: vless
+  server: bd5ba9t.nl7.fenwould.pics
+  port: 443
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
+  uuid: 9b3c2648-fc92-4f29-bfbd-c1e34bbfb744
+  network: tcp
+  tls: true
+  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1MaVTrmBYQN8aejEdIL-bbvzId9MVtk6elBuC0pU7Cc
+    short-id: 8ba45f443b3b7fb9

@@ -1,4 +1,19 @@
 proxies:
+- name: CH - zhuhai.uk
+  type: http
+  server: 31.7.62.50
+  port: 443
+  udp: true
+- name: '🇨🇭 瑞士 | CHE #1'
+  type: vless
+  server: 178.83.209.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
 - name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
   type: ss
   server: 178.94.213.18
@@ -9,16 +24,6 @@ proxies:
 - name: 🇨🇭[www.v2nodes.com] vless-CH-1...
   type: vless
   server: 178.83.209.97
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: '🇨🇭 瑞士 | CHE #1'
-  type: vless
-  server: 178.83.209.16
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3

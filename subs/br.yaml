@@ -1,5 +1,5 @@
 proxies:
-- name: GB VLESS-03 | free-nodes
+- name: GB VLESS-01 | free-nodes
   type: vless
   server: 151.243.137.69
   port: 443
@@ -12,8 +12,3 @@ proxies:
   reality-opts:
     public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
     short-id: 6e2db02bd362b772
-- name: BR - zhuhai.uk
-  type: http
-  server: 134.65.17.77
-  port: 443
-  udp: true
