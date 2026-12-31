@@ -1,24 +1,9 @@
 proxies:
-- name: 🏳[www.v2nodes.com] vless-
-  type: vless
-  server: 47.80.19.173
-  port: 2053
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
   udp: true
-  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-  network: tcp
-  tls: true
-  servername: gateway.icloud.com
-  flow: xtls-rprx-vision
-- name: 韩国2|@ripaojiedian
-  type: vless
-  server: 107.149.126.51
-  port: 443
-  udp: true
-  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   type: vless
   server: 152.69.226.63
@@ -32,32 +17,20 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-  udp: true
-- name: 🇩🇪 德国 | DEU
+- name: 韩国|@ripaojiedian
   type: vless
-  server: 5c2965x.de22.tidalnest.shop
+  server: 107.149.126.51
   port: 443
   udp: true
-  uuid: 051019c2-2abe-4b6f-be6f-236782429e4a
-  network: xhttp
+  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+  network: tcp
   tls: true
-  servername: 5c2965x.de22.tidalnest.shop
-  reality-opts:
-    public-key: JQ3AJtQBbj0R-kvhLY2dDKEFjOWKLcQh7J5GyUcYZxk
-    short-id: 06143d429c43a38a
-- name: DE VLESS-09 | free-nodes
-  type: vless
-  server: 3e043ex.de40.hopnode.icu
-  port: 443
+  servername: www.17173.com
+  flow: xtls-rprx-vision
+- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  type: ss
+  server: 115.161.136.145
+  port: 10099
   udp: true
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  network: xhttp
-  tls: true
-  servername: 3e043ex.de40.hopnode.icu
-  reality-opts:
-    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
-    short-id: 8c69d2534718cd95
+  cipher: chacha20-ietf-poly1305
+  password: '12242'

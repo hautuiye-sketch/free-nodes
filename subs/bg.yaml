@@ -1,0 +1,11 @@
+proxies:
+- name: '🇷🇺 俄罗斯 | RUS #1'
+  type: vless
+  server: 143.246.207.12
+  port: 8443
+  udp: true
+  uuid: afb9a21c-f774-4a20-a594-34b846194854
+  network: tcp
+  tls: true
+  servername: tg.aerthion.ru
+  flow: xtls-rprx-vision

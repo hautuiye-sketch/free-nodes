@@ -1,91 +1,5 @@
 proxies:
-- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  type: vless
-  server: 35.236.181.93
-  port: 443
-  udp: true
-  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-- name: TW TROJAN-29 | free-nodes
-  type: trojan
-  server: zephyr-tw2.bpca2026.top
-  port: 443
-  udp: true
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  sni: zephyr-tw2.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zephyr-tw2.bpca2026.top
-- name: 🇹🇼 台湾2|@ripaojiedian
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  udp: true
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zhilegelian444.bpca2026.top
-- name: 加拿大|@ripaojiedian
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 新加坡|@ripaojiedian
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: '🇺🇸 美国 | USA #1'
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 香港|@ripaojiedian
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: '🇻🇳 越南 | VNM #1'
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0616
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 台湾|@ripaojiedian
+- name: 🇹🇼[www.v2nodes.com] vless-TW-1...
   type: vless
   server: prem-n1.go-cdn.dev
   port: 34038
@@ -95,7 +9,17 @@ proxies:
   tls: true
   servername: prem.pythoncdn.com
   flow: xtls-rprx-vision
-- name: '🇭🇰 香港 | HKG #3'
+- name: 🇸🇬[www.v2nodes.com] vless-SG-1...
+  type: vless
+  server: prem-n1.go-cdn.dev
+  port: 34038
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
+  network: tcp
+  tls: true
+  servername: prem.pythoncdn.com
+  flow: xtls-rprx-vision-udp443-udp443
+- name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
   type: vless
   server: prem-n1.go-cdn.dev
   port: 34038
@@ -104,48 +28,8 @@ proxies:
   network: tcp
   tls: true
   servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 日本2|@ripaojiedian
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0491
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 日本1|@ripaojiedian
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: '🇷🇺 俄罗斯 | RUS #1'
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0223
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 韩国|@ripaojiedian
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: '🇫🇷 法国 | FRA #1'
+  flow: xtls-rprx-vision-udp443-udp443
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   type: vless
   server: prem-n1.go-cdn.dev
   port: 34038
@@ -155,7 +39,17 @@ proxies:
   tls: true
   servername: prem.pythoncdn.com
   flow: xtls-rprx-vision
-- name: 德国|@ripaojiedian
+- name: 🇬🇧[www.v2nodes.com] vless-GB-1...
+  type: vless
+  server: prem-n1.go-cdn.dev
+  port: 34038
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
+  network: tcp
+  tls: true
+  servername: prem.pythoncdn.com
+  flow: xtls-rprx-vision
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   type: vless
   server: prem-n1.go-cdn.dev
   port: 34038
@@ -164,13 +58,23 @@ proxies:
   network: tcp
   tls: true
   servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 英国|@ripaojiedian
+  flow: xtls-rprx-vision-udp443-udp443
+- name: 🇻🇳[www.v2nodes.com] vless-VN-1...
   type: vless
   server: prem-n1.go-cdn.dev
   port: 34038
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0616
+  network: tcp
+  tls: true
+  servername: prem.pythoncdn.com
+  flow: xtls-rprx-vision
+- name: 🇭🇰[www.v2nodes.com] vless-HK-1...
+  type: vless
+  server: prem-n1.go-cdn.dev
+  port: 34038
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
   network: tcp
   tls: true
   servername: prem.pythoncdn.com

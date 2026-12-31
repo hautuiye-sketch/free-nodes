@@ -1,5 +1,5 @@
 proxies:
-- name: '🇱🇻 拉脱维亚 | LVA #1'
+- name: 🇱🇻[www.v2nodes.com] vless-LV-1...
   type: vless
   server: 31.76.104.19
   port: 2083

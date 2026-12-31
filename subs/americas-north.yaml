@@ -1,5 +1,18 @@
 proxies:
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
+- name: 美国+CloudFlare节点
+  type: vless
+  server: 104.17.158.188
+  port: 2053
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: pilot4f8f.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: pilot4f8f.pages.dev
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   type: vless
   server: 104.26.13.31
   port: 8080
@@ -12,79 +25,7 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  type: vless
-  server: 172.66.214.132
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  tls: true
-  servername: xx.jimobenpao.com
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  udp: true
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  network: ws
-  tls: false
-  servername: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #5'
-  type: ss
-  server: 216.106.176.112
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国4|@ripaojiedian
-  type: vless
-  server: 151.101.1.242
-  port: 443
-  udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  network: ws
-  tls: true
-  servername: anecdotal-part.video-streams.org
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: anecdotal-part.video-streams.org
-- name: 🇺🇸US_42|4.1MB/s
-  type: vless
-  server: 104.17.74.134
-  port: 443
-  udp: true
-  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
-  network: ws
-  tls: true
-  servername: s2.subs.ccwu.cc
-  ws-opts:
-    path: /?ed=2048fp=chrome
-    headers:
-      Host: s2.subs.ccwu.cc
-- name: JP VLESS-27 | free-nodes
-  type: vless
-  server: 104.18.32.1
-  port: 443
-  udp: true
-  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
-  network: ws
-  tls: true
-  servername: vless.kingdudu.top
-  ws-opts:
-    path: /vless-cf-ws
-    headers:
-      Host: vless.kingdudu.top
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
   type: vless
   server: 104.19.0.1
   port: 443
@@ -97,210 +38,190 @@ proxies:
     path: /cdnwssecurity=tls
     headers:
       Host: orc.a56.me
-- name: US - zhuhai.uk 02
+- name: 🇸🇬[www.v2nodes.com] vless-SG-7...
   type: vless
-  server: 47.85.133.20
-  port: 8900
+  server: 104.18.109.147
+  port: 2052
   udp: true
-  uuid: a348cc34-1655-4cc0-8c31-6ab1992c7ed9
-  network: tcp
-  tls: false
-  servername: ''
-- name: '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
-  type: vless
-  server: tool.toolfable.com
-  port: 443
-  udp: true
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
   network: ws
-  tls: true
-  servername: tool.toolfable.com
+  tls: false
+  servername: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
   ws-opts:
-    path: /70079ed6b1a3fp=chrome
+    path: /Telegram-XV2ry2?ed=2048
     headers:
-      Host: tool.toolfable.com
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  udp: true
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  udp: true
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-- name: 🇸🇪SE_1|3.4MB/s
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
   type: vless
-  server: 52.84.150.167
+  server: 104.17.74.134
   port: 443
   udp: true
-  uuid: 65e817bd-d972-489d-865c-1a165dee79df
-  network: tcp
-  tls: true
-  servername: sh.zyrpaketsalam.online
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
-  type: ss
-  server: 178.93.212.153
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸[www.v2nodes.com] ss-US-1626...
-  type: ss
-  server: 176.116.32.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸 美国 | USA #2'
-  type: vless
-  server: 95.181.173.109
-  port: 443
-  udp: true
-  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  type: ss
-  server: 178.93.212.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #6'
-  type: ss
-  server: 188.208.49.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 | CAN
-  type: vless
-  server: 178.93.212.34
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇨🇦[www.v2nodes.com] vless-CA-1...
-  type: vless
-  server: 178.93.212.106
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  type: ss
-  server: 178.93.212.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  type: ss
-  server: 178.93.212.117
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  type: ss
-  server: 178.93.212.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  type: ss
-  server: 178.93.212.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  type: ss
-  server: 178.93.212.198
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  type: ss
-  server: 67.220.74.31
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #3'
-  type: ss
-  server: 23.108.41.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-  type: ss
-  server: 216.122.186.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸[www.v2nodes.com] ss-US-1627...
-  type: ss
-  server: 167.88.63.29
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] vless-US-1... #2'
-  type: vless
-  server: 2.27.197.1
-  port: 443
-  udp: true
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-  network: tcp
-  tls: true
-  servername: 1.1.1.1
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #4'
-  type: ss
-  server: 66.163.114.246
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
-  type: vless
-  server: 129.146.20.52
-  port: 52709
-  udp: true
-  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
+  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
   network: ws
   tls: false
-  servername: 129.146.20.52
+  servername: s2.subs.ccwu.cc
+  ws-opts:
+    path: /?ed=2048fp=chromesecurity=tls
+    headers:
+      Host: s2.subs.ccwu.cc
+- name: 巴西圣保罗+CloudFlare节点
+  type: vless
+  server: 188.114.96.9
+  port: 443
+  udp: true
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  network: ws
+  tls: true
+  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: 美国+CloudFlare节点
+  type: vless
+  server: 104.26.14.111
+  port: 2096
+  udp: true
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  network: ws
+  tls: true
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  ws-opts:
+    path: /novels/torrent/teacher/pasargadco
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- name: 美国+CloudFlare节点
+  type: vless
+  server: 104.17.145.145
+  port: 2096
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: mohammad38526.pages.dev
   ws-opts:
     path: /
     headers:
-      Host: 129.146.20.52
+      Host: mohammad38526.pages.dev
+- name: 美国+CloudFlare节点
+  type: vless
+  server: 104.18.26.217
+  port: 443
+  udp: true
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  network: ws
+  tls: true
+  servername: wallweb6.pages.dev
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: wallweb6.pages.dev
+- name: 美国+亚利桑那州马里科帕县菲尼克斯市Nobis技术集团有限公司
+  type: trojan
+  server: 108.62.160.192
+  port: 8443
+  udp: true
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- name: 美国+CloudFlare节点
+  type: vless
+  server: 172.67.74.177
+  port: 2096
+  udp: true
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  network: ws
+  tls: true
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  ws-opts:
+    path: /novels/torrent/teacher/pasargadco
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- name: '🏳[www.v2nodes.com] vless- #1'
+  type: vless
+  server: 104.21.46.87
+  port: 443
+  udp: true
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  network: ws
+  tls: true
+  servername: lunex.zonexbest.xyz
+  ws-opts:
+    path: /Lunexfp=chrome
+    headers:
+      Host: lunex.zonexbest.xyz
+- name: 美国+CloudFlare节点
+  type: vless
+  server: 104.26.6.109
+  port: 2053
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: pilot4f8f.pages.dev
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: pilot4f8f.pages.dev
+- name: 美国1|@ripaojiedian
+  type: vless
+  server: 172.235.58.87
+  port: 443
+  udp: true
+  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: 美国3|@ripaojiedian
+  type: vless
+  server: 172.233.137.94
+  port: 443
+  udp: true
+  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: US VLESS-17 | free-nodes
+  type: vless
+  server: 107.172.214.195
+  port: 443
+  udp: true
+  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
+  network: tcp
+  tls: true
+  servername: academy.nvidia.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo
+    short-id: ''
+- name: US - zhuhai.uk 02
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  udp: true
+- name: US - zhuhai.uk 04
+  type: http
+  server: 138.199.35.202
+  port: 9002
+  udp: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 38.95.111.226
+  port: 9443
+  udp: true
 - name: US_speednode_0183
   type: vless
   server: 140.174.60.5
@@ -319,11 +240,20 @@ proxies:
   network: tcp
   tls: true
   servername: www.cloudflare.com
-- name: CA - zhuhai.uk 02
-  type: http
-  server: 142.44.210.129
-  port: 443
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
+  type: ss
+  server: 185.116.173.9
+  port: 19999
   udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #2'
+  type: ss
+  server: 185.116.173.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 美国|@ripaojiedian
   type: vless
   server: 172.235.51.71
@@ -350,52 +280,72 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: US - zhuhai.uk
-  type: http
-  server: 138.199.35.217
-  port: 9002
-  udp: true
-- name: 美国3|@ripaojiedian
+- name: 美国+CloudFlare节点
   type: vless
-  server: 172.233.137.94
+  server: spsudu.pages.dev
   port: 443
   udp: true
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
   network: ws
   tls: true
-  servername: itunes.apple.com
+  servername: spsudu.pages.dev
   ws-opts:
-    path: /wsflow=
+    path: /
     headers:
-      Host: itunes.apple.com
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #2'
-  type: ss
-  server: 185.116.173.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
-  type: ss
-  server: 185.116.173.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US VLESS-58 | free-nodes
+      Host: spsudu.pages.dev
+- name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
   type: vless
-  server: 107.172.214.195
+  server: 129.146.20.52
+  port: 52709
+  udp: true
+  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
+  network: ws
+  tls: false
+  servername: 129.146.20.52
+  ws-opts:
+    path: /
+    headers:
+      Host: 129.146.20.52
+- name: '🇺🇸 美国 | USA #2'
+  type: vless
+  server: ridding-dreary.video-streams.org
   port: 443
   udp: true
-  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
-  network: tcp
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  network: ws
   tls: true
-  servername: academy.nvidia.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo
-    short-id: ''
-- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+  servername: ridding-dreary.video-streams.org
+  ws-opts:
+    path: /wsfp=chrome
+    headers:
+      Host: ridding-dreary.video-streams.org
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  type: vless
+  server: 172.66.214.132
+  port: 443
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: xx.jimobenpao.com
+- name: 美国+华盛顿州西雅图Hostwinds公司
+  type: vless
+  server: 104.168.152.26
+  port: 443
+  udp: true
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  network: ws
+  tls: true
+  servername: cf-1rm.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: cf-1rm.pages.dev
+- name: 🇸🇬[www.v2nodes.com] trojan-SG
   type: trojan
   server: www.wto.org
   port: 8443
@@ -408,52 +358,230 @@ proxies:
     path: /
     headers:
       Host: jiangjc.pages.dev
-- name: FR VLESS-12 | free-nodes
+- name: '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
   type: vless
-  server: us-tube-01.kolhoz.fuck-rkn.xyz
+  server: tool.toolfable.com
   port: 443
   udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  network: ws
+  tls: true
+  servername: tool.toolfable.com
+  ws-opts:
+    path: /70079ed6b1a3fp=chrome
+    headers:
+      Host: tool.toolfable.com
+- name: US - zhuhai.uk
+  type: http
+  server: 198.44.139.43
+  port: 9443
+  udp: true
+- name: 美国+CloudFlare节点
+  type: vless
+  server: spacex.com
+  port: 443
+  udp: true
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  network: ws
+  tls: true
+  servername: wallweb6.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb6.pages.dev
+- name: 美国+加利福尼亚州洛杉矶QuadraNet数据中心
+  type: vless
+  server: 66.154.108.187
+  port: 443
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  network: ws
+  tls: true
+  servername: v5-4b5.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: v5-4b5.pages.dev
+- name: 🇺🇸[www.v2nodes.com] ss-US-1627...
+  type: ss
+  server: 167.88.63.29
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  type: ss
+  server: 216.122.186.45
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] vless-CA-1...
+  type: vless
+  server: 178.93.212.106
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
-  servername: crops-video.download
+  servername: cloudflare.com
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-- name: 🇵🇱 波兰 | POL
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  type: ss
+  server: 178.93.212.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  type: ss
+  server: 178.93.212.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  type: ss
+  server: 178.93.212.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  type: ss
+  server: 178.93.212.153
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
+  type: ss
+  server: 178.93.212.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸 美国 | USA #1'
   type: vless
-  server: 84.75.64.238
+  server: 95.181.173.109
   port: 443
   udp: true
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  network: xhttp
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  network: tcp
   tls: true
-  servername: ad9b92x.pl4.fernpath.top
-  reality-opts:
-    public-key: U4KImCJ38rfcb5KnL4dTGstVuAtXcfek2SoMUn6mmyU
-    short-id: dfc038354e83b80e
-- name: 美国5|@ripaojiedian
-  type: trojan
-  server: 38.106.19.247
-  port: 22301
+  servername: cloudflare.com
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
+  type: ss
+  server: 178.93.212.63
+  port: 19999
   udp: true
-  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  sni: qwec35.sadmartini.com
-  skip-cert-verify: true
-- name: US VLESS-36 | free-nodes
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 03
+  type: http
+  server: 20.42.108.114
+  port: 443
+  udp: true
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  udp: true
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  udp: true
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #3'
+  type: ss
+  server: 23.108.41.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #4'
+  type: ss
+  server: 216.106.176.112
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #5'
+  type: ss
+  server: 188.208.49.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  type: ss
+  server: 67.220.74.31
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 06
+  type: http
+  server: 24.142.229.178
+  port: 8090
+  udp: true
+- name: 🇺🇸[www.v2nodes.com] ss-US-1626...
+  type: ss
+  server: 176.116.32.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国+CloudFlare节点
   type: vless
-  server: g.ferdolans.loc.cc
-  port: 80
+  server: snowflake.com
+  port: 443
   udp: true
-  uuid: 0d61c3c3-580b-4c3d-9a87-e8ba1f463b90
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
   network: ws
-  tls: false
-  servername: ferdolans7.gcorecdn.com
+  tls: true
+  servername: wallweb-4ez.pages.dev
   ws-opts:
-    path: /ferdolans7
+    path: /
     headers:
-      Host: ferdolans7.gcorecdn.com
+      Host: wallweb-4ez.pages.dev
+- name: MX - zhuhai.uk
+  type: socks5
+  server: 144.225.47.8
+  port: 42000
+  udp: true
+- name: CA - zhuhai.uk
+  type: http
+  server: 3.99.110.253
+  port: 443
+  udp: true
+- name: '🇹🇷 土耳其 | TUR #1'
+  type: vless
+  server: 54a2930ba989.salzivo.ir
+  port: 443
+  udp: true
+  uuid: 1e475b26-16d7-4436-85b2-de3c2da4f35e
+  network: tcp
+  tls: true
+  servername: office.net
 - name: 🇹🇭[www.v2nodes.com] vless-TH-1...
   type: vless
   server: aisplay.ais.co.th

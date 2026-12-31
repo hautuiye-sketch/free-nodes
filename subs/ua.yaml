@@ -1,5 +1,5 @@
 proxies:
-- name: 🇩🇪 德国 | DEU
+- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   type: vless
   server: 45.135.235.1
   port: 443
@@ -9,6 +9,6 @@ proxies:
   tls: true
   servername: permskiykray.click
   ws-opts:
-    path: /
+    path: /fp=chrome
     headers:
       Host: permskiykray.click

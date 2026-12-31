@@ -1,37 +1,31 @@
 proxies:
-- name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+- name: '🇩🇪 德国 | DEU #13'
+  type: vless
+  server: 31.77.248.237
+  port: 8443
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  network: tcp
+  tls: true
+  servername: fi1.relaysurf.icu
+- name: '🏳[www.v2nodes.com] ss- #6'
   type: ss
   server: 213.176.92.148
   port: 40647
   udp: true
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 未知 VLESS-34 | free-nodes
+- name: '🇬🇧 英国 | GBR #2'
   type: vless
-  server: fin1.nfnpx.online
+  server: 144.31.150.19
   port: 443
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   network: tcp
   tls: true
-  servername: fin1.nfnpx.online
+  servername: fi-outgress.cdn.msemse.ru
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-- name: 未知 VLESS-32 | free-nodes
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  network: tcp
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: 🇫🇮FI_1|4.0MB/s
+- name: '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   type: vless
   server: s.vnexjet.ir
   port: 9443
@@ -50,3 +44,12 @@ proxies:
   tls: true
   servername: 6eceedt.tr2.safetunn.shop
   flow: xtls-rprx-vision
+- name: '🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+  type: vless
+  server: f-input-1.kryvento.ir
+  port: 443
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  network: tcp
+  tls: true
+  servername: f-output-1.kryvento.ir

@@ -13,30 +13,13 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: AL - zhuhai.uk
-  type: http
-  server: 91.92.250.33
-  port: 443
-  udp: true
-- name: 🇦🇱[www.v2nodes.com] ss-AL-1490...
+- name: 🏳[www.v2nodes.com] ss-
   type: ss
   server: 130.49.189.158
   port: 43558
   udp: true
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 未知 VLESS-02 | free-nodes
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  network: tcp
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
 - name: 🇰🇿[www.v2nodes.com] vless-KZ-1...
   type: vless
   server: 2.27.130.64
@@ -46,18 +29,3 @@ proxies:
   network: tcp
   tls: false
   servername: ''
-- name: 🇰🇿 哈萨克斯坦 | KAZ
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  udp: true
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: ''
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''

@@ -1,0 +1,6 @@
+proxies:
+- name: HR - zhuhai.uk
+  type: http
+  server: 154.47.29.161
+  port: 443
+  udp: true

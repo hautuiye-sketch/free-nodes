@@ -1,6 +1,0 @@
-proxies:
-- name: HK - zhuhai.uk
-  type: http
-  server: 151.242.183.28
-  port: 443
-  udp: true
