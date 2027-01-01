@@ -9,3 +9,15 @@ proxies:
   tls: true
   servername: tg.aerthion.ru
   flow: xtls-rprx-vision
+- name: 🇺🇸 美国 | USA
+  type: vless
+  server: areal6.greewebservices.ir
+  port: 6465
+  udp: true
+  uuid: ecf027e7-32c3-4f86-8c09-8db9a4380d54
+  network: tcp
+  tls: true
+  servername: play.googleapis.com
+  reality-opts:
+    public-key: 28Tvzbpj_mQ0Qeiie7xMAOUKdc6-a4GlvPy7y_Ww_WM
+    short-id: e3085d4fc679ba12

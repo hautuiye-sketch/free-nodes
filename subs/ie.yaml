@@ -1,8 +1,8 @@
 proxies:
-- name: 爱尔兰+都柏林Amazon数据中心
+- name: DE - zhuhai.uk 02
   type: ss
-  server: 34.245.193.127
+  server: 34.247.66.20
   port: 443
   udp: true
   cipher: 2022-blake3-chacha20-poly1305
-  password: crQ%2Fu2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8%3D
+  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=

@@ -1,11 +1,4 @@
 proxies:
-- name: '🏳[www.v2nodes.com] ss- #6'
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: '🇩🇪 德国 | DEU #13'
   type: vless
   server: 31.77.248.237
@@ -25,7 +18,33 @@ proxies:
   tls: true
   servername: fi-outgress.cdn.msemse.ru
   flow: xtls-rprx-vision
-- name: '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: 144.31.150.26
+  port: 443
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  network: tcp
+  tls: true
+  servername: fi-outgress.cdn.msemse.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+- name: 🇩🇪 德国 | DEU
+  type: vless
+  server: 144.31.150.14
+  port: 443
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  network: tcp
+  tls: true
+  servername: fi-outgress.cdn.msemse.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+- name: '🏳[www.v2nodes.com] vless- #2'
   type: vless
   server: s.vnexjet.ir
   port: 9443
@@ -44,7 +63,7 @@ proxies:
   tls: true
   servername: 6eceedt.tr2.safetunn.shop
   flow: xtls-rprx-vision
-- name: '🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+- name: '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   type: vless
   server: f-input-1.kryvento.ir
   port: 443

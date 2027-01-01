@@ -1,5 +1,5 @@
 proxies:
-- name: '🏳[www.v2nodes.com] vless- #4'
+- name: '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
   type: vless
   server: 150.95.109.109
   port: 2086

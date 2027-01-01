@@ -1,6 +1,0 @@
-proxies:
-- name: BE - zhuhai.uk
-  type: http
-  server: 146.70.176.242
-  port: 443
-  udp: true

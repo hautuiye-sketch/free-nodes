@@ -22,3 +22,12 @@ proxies:
   tls: true
   servername: www.bing.com
   flow: xtls-rprx-vision
+- name: 🇷🇺RU_1|1.8MB/s
+  type: vless
+  server: 185.126.66.103
+  port: 8444
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  network: tcp
+  tls: true
+  servername: ru-366-72e2.tunel-to-russia.site

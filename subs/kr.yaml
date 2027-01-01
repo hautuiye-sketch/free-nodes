@@ -1,4 +1,35 @@
 proxies:
+- name: 🇰🇷 韩国 | KOR
+  type: vless
+  server: 8.220.219.254
+  port: 443
+  udp: true
+  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
+  network: ws
+  tls: false
+  servername: ''
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+- name: 🇰🇷 韩国 | KOR
+  type: vless
+  server: 43.202.192.75
+  port: 443
+  udp: true
+  uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890
+  network: tcp
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ
+    short-id: 5de9fa4747c27016
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  udp: true
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   type: vless
   server: 152.69.226.63
@@ -12,38 +43,41 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-  udp: true
 - name: 韩国|@ripaojiedian
   type: vless
-  server: 107.149.126.51
-  port: 443
+  server: 152.67.211.114
+  port: 58337
   udp: true
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
-  network: tcp
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  network: ws
   tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-- name: NL - zhuhai.uk 04
+  servername: firefly-free-nodes-91k.pages.dev
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+- name: 🇰🇷 韩国 | KOR
   type: vless
-  server: bd5ba9t.nl7.fenwould.pics
+  server: 3.39.252.211
   port: 443
   udp: true
-  uuid: 9b3c2648-fc92-4f29-bfbd-c1e34bbfb744
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
-  servername: ''
+  servername: weolt.weolbu.com
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 1MaVTrmBYQN8aejEdIL-bbvzId9MVtk6elBuC0pU7Cc
-    short-id: 8ba45f443b3b7fb9
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+- name: 🇳🇱 荷兰 | NLD
+  type: vless
+  server: 31691bg.nl19.velvetoak.icu
+  port: 443
+  udp: true
+  uuid: b1bf111a-d45f-4529-8461-c97ff9896513
+  network: grpc
+  tls: true
+  servername: 31691bg.nl19.velvetoak.icu
+  reality-opts:
+    public-key: hEDeebXZg0sLXpfD3mXYxkQ4xD2ffv4dCRryiiYVAHk
+    short-id: 86f4d56626be8838
