@@ -1,35 +1,43 @@
 proxies:
-- name: 🇺🇸[www.v2nodes.com] vless-US-1...
+- name: '🏳[www.v2nodes.com] vless- #1'
   type: vless
-  server: 129.146.20.52
-  port: 52709
-  udp: true
-  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
-  network: ws
-  tls: false
-  servername: 129.146.20.52
-  ws-opts:
-    path: /
-    headers:
-      Host: 129.146.20.52
-- name: US VLESS-02 | free-nodes
-  type: vless
-  server: 129.153.122.50
+  server: 104.21.46.87
   port: 443
   udp: true
-  uuid: 71358559-2d34-4ba3-b58e-39d2509e5638
-  network: tcp
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  network: ws
   tls: true
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY
-    short-id: d38c896e2b8f946d
-- name: US - zhuhai.uk
-  type: http
-  server: 138.199.35.215
-  port: 9002
+  servername: lunex.zonexbest.xyz
+  ws-opts:
+    path: /Lunexfp=chrome
+    headers:
+      Host: lunex.zonexbest.xyz
+- name: 香港2|@ripaojiedian
+  type: vless
+  server: 104.17.182.135
+  port: 443
   udp: true
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  network: ws
+  tls: true
+  servername: firefly04.pages.dev
+  ws-opts:
+    path: /FireflyIsTrueflow=
+    headers:
+      Host: firefly04.pages.dev
+- name: US - zhuhai.uk 05
+  type: vless
+  server: 151.101.1.242
+  port: 443
+  udp: true
+  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
+  network: ws
+  tls: true
+  servername: piracy-android.video-streams.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
 - name: 🇸🇬[www.v2nodes.com] vless-SG-2...
   type: vless
   server: 104.26.13.31
@@ -56,19 +64,6 @@ proxies:
     path: /?ed=2048fp=chromesecurity=tls
     headers:
       Host: s2.subs.ccwu.cc
-- name: '🏳[www.v2nodes.com] vless- #1'
-  type: vless
-  server: 104.21.46.87
-  port: 443
-  udp: true
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  network: ws
-  tls: true
-  servername: lunex.zonexbest.xyz
-  ws-opts:
-    path: /Lunexfp=chrome
-    headers:
-      Host: lunex.zonexbest.xyz
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   type: vless
   server: 104.19.0.1
@@ -82,41 +77,19 @@ proxies:
     path: /cdnwssecurity=tls
     headers:
       Host: orc.a56.me
-- name: 美国|@ripaojiedian
+- name: 🇺🇸 美国 | USA
   type: vless
-  server: 172.235.51.71
+  server: 172.66.0.1
   port: 443
   udp: true
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  uuid: fa2031da-273e-40da-8a06-54ab1f2b182e
   network: ws
   tls: true
-  servername: itunes.apple.com
+  servername: jlq1991.pages.dev
   ws-opts:
-    path: /wsflow=
+    path: /?ed=2048
     headers:
-      Host: itunes.apple.com
-- name: 美国3|@ripaojiedian
-  type: vless
-  server: 172.233.137.94
-  port: 443
-  udp: true
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: US_speednode_0187
-  type: vless
-  server: 108.181.14.35
-  port: 443
-  udp: true
-  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
+      Host: jlq1991.pages.dev
 - name: 🇺🇸 美国 | USA
   type: vmess
   server: 104.18.86.131
@@ -147,30 +120,6 @@ proxies:
       Host: magic-c1j.pages.dev
 - name: 🇺🇸 美国 | USA
   type: vmess
-  server: 45.43.192.24
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: 🇺🇸 美国 | USA
-  type: vless
-  server: 216.36.104.172
-  port: 443
-  udp: true
-  uuid: a28bb68e-eb8b-41b1-b6c8-5deaf2990752
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: PNSruSTZOrwZuhZY_ZWqT4sZLa_21a7liLtXD3yd1i4
-    short-id: a5a42e66edf5db1f
-- name: 🇺🇸 美国 | USA
-  type: vmess
   server: 104.19.60.16
   port: 443
   udp: true
@@ -184,174 +133,6 @@ proxies:
     path: /vmess-argo
     headers:
       Host: rn.cc1209.sryze.cc
-- name: 马来西亚+吉隆坡Cloudflare+Warp节点
-  type: vless
-  server: 8.39.125.128
-  port: 2053
-  udp: true
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  network: ws
-  tls: true
-  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  ws-opts:
-    path: /pictures/channels/pasargadco
-    headers:
-      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: 美国+CloudFlare节点
-  type: vless
-  server: 172.67.67.89
-  port: 2096
-  udp: true
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  network: ws
-  tls: true
-  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  ws-opts:
-    path: /novels/torrent/teacher/pasargadco
-    headers:
-      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: 美国+CloudFlare节点
-  type: vless
-  server: 104.26.14.111
-  port: 2053
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: pilot4f8f.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: pilot4f8f.pages.dev
-- name: 美国+CloudFlare节点
-  type: vless
-  server: 104.17.158.188
-  port: 2053
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: pilot4f8f.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: pilot4f8f.pages.dev
-- name: 美国+CloudFlare节点
-  type: vless
-  server: 104.17.145.145
-  port: 2053
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: pilot4f8f.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: pilot4f8f.pages.dev
-- name: 美国+CloudFlare节点
-  type: vless
-  server: 104.26.6.109
-  port: 2053
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: pilot4f8f.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: pilot4f8f.pages.dev
-- name: 美国+CloudFlare节点
-  type: vless
-  server: 104.19.45.16
-  port: 2096
-  udp: true
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  network: ws
-  tls: true
-  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: US - zhuhai.uk 02
-  type: http
-  server: 138.199.35.201
-  port: 9002
-  udp: true
-- name: US - zhuhai.uk 03
-  type: http
-  server: 138.199.35.202
-  port: 9002
-  udp: true
-- name: US - zhuhai.uk 05
-  type: http
-  server: 138.199.35.210
-  port: 9002
-  udp: true
-- name: 美国2|@ripaojiedian
-  type: vless
-  server: 172.235.50.209
-  port: 443
-  udp: true
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: 美国1|@ripaojiedian
-  type: vless
-  server: 172.235.58.87
-  port: 443
-  udp: true
-  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: 香港2|@ripaojiedian
-  type: vless
-  server: 104.17.182.135
-  port: 443
-  udp: true
-  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
-  network: ws
-  tls: true
-  servername: firefly04.pages.dev
-  ws-opts:
-    path: /FireflyIsTrueflow=
-    headers:
-      Host: firefly04.pages.dev
-- name: 🇺🇸 美国 | USA
-  type: vless
-  server: 172.66.0.1
-  port: 443
-  udp: true
-  uuid: fa2031da-273e-40da-8a06-54ab1f2b182e
-  network: ws
-  tls: true
-  servername: jlq1991.pages.dev
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: jlq1991.pages.dev
-- name: 🇺🇸 美国 | USA
-  type: vless
-  server: 23.27.245.207
-  port: 443
-  udp: true
-  uuid: 82f959c3-f99f-4357-ab2b-f779e14e6676
-  network: tcp
-  tls: true
-  servername: 23.27.245.207.sslip.io
-  flow: xtls-rprx-vision
 - name: 🇩🇪 德国 | DEU
   type: vless
   server: openai.com
@@ -365,24 +146,32 @@ proxies:
     path: /ghortangooleh
     headers:
       Host: mizan.testupload.ir
-- name: 🇺🇸 美国 | USA
+- name: '🇺🇸 美国 | USA #2'
   type: vless
-  server: 38.246.235.82
-  port: 2053
-  udp: true
-  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
-  network: tcp
-  tls: true
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
-    short-id: f8296be629de3832
-- name: US - zhuhai.uk 06
-  type: http
-  server: 162.243.146.243
+  server: ridding-dreary.video-streams.org
   port: 443
   udp: true
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  network: ws
+  tls: true
+  servername: ridding-dreary.video-streams.org
+  ws-opts:
+    path: /wsfp=chrome
+    headers:
+      Host: ridding-dreary.video-streams.org
+- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  udp: true
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  sni: jiangjc.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
 - name: 美国5|@ripaojiedian
   type: vless
   server: 47.77.185.194
@@ -409,116 +198,23 @@ proxies:
   reality-opts:
     public-key: jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo
     short-id: ''
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
-  type: ss
-  server: 185.116.173.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #2'
-  type: ss
-  server: 185.116.173.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国+CloudFlare节点
+- name: 美国|@ripaojiedian
   type: vless
-  server: snowflake.com
+  server: 172.235.51.71
   port: 443
   udp: true
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
   network: ws
   tls: true
-  servername: wallweb-4ez.pages.dev
+  servername: itunes.apple.com
   ws-opts:
-    path: /
+    path: /wsflow=
     headers:
-      Host: wallweb-4ez.pages.dev
-- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-  type: ss
-  server: 216.122.186.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸[www.v2nodes.com] ss-US-1627...
-  type: ss
-  server: 167.88.63.29
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #3'
-  type: ss
-  server: 23.108.41.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #9'
-  type: ss
-  server: 67.220.74.31
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国+加利福尼亚州洛杉矶QuadraNet数据中心
-  type: vless
-  server: 66.154.108.187
-  port: 443
-  udp: true
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  network: ws
-  tls: true
-  servername: v5-4b5.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: v5-4b5.pages.dev
-- name: US - zhuhai.uk 07
-  type: http
-  server: 24.225.10.211
-  port: 443
-  udp: true
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #4'
-  type: ss
-  server: 216.106.176.112
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
-  type: vless
-  server: tool.toolfable.com
-  port: 443
-  udp: true
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  network: ws
-  tls: true
-  servername: tool.toolfable.com
-  ws-opts:
-    path: /70079ed6b1a3fp=chrome
-    headers:
-      Host: tool.toolfable.com
-- name: 罗马尼亚+V2CROSS.COM
-  type: vless
-  server: 178.156.139.174
-  port: 443
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
+      Host: itunes.apple.com
 - name: 🇺🇸 美国 | USA
   type: vmess
-  server: 38.91.100.217
-  port: 1270
+  server: 45.43.192.24
+  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -526,23 +222,132 @@ proxies:
   network: tcp
   tls: true
   servername: ''
-- name: '🏳[www.v2nodes.com] ss- #1'
+- name: US - zhuhai.uk 02
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  udp: true
+- name: 美国1|@ripaojiedian
+  type: vless
+  server: 172.235.58.87
+  port: 443
+  udp: true
+  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: US_speednode_0187
+  type: vless
+  server: 108.181.14.35
+  port: 443
+  udp: true
+  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+- name: 🇺🇸 美国 | USA
+  type: vless
+  server: 216.36.104.172
+  port: 443
+  udp: true
+  uuid: a28bb68e-eb8b-41b1-b6c8-5deaf2990752
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PNSruSTZOrwZuhZY_ZWqT4sZLa_21a7liLtXD3yd1i4
+    short-id: a5a42e66edf5db1f
+- name: 🇺🇸 美国 | USA
+  type: vless
+  server: 23.27.245.207
+  port: 443
+  udp: true
+  uuid: 82f959c3-f99f-4357-ab2b-f779e14e6676
+  network: tcp
+  tls: true
+  servername: 23.27.245.207.sslip.io
+  flow: xtls-rprx-vision
+- name: 🇺🇸 美国 | USA
+  type: vless
+  server: 38.246.235.82
+  port: 2053
+  udp: true
+  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
+  network: tcp
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
+    short-id: f8296be629de3832
+- name: US - zhuhai.uk
+  type: http
+  server: 38.95.111.226
+  port: 9443
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
   type: ss
-  server: 178.93.212.27
+  server: 185.116.173.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸[www.v2nodes.com] vless-US-1...
+  type: vless
+  server: 129.146.20.52
+  port: 52709
+  udp: true
+  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
+  network: ws
+  tls: false
+  servername: 129.146.20.52
+  ws-opts:
+    path: /
+    headers:
+      Host: 129.146.20.52
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #2'
+  type: ss
+  server: 185.116.173.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国4|@ripaojiedian
+  type: vmess
+  server: guanwang.awsno.com
+  port: 443
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US - zhuhai.uk 04
+  type: vless
+  server: minimize-evenness.cdn-content.com
+  port: 443
+  udp: true
+  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
+  network: ws
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
 - name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
   type: ss
   server: 178.93.212.198
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  type: ss
-  server: 178.93.212.117
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -561,19 +366,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸 美国 | USA #2'
-  type: vless
-  server: ridding-dreary.video-streams.org
-  port: 443
-  udp: true
-  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
-  network: ws
-  tls: true
-  servername: ridding-dreary.video-streams.org
-  ws-opts:
-    path: /wsfp=chrome
-    headers:
-      Host: ridding-dreary.video-streams.org
 - name: 🇨🇦[www.v2nodes.com] vless-CA-1...
   type: vless
   server: 178.93.212.106
@@ -591,9 +383,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
   type: ss
-  server: 178.93.212.63
+  server: 178.93.212.117
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -605,20 +397,65 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #5'
+- name: '🏳[www.v2nodes.com] ss- #1'
   type: ss
-  server: 188.208.49.18
+  server: 178.93.212.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸[www.v2nodes.com] ss-US-1626...
+- name: 🇺🇸[www.v2nodes.com] ss-US-1627...
   type: ss
-  server: 176.116.32.9
+  server: 167.88.63.29
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #4'
+  type: ss
+  server: 216.106.176.112
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 | USA
+  type: vmess
+  server: 38.91.100.217
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
+  type: ss
+  server: 178.93.212.63
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  type: ss
+  server: 216.122.186.45
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+  type: vless
+  server: tool.toolfable.com
+  port: 443
+  udp: true
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  network: ws
+  tls: true
+  servername: tool.toolfable.com
+  ws-opts:
+    path: /70079ed6b1a3fp=chrome
+    headers:
+      Host: tool.toolfable.com
 - name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
   type: ss
   server: 51.79.85.185
@@ -633,34 +470,55 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
-- name: 美国4|@ripaojiedian
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #3'
+  type: ss
+  server: 23.108.41.72
+  port: 19999
   udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸[www.v2nodes.com] ss-US-1626...
+  type: ss
+  server: 176.116.32.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #9'
+  type: ss
+  server: 67.220.74.31
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸[www.v2nodes.com] ss-US-1627... #5'
+  type: ss
+  server: 188.208.49.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CL - zhuhai.uk 01
+  type: vless
+  server: 207.210.103.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
   tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR - zhuhai.uk
   type: trojan
-  server: www.wto.org
-  port: 8443
+  server: Sclass-A1.catcat321.com
+  port: 20088
   udp: true
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  sni: jiangjc.pages.dev
+  password: e8f019dd-e3d6-4af4-a8ef-1c3431c74fb7
+  sni: hk.catxstar.com
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: jiangjc.pages.dev
 - name: '🇹🇷 土耳其 | TUR #1'
   type: vless
   server: 54a2930ba989.salzivo.ir
@@ -670,19 +528,14 @@ proxies:
   network: tcp
   tls: true
   servername: office.net
-- name: 美国+CloudFlare节点
-  type: vless
-  server: cf.130519.xyz
+- name: 🇺🇸 美国 | USA
+  type: hysteria2
+  server: yukari.leeinx.com
   port: 443
   udp: true
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  network: ws
-  tls: true
-  servername: cf-1rm.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: cf-1rm.pages.dev
+  password: ''
+  sni: yukari.leeinx.com
+  skip-cert-verify: true
 - name: 🇹🇭[www.v2nodes.com] vless-TH-1...
   type: vless
   server: aisplay.ais.co.th
@@ -696,11 +549,3 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇺🇸 美国 | USA
-  type: hysteria2
-  server: yukari.leeinx.com
-  port: 443
-  udp: true
-  password: ''
-  sni: yukari.leeinx.com
-  skip-cert-verify: true

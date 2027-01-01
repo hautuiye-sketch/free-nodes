@@ -1,0 +1,6 @@
+proxies:
+- name: LU - zhuhai.uk
+  type: http
+  server: 185.221.132.242
+  port: 443
+  udp: true

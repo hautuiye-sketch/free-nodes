@@ -25,24 +25,19 @@ proxies:
   reality-opts:
     public-key: DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ
     short-id: 5de9fa4747c27016
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-  udp: true
-- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+- name: 韩国2|@ripaojiedian
   type: vless
-  server: 152.69.226.63
-  port: 25555
+  server: 124.57.36.207
+  port: 37020
   udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
   network: ws
-  tls: false
-  servername: ''
+  tls: true
+  servername: firefly-free-nodes.pages.dev
   ws-opts:
-    path: /
+    path: /flow=
     headers:
-      Host: ''
+      Host: firefly-free-nodes.pages.dev
 - name: 韩国|@ripaojiedian
   type: vless
   server: 152.67.211.114
@@ -56,19 +51,6 @@ proxies:
     path: /flow=
     headers:
       Host: firefly-free-nodes-91k.pages.dev
-- name: 🇰🇷 韩国 | KOR
-  type: vless
-  server: 3.39.252.211
-  port: 443
-  udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
-  servername: weolt.weolbu.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
 - name: 🇳🇱 荷兰 | NLD
   type: vless
   server: 31691bg.nl19.velvetoak.icu
@@ -81,3 +63,16 @@ proxies:
   reality-opts:
     public-key: hEDeebXZg0sLXpfD3mXYxkQ4xD2ffv4dCRryiiYVAHk
     short-id: 86f4d56626be8838
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  tls: false
+  servername: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: ''

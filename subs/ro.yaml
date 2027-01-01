@@ -1,0 +1,14 @@
+proxies:
+- name: 罗马尼亚+V2CROSS.COM
+  type: vless
+  server: 81.180.93.162
+  port: 858
+  udp: true
+  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
+  network: tcp
+  tls: true
+  servername: mobile.telekom.ro
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE
+    short-id: b25fad35f7a026d8

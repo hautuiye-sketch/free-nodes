@@ -1,0 +1,14 @@
+proxies:
+- name: DE - zhuhai.uk 01
+  type: vless
+  server: 48.102.236.10
+  port: 2083
+  udp: true
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  network: ws
+  tls: true
+  servername: ''
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: ''

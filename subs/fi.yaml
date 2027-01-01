@@ -20,7 +20,7 @@ proxies:
   flow: xtls-rprx-vision
 - name: 🇩🇪 德国 | DEU
   type: vless
-  server: 144.31.150.26
+  server: 144.31.150.14
   port: 443
   udp: true
   uuid: 06285b43-b428-4512-9e49-715154406d4a
@@ -33,7 +33,7 @@ proxies:
     short-id: 56cf3d9448b626bf
 - name: 🇩🇪 德国 | DEU
   type: vless
-  server: 144.31.150.14
+  server: 144.31.150.26
   port: 443
   udp: true
   uuid: 06285b43-b428-4512-9e49-715154406d4a

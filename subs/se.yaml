@@ -29,6 +29,16 @@ proxies:
   network: grpc
   tls: true
   servername: 138-124-86-230.sslip.io
+- name: '🇸🇪 瑞典 | SWE #1'
+  type: vless
+  server: 82.41.162.192
+  port: 443
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  network: tcp
+  tls: true
+  servername: ad3b88t.se5.h1clayd.shop
+  flow: xtls-rprx-vision
 - name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
   type: ss
   server: 151.247.88.27
@@ -57,16 +67,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇪 瑞典 | SWE #1'
-  type: vless
-  server: 82.41.162.192
-  port: 443
-  udp: true
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  network: tcp
-  tls: true
-  servername: ad3b88t.se5.h1clayd.shop
-  flow: xtls-rprx-vision
 - name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   type: vless
   server: sw3.abyssguard.online

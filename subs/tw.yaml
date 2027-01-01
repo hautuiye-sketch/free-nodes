@@ -1,22 +1,4 @@
 proxies:
-- name: 🇹🇼 台湾2|@ripaojiedian
-  type: trojan
-  server: zephyr-tw1.bpca2026.top
-  port: 443
-  udp: true
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  sni: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-- name: TW - zhuhai.uk
-  type: http
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-  udp: true
 - name: 🇻🇳[www.v2nodes.com] vless-VN-1...
   type: vless
   server: prem-n1.go-cdn.dev
@@ -37,16 +19,29 @@ proxies:
   tls: true
   servername: prem.pythoncdn.com
   flow: xtls-rprx-vision-udp443-udp443
-- name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
+- name: 🇹🇼 台湾2|@ripaojiedian
+  type: trojan
+  server: zephyr-tw1.bpca2026.top
+  port: 443
+  udp: true
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  sni: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+- name: 🇬🇧[www.v2nodes.com] vless-GB-1...
   type: vless
   server: prem-n1.go-cdn.dev
   port: 34038
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
   network: tcp
   tls: true
   servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision-udp443-udp443
+  flow: xtls-rprx-vision
 - name: 🇭🇰[www.v2nodes.com] vless-HK-1...
   type: vless
   server: prem-n1.go-cdn.dev
@@ -57,22 +52,22 @@ proxies:
   tls: true
   servername: prem.pythoncdn.com
   flow: xtls-rprx-vision
+- name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
+  type: vless
+  server: prem-n1.go-cdn.dev
+  port: 34038
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
+  network: tcp
+  tls: true
+  servername: prem.pythoncdn.com
+  flow: xtls-rprx-vision-udp443-udp443
 - name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   type: vless
   server: prem-n1.go-cdn.dev
   port: 34038
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289
-  network: tcp
-  tls: true
-  servername: prem.pythoncdn.com
-  flow: xtls-rprx-vision
-- name: 🇬🇧[www.v2nodes.com] vless-GB-1...
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
   network: tcp
   tls: true
   servername: prem.pythoncdn.com
