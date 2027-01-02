@@ -1,19 +1,10 @@
 proxies:
-- name: 🇯🇵[www.v2nodes.com] vless-JP-1...
+- name: 日本5|@ripaojiedian
   type: vless
-  server: 23.175.24.62
+  server: 139.162.116.131
   port: 443
   udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-  network: tcp
-  tls: false
-  servername: ''
-- name: 日本4|@ripaojiedian
-  type: vless
-  server: 139.162.91.247
-  port: 443
-  udp: true
-  uuid: e7fed8d9-9f77-4057-a37c-c4e3c13f4d00
+  uuid: 97fd035c-1158-47f4-bc36-3f90f4e907fd
   network: ws
   tls: true
   servername: itunes.apple.com
@@ -21,26 +12,19 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: 日本3|@ripaojiedian
+- name: '🇯🇵 日本 | JPN #1'
   type: vless
-  server: 139.162.90.40
+  server: 35.78.169.69
   port: 443
   udp: true
-  uuid: 11e7d5a9-f018-45e7-8596-40310de58605
+  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
   network: ws
   tls: true
-  servername: itunes.apple.com
+  servername: magic-c1j.pages.dev
   ws-opts:
-    path: /wsflow=
+    path: /fp=chrome
     headers:
-      Host: itunes.apple.com
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  type: ss
-  server: 8.216.18.167
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
+      Host: magic-c1j.pages.dev
 - name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
   type: ss
   server: 8.216.15.30
@@ -48,29 +32,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: 请加电报群防止失联
-  type: vless
-  server: 43.170.8.95
-  port: 443
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
   type: ss
-  server: 8.211.174.60
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  type: ss
-  server: 8.216.16.102
+  server: 8.211.130.59
   port: 5555
   udp: true
   cipher: aes-256-gcm
@@ -82,6 +46,13 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  type: ss
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
 - name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
   type: ss
   server: 8.216.14.14
@@ -89,30 +60,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   type: ss
-  server: 8.216.18.189
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  type: ss
-  server: 8.216.9.42
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  type: ss
-  server: 8.216.18.170
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
-  type: ss
-  server: 8.211.130.59
+  server: 8.216.9.154
   port: 5555
   udp: true
   cipher: aes-256-gcm
@@ -141,6 +91,35 @@ proxies:
 - name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
   type: ss
   server: 8.216.14.94
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 日本3|@ripaojiedian
+  type: vless
+  server: 139.162.90.40
+  port: 443
+  udp: true
+  uuid: 11e7d5a9-f018-45e7-8596-40310de58605
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵[www.v2nodes.com] vless-JP-1...
+  type: vless
+  server: 23.175.24.62
+  port: 443
+  udp: true
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  network: tcp
+  tls: false
+  servername: ''
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  type: ss
+  server: 8.216.9.42
   port: 5555
   udp: true
   cipher: aes-256-gcm
@@ -185,86 +164,6 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: 日本5|@ripaojiedian
-  type: vless
-  server: 139.162.116.131
-  port: 443
-  udp: true
-  uuid: 97fd035c-1158-47f4-bc36-3f90f4e907fd
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: '🇯🇵 日本 | JPN #1'
-  type: vless
-  server: 35.78.169.69
-  port: 443
-  udp: true
-  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
-  network: ws
-  tls: true
-  servername: magic-c1j.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: magic-c1j.pages.dev
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
-  type: ss
-  server: 8.209.245.25
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  type: ss
-  server: 8.216.17.52
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  type: ss
-  server: 8.216.6.19
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-- name: JP - zhuhai.uk 02
-  type: vless
-  server: 64.204.49.141
-  port: 443
-  udp: true
-  uuid: 4288b4b0-8358-4f50-85e8-9b36c86c193d
-  network: tcp
-  tls: true
-  servername: ''
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2wucKlY1OgzcVNkXKPxVtvClLmdBVvWji0nLLeICFmw
-    short-id: 9ebfde4d8022766b
-- name: 日本|@ripaojiedian
-  type: vless
-  server: 45.76.207.73
-  port: 443
-  udp: true
-  uuid: 3783733f-8317-4d34-bee1-c600ce1033e5
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
 - name: '🇺🇸 美国 | USA #8'
   type: vmess
   server: 35.78.243.103
@@ -280,8 +179,104 @@ proxies:
     path: /vmess-argo
     headers:
       Host: rn.cc1209.sryze.cc
-- name: JP - zhuhai.uk
-  type: http
-  server: fan.571589.xyz
+- name: 请加电报群防止失联
+  type: vless
+  server: 43.170.8.95
   port: 443
   udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  type: ss
+  server: 8.211.174.60
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  type: ss
+  server: 8.216.16.102
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 日本4|@ripaojiedian
+  type: vless
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  uuid: e7fed8d9-9f77-4057-a37c-c4e3c13f4d00
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: 日本|@ripaojiedian
+  type: vless
+  server: 45.76.207.73
+  port: 443
+  udp: true
+  uuid: 3783733f-8317-4d34-bee1-c600ce1033e5
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 美国+V2CROSS.COM
+  type: vless
+  server: cst2423asjhdwgajas.0816bet.top
+  port: 443
+  udp: true
+  uuid: 0656dfce-6bdc-4dec-8c0b-c4a1291678e6
+  network: tcp
+  tls: true
+  servername: e-business.co.jp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PSZE2TrEOaMG-k4h-Q7k3891yIn0FY8BOedBnscnPC8
+    short-id: 0a8659461d

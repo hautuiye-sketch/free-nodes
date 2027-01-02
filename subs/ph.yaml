@@ -1,6 +1,0 @@
-proxies:
-- name: PH - zhuhai.uk
-  type: socks5
-  server: 103.18.230.166
-  port: 42000
-  udp: true

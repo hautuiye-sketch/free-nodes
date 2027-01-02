@@ -1,5 +1,5 @@
 proxies:
-- name: DE VLESS-07 | free-nodes
+- name: DE VLESS-05 | free-nodes
   type: vless
   server: 48.102.236.10
   port: 2083

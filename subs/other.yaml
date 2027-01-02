@@ -20,3 +20,16 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 伊朗+V2CROSS.COM
+  type: vless
+  server: 176.12.79.55
+  port: 443
+  udp: true
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+  network: tcp
+  tls: true
+  servername: kz2.s812331.shop
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: a42edba9fd083572

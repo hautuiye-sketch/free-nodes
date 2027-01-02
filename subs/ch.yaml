@@ -1,11 +1,4 @@
 proxies:
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
-  type: ss
-  server: 178.94.213.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭CH_2|2.8MB/s
   type: vless
   server: 178.94.213.7
@@ -35,3 +28,10 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision-udp443
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  type: ss
+  server: 178.94.213.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

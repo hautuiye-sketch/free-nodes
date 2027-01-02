@@ -12,6 +12,19 @@ proxies:
     path: /ws
     headers:
       Host: ''
+- name: 韩国2|@ripaojiedian
+  type: vless
+  server: 124.57.36.207
+  port: 37020
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  network: ws
+  tls: true
+  servername: firefly-free-nodes.pages.dev
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: firefly-free-nodes.pages.dev
 - name: '🇰🇷 韩国 | KOR #3'
   type: vless
   server: 43.202.192.75

@@ -1,14 +1,4 @@
 proxies:
-- name: '🇩🇪 德国 | DEU #5'
-  type: vless
-  server: 144.31.150.14
-  port: 443
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  network: tcp
-  tls: true
-  servername: fi-outgress.cdn.msemse.ru
-  flow: xtls-rprx-vision
 - name: '🇩🇪 德国 | DEU #3'
   type: vless
   server: 144.31.150.26
@@ -19,15 +9,16 @@ proxies:
   tls: true
   servername: fi-outgress.cdn.msemse.ru
   flow: xtls-rprx-vision
-- name: '🏳[www.v2nodes.com] vless- #3'
+- name: '🇩🇪 德国 | DEU #5'
   type: vless
-  server: s.vnexjet.ir
-  port: 9443
+  server: 144.31.150.14
+  port: 443
   udp: true
-  uuid: VnexVpn
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   network: tcp
   tls: true
-  servername: s.vnexjet.ir
+  servername: fi-outgress.cdn.msemse.ru
+  flow: xtls-rprx-vision
 - name: 🇹🇷[www.v2nodes.com] vless-TR-1...
   type: vless
   server: 6eceedt.tr2.safetunn.shop

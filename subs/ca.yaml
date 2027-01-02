@@ -1,31 +1,5 @@
 proxies:
-- name: 巴西圣保罗+CloudFlare节点
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  udp: true
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  network: ws
-  tls: true
-  servername: ezaccess-project-f62c30.pages.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-- name: 巴西圣保罗+CloudFlare节点
-  type: vless
-  server: 188.114.97.6
-  port: 80
-  udp: true
-  uuid: e89f9d3c-d924-4684-ad0e-a1e9d8c780e7
-  network: ws
-  tls: false
-  servername: unnes.ac.id.r3xxe.eu.cc
-  ws-opts:
-    path: /sg-amz
-    headers:
-      Host: unnes.ac.id.r3xxe.eu.cc
-- name: US VLESS-04 | free-nodes
+- name: US VLESS-02 | free-nodes
   type: vless
   server: 151.101.1.242
   port: 443
@@ -45,16 +19,20 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦[www.v2nodes.com] vless-CA-1...
-  type: vless
-  server: 178.93.212.106
-  port: 52014
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
+  type: ss
+  server: 178.93.212.36
+  port: 19999
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   type: ss
   server: 178.93.212.153
@@ -62,27 +40,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  type: ss
-  server: 178.93.212.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] ss- #2'
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  udp: true
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
 - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   type: ss
   server: 178.93.212.72
@@ -97,20 +54,30 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
   type: ss
-  server: 178.93.212.117
+  server: 178.93.212.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
   type: ss
-  server: 178.93.212.36
+  server: 178.93.212.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦[www.v2nodes.com] vless-CA-1...
+  type: vless
+  server: 178.93.212.106
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
 - name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
   type: ss
   server: 51.222.12.127
@@ -118,3 +85,15 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
+- name: '🏳[www.v2nodes.com] ss- #2'
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  udp: true
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: US - zhuhai.uk 04
+  type: http
+  server: disp.oxylabs.io
+  port: 8002
+  udp: true

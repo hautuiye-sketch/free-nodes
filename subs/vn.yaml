@@ -1,9 +1,4 @@
 proxies:
-- name: VN - zhuhai.uk
-  type: socks5
-  server: 103.184.113.190
-  port: 62000
-  udp: true
 - name: '🏳[www.v2nodes.com] ss- #15'
   type: ss
   server: 123.31.38.177

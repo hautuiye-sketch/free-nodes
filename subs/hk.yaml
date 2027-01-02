@@ -1,42 +1,4 @@
 proxies:
-- name: 香港+ThinkDream数据中心
-  type: vless
-  server: 27.50.48.8
-  port: 443
-  udp: true
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  network: ws
-  tls: true
-  servername: vless2-8vx.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
-- name: 香港+数掘科技gfvps.cn数据中心
-  type: vless
-  server: 27.50.49.104
-  port: 443
-  udp: true
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  network: ws
-  tls: true
-  servername: vless2-8vx.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
-- name: HK - zhuhai.uk
-  type: socks5
-  server: 47.239.71.70
-  port: 11601
-  udp: true
-- name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸US_3|1.7MB/s
   type: vless
   server: 82.24.145.119
@@ -56,18 +18,42 @@ proxies:
   tls: true
   servername: www.microsoft.com
   flow: xtls-rprx-vision
-- name: HK - zhuhai.uk 02
-  type: anytls
-  server: hk1.wmcdn.top
-  port: 2022
+- name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  type: ss
+  server: 151.247.44.9
+  port: 19999
   udp: true
-- name: 香港|@ripaojiedian
-  type: vless
-  server: 191.223.39.205
-  port: 443
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
   udp: true
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇳🇴[www.v2nodes.com] trojan-NO-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇧🇪[www.v2nodes.com] trojan-BE-...
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+  sni: www.biliimg.com
+  skip-cert-verify: true

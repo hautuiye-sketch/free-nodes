@@ -1,123 +1,13 @@
 proxies:
-- name: 荷兰+V2CROSS.COM
+- name: '🇧🇷 巴西 | BRA #7'
   type: vless
-  server: 188.164.248.110
-  port: 443
-  udp: true
-  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
-  network: ws
-  tls: true
-  servername: imanvipreserved.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: imanvipreserved.pages.dev
-- name: '🇧🇷 巴西 | BRA #2'
-  type: vless
-  server: 18.239.83.214
+  server: 18.239.83.88
   port: 443
   udp: true
   uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
   network: tcp
   tls: true
   servername: uk.marzex-special.sbs
-- name: '🇳🇱 荷兰 | NLD #4'
-  type: vless
-  server: 18.239.83.193
-  port: 443
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  network: tcp
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: 🇳🇱[www.v2nodes.com] ss-NL-1618...
-  type: ss
-  server: 156.67.120.205
-  port: 51628
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-- name: '🇧🇷 巴西 | BRA #10'
-  type: vless
-  server: 18.239.83.102
-  port: 443
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  network: tcp
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: 法国+AMEN网络
-  type: vless
-  server: 85.10.147.85
-  port: 443
-  udp: true
-  uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f
-  network: tcp
-  tls: true
-  servername: vk.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
-    short-id: 7c41e6ab7c162a95
-- name: 🇳🇱[www.v2nodes.com] ss-NL-1626...
-  type: ss
-  server: 217.217.212.54
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇧🇷 巴西 | BRA #1'
-  type: vless
-  server: 18.239.83.168
-  port: 443
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  network: tcp
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: '🇳🇱 荷兰 | NLD #7'
-  type: vless
-  server: 18.239.83.226
-  port: 443
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  network: tcp
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: '🇳🇱 荷兰 | NLD #8'
-  type: vless
-  server: 18.239.83.65
-  port: 443
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  network: tcp
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: '🇧🇷 巴西 | BRA #6'
-  type: vless
-  server: 18.239.83.186
-  port: 443
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  network: tcp
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: '🇳🇱 荷兰 | NLD #5'
-  type: vless
-  server: 18.239.83.198
-  port: 443
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  network: tcp
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
-  type: ss
-  server: 217.217.212.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇳🇱 荷兰 | NLD #3'
   type: vless
   server: 18.239.83.151
@@ -136,29 +26,6 @@ proxies:
   network: tcp
   tls: true
   servername: uk.marzex-special.sbs
-- name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
-  type: ss
-  server: 193.29.139.198
-  port: 8080
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  type: vless
-  server: 79.182.39.16
-  port: 443
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  tls: true
-  servername: 15b171g.nl7.h1clayd.click
-- name: '🏳[www.v2nodes.com] ss- #11'
-  type: ss
-  server: 82.38.31.213
-  port: 8080
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: '🇧🇷 巴西 | BRA #8'
   type: vless
   server: 18.239.83.153
@@ -168,27 +35,24 @@ proxies:
   network: tcp
   tls: true
   servername: uk.marzex-special.sbs
-- name: '🏳[www.v2nodes.com] ss- #9'
-  type: ss
-  server: 82.38.31.181
-  port: 8080
+- name: '🇧🇷 巴西 | BRA #6'
+  type: vless
+  server: 18.239.83.186
+  port: 443
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱[www.v2nodes.com] ss-NL-1400...
-  type: ss
-  server: 178.83.185.156
-  port: 8080
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: tcp
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: '🇳🇱 荷兰 | NLD #7'
+  type: vless
+  server: 18.239.83.226
+  port: 443
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: '🏳[www.v2nodes.com] ss- #10'
-  type: ss
-  server: 82.38.31.216
-  port: 8080
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: tcp
+  tls: true
+  servername: uk.marzex-special.sbs
 - name: '🇧🇷 巴西 | BRA #5'
   type: vless
   server: 18.239.83.57
@@ -198,22 +62,49 @@ proxies:
   network: tcp
   tls: true
   servername: uk.marzex-special.sbs
-- name: '🇧🇷 巴西 | BRA #7'
+- name: '🇳🇱 荷兰 | NLD #4'
   type: vless
-  server: 18.239.83.88
+  server: 18.239.83.193
   port: 443
   udp: true
   uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
   network: tcp
   tls: true
   servername: uk.marzex-special.sbs
-- name: 🇳🇱[www.v2nodes.com] ss-NL-1452...
-  type: ss
-  server: 82.38.31.203
-  port: 8080
+- name: '🇳🇱 荷兰 | NLD #8'
+  type: vless
+  server: 18.239.83.65
+  port: 443
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: tcp
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
+  type: ss
+  server: 217.217.212.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇧🇷 巴西 | BRA #1'
+  type: vless
+  server: 18.239.83.168
+  port: 443
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: tcp
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: '🇳🇱 荷兰 | NLD #5'
+  type: vless
+  server: 18.239.83.198
+  port: 443
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: tcp
+  tls: true
+  servername: uk.marzex-special.sbs
 - name: '🇳🇱 荷兰 | NLD #1'
   type: vless
   server: 95.155.131.115
@@ -224,9 +115,18 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-- name: '🇧🇷 巴西 | BRA #3'
+- name: '🇧🇷 巴西 | BRA #10'
   type: vless
-  server: 18.239.83.225
+  server: 18.239.83.102
+  port: 443
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: tcp
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: '🇧🇷 巴西 | BRA #2'
+  type: vless
+  server: 18.239.83.214
   port: 443
   udp: true
   uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
@@ -242,3 +142,104 @@ proxies:
   network: tcp
   tls: false
   servername: ''
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1626...
+  type: ss
+  server: 217.217.212.54
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1618...
+  type: ss
+  server: 156.67.120.205
+  port: 51628
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+- name: '🇧🇷 巴西 | BRA #3'
+  type: vless
+  server: 18.239.83.225
+  port: 443
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: tcp
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  type: vless
+  server: 79.182.39.16
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: grpc
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+- name: 美国+V2CROSS.COM
+  type: vless
+  server: 143.203.216.2
+  port: 8443
+  udp: true
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+  network: tcp
+  tls: true
+  servername: max.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
+    short-id: ddb96e4b4dc953d5
+- name: '🏳[www.v2nodes.com] ss- #9'
+  type: ss
+  server: 82.38.31.181
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1452...
+  type: ss
+  server: 82.38.31.203
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1400...
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  type: ss
+  server: 82.38.31.201
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🏳[www.v2nodes.com] ss- #10'
+  type: ss
+  server: 82.38.31.216
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🏳[www.v2nodes.com] ss- #11'
+  type: ss
+  server: 82.38.31.213
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
+  type: ss
+  server: 193.29.139.198
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  type: ss
+  server: 82.38.31.178
+  port: 8080
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
