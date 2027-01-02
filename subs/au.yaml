@@ -1,5 +1,18 @@
 proxies:
-- name: 🇦🇺[www.v2nodes.com] ss-AU-1625...
+- name: 乌克兰+V2CROSS.COM
+  type: vless
+  server: 2.58.104.10
+  port: 8443
+  udp: true
+  uuid: c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7
+  network: ws
+  tls: true
+  servername: guy.guyubai.dpdns.org
+  ws-opts:
+    path: /pyip=162.158.218.160
+    headers:
+      Host: guy.guyubai.dpdns.org
+- name: 🏳[www.v2nodes.com] ss-
   type: ss
   server: 158.173.18.209
   port: 19999

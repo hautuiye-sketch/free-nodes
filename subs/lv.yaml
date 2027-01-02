@@ -12,7 +12,7 @@ proxies:
     path: /vless-wsfp=firefox
     headers:
       Host: onecloudstream.com
-- name: 🇷🇺RU_1|1.8MB/s
+- name: 🇷🇺RU_1|1.0MB/s
   type: vless
   server: 185.126.66.103
   port: 8444
@@ -21,13 +21,3 @@ proxies:
   network: tcp
   tls: true
   servername: ru-366-72e2.tunel-to-russia.site
-- name: 🇳🇴[www.v2nodes.com] vless-NO-1...
-  type: vless
-  server: 94.183.234.245
-  port: 443
-  udp: true
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  network: tcp
-  tls: true
-  servername: www.bing.com
-  flow: xtls-rprx-vision

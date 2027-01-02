@@ -1,15 +1,5 @@
 proxies:
-- name: '🇷🇺 俄罗斯 | RUS #1'
-  type: vless
-  server: 143.246.207.12
-  port: 8443
-  udp: true
-  uuid: afb9a21c-f774-4a20-a594-34b846194854
-  network: tcp
-  tls: true
-  servername: tg.aerthion.ru
-  flow: xtls-rprx-vision
-- name: 🇺🇸 美国 | USA
+- name: '🇺🇸 美国 | USA #11'
   type: vless
   server: areal6.greewebservices.ir
   port: 6465
@@ -18,6 +8,3 @@ proxies:
   network: tcp
   tls: true
   servername: play.googleapis.com
-  reality-opts:
-    public-key: 28Tvzbpj_mQ0Qeiie7xMAOUKdc6-a4GlvPy7y_Ww_WM
-    short-id: e3085d4fc679ba12

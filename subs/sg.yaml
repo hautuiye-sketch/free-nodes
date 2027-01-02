@@ -1,52 +1,4 @@
 proxies:
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  type: vless
-  server: 163.128.99.186
-  port: 443
-  udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  network: tcp
-  tls: false
-  servername: ''
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1627...
-  type: ss
-  server: 91.124.168.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 | SGP
-  type: vless
-  server: 18.136.202.250
-  port: 443
-  udp: true
-  uuid: 627d2f8b-732f-4089-9288-9eb48b9d3a39
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c
-    short-id: 183dc5f4be0abfb8
-- name: SG - zhuhai.uk
-  type: http
-  server: 66.42.49.247
-  port: 8443
-  udp: true
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
-  type: ss
-  server: 158.173.142.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   type: ss
   server: 149.88.107.47
@@ -54,6 +6,25 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1627...
+  type: ss
+  server: 91.124.168.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SG - zhuhai.uk
+  type: http
+  server: 185.250.38.135
+  port: 443
+  udp: true
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   type: vless
   server: 138.2.102.168
@@ -67,7 +38,7 @@ proxies:
     path: /
     headers:
       Host: 138.2.102.168
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   type: vless
   server: 66.90.116.135
   port: 443
@@ -77,16 +48,17 @@ proxies:
   tls: true
   servername: www.apple.com
   flow: xtls-rprx-vision
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  type: vless
-  server: 5.34.177.164
+- name: SG - zhuhai.uk 03
+  type: http
+  server: 213.35.107.110
   port: 443
   udp: true
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  network: tcp
-  tls: false
-  servername: ''
-- name: 🇸🇬 新加坡 | SGP
+- name: SG - zhuhai.uk 02
+  type: http
+  server: 154.26.138.249
+  port: 443
+  udp: true
+- name: '🇸🇬 新加坡 | SGP #2'
   type: vless
   server: sg-sg-003.superfast-vpn.com
   port: 443
@@ -96,9 +68,6 @@ proxies:
   tls: true
   servername: www.googletagmanager.com
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   type: vless
   server: specialforces.asia
@@ -108,7 +77,7 @@ proxies:
   network: tcp
   tls: true
   servername: m.zoom.us
-- name: 🇸🇬 新加坡 | SGP
+- name: '🇸🇬 新加坡 | SGP #1'
   type: vmess
   server: sg2.spread-dev.com
   port: 8443
@@ -123,8 +92,3 @@ proxies:
     path: /a596c1dbbd730/
     headers:
       Host: sg2.spread-dev.com
-- name: SG - zhuhai.uk 02
-  type: http
-  server: 38.55.192.122
-  port: 443
-  udp: true

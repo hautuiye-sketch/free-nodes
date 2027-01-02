@@ -1,5 +1,5 @@
 proxies:
-- name: 🇸🇦 SA_259
+- name: '🇸🇦 SA_259 #1'
   type: vless
   server: 130.94.120.81
   port: 443
@@ -9,6 +9,3 @@ proxies:
   tls: true
   servername: www.ubuntu.com
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
-    short-id: bab903504066c4ca

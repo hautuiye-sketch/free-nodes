@@ -6,23 +6,32 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭 瑞士 | CHE #1'
+- name: 🇨🇭CH_2|2.8MB/s
   type: vless
-  server: 178.83.209.16
+  server: 178.94.213.7
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: 🇨🇭[www.v2nodes.com] vless-CH-1...
+  flow: xtls-rprx-vision-udp443
+- name: 🏳[www.v2nodes.com] vless-
   type: vless
-  server: 178.83.209.97
+  server: 178.83.209.106
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: false
+  servername: ''
+- name: 🇨🇭CH_1|2.6MB/s
+  type: vless
+  server: 178.83.209.88
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   servername: cloudflare.com
-  flow: xtls-rprx-vision
+  flow: xtls-rprx-vision-udp443

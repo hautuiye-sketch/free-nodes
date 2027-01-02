@@ -1,20 +1,4 @@
 proxies:
-- name: '🇬🇧 英国 | GBR #1'
-  type: vless
-  server: 3.164.159.128
-  port: 443
-  udp: true
-  uuid: b2d2454a-3120-448e-8f5c-2cc02b9c39d8
-  network: tcp
-  tls: true
-  servername: cf15.gedipo.cyou
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
-  type: ss
-  server: 178.92.58.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   type: ss
   server: 54.36.209.221
@@ -22,16 +6,9 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: rvwD6ST56X0IqCVxinkkz7
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   type: ss
-  server: 38.109.228.149
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
-  type: ss
-  server: 167.17.64.87
+  server: 172.99.189.142
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -43,51 +20,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
+- name: '🏳[www.v2nodes.com] ss- #7'
   type: ss
-  server: 23.162.152.22
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
-  type: ss
-  server: 38.109.228.144
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
-  type: ss
-  server: 38.109.228.210
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
-  type: ss
-  server: 38.109.228.99
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  type: ss
-  server: 167.17.64.27
+  server: 178.92.58.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -102,6 +37,77 @@ proxies:
   tls: true
   servername: passport.yandex.ru
   flow: xtls-rprx-vision-udp443-udp443
+- name: 🇫🇷 法国 | FRA 2
+  type: vmess
+  server: 79.127.134.243
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
+  type: ss
+  server: 38.109.228.144
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
+  type: ss
+  server: 38.109.228.149
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] ss- #6'
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇫🇷 法国 | FRA #3'
+  type: ss
+  server: 79.127.134.243
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  type: ss
+  server: 38.109.228.210
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 | FRA
+  type: vmess
+  server: 38.109.228.106
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: 电报群：t.me/vvkj11
   type: vless
   server: 147.90.14.132
@@ -115,6 +121,13 @@ proxies:
     path: /ws?ip=147.90.14.132:443
     headers:
       Host: app-base-njw3ky.pages.dev
+- name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  type: ss
+  server: 38.109.228.99
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   type: ss
   server: 167.17.64.22
@@ -122,51 +135,30 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国+华盛顿Cogent通信公司
+- name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
   type: ss
-  server: 38.109.228.106
+  server: 23.162.152.22
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 | FRA
-  type: vmess
-  server: 38.109.228.106
-  port: 1270
+- name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  type: ss
+  server: 38.109.228.110
+  port: 19999
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
-- name: FR - zhuhai.uk 02
-  type: http
-  server: 51.15.185.53
-  port: 443
-  udp: true
-- name: '🇫🇷 法国 | FRA #1'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🏳[www.v2nodes.com] vless- #4'
   type: vless
-  server: drdrqex.omegagr.online
-  port: 8443
+  server: 62.210.91.2
+  port: 23576
   udp: true
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   network: tcp
-  tls: true
-  servername: drdrqex.omegagr.online
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FR - zhuhai.uk
-  type: anytls
-  server: ip5.934618.xyz
-  port: 55001
-  udp: true
-- name: '🏳[www.v2nodes.com] vless- #3'
+  tls: false
+  servername: ''
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   type: vless
   server: ov-france1.09vpn.com
   port: 80
@@ -179,21 +171,3 @@ proxies:
     path: /vless/
     headers:
       Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 | FRA
-  type: ss
-  server: 79.127.134.243
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 | FRA
-  type: vmess
-  server: 79.127.134.243
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''

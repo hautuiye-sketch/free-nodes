@@ -1,39 +1,43 @@
 proxies:
-- name: ❓Other_1|3.4MB/s
+- name: '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   type: ss
   server: 130.78.27.172
   port: 443
   udp: true
   cipher: chacha20-ietf-poly1305
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-- name: 免费VPN：tt.vg/FJOE2Mm
-  type: vless
-  server: 31.76.127.59
+- name: DE - zhuhai.uk
+  type: http
+  server: 213.109.163.119
   port: 443
   udp: true
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  type: ss
+  server: 152.233.20.235
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  type: trojan
+  server: 159.69.25.32
+  port: 2053
+  udp: true
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
   network: ws
-  tls: true
-  servername: v9-eim.pages.dev
   ws-opts:
-    path: /
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
     headers:
-      Host: v9-eim.pages.dev
-- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   type: ss
   server: 64.204.147.180
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '@prrofile_purple | ViP ⚡'
-  type: hysteria2
-  server: 179.61.138.145
-  port: 443
-  udp: true
-  password: ''
-  sni: de2.jey.cc.cd
-  skip-cert-verify: true
 - name: 停止更新，进群重新获取订阅
   type: vless
   server: 130.17.13.115
@@ -47,52 +51,19 @@ proxies:
     path: /ws?ip=130.17.13.115:443
     headers:
       Host: app-base-njw3ky.pages.dev
-- name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
-  type: ss
-  server: 152.233.20.235
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇩🇪 德国 | DEU #5'
+- name: 免费VPN：tt.vg/FJOE2Mm
   type: vless
-  server: 84.21.189.167
-  port: 8443
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  network: tcp
-  tls: true
-  servername: de3.relaysurf.icu
-- name: '🇩🇪 德国 | DEU #10'
-  type: vless
-  server: 178.214.109.32
+  server: 31.76.127.59
   port: 443
   udp: true
-  uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
-  network: tcp
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  network: ws
   tls: true
-  servername: s4z21lap4a.mail.ru
-  flow: xtls-rprx-vision
-- name: DE - zhuhai.uk
-  type: vless
-  server: 31.70.206.203
-  port: 443
-  udp: true
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
-  network: tcp
-  tls: true
-  servername: ''
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-- name: '🇩🇪 德国 | DEU #12'
-  type: ss
-  server: 47.245.174.186
-  port: 443
-  udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  servername: v9-eim.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
 - name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   type: ss
   server: 95.177.109.35
@@ -100,20 +71,15 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
-  type: trojan
-  server: 159.69.25.32
-  port: 2053
+- name: '@prrofile_purple | ViP ⚡'
+  type: hysteria2
+  server: 179.61.138.145
+  port: 443
   udp: true
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  password: ''
+  sni: de2.jey.cc.cd
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-    headers:
-      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-- name: 🇩🇪 德国 | DEU
+- name: '🇩🇪 德国 | DEU #2'
   type: vless
   server: static5.cnavippanel.com
   port: 6655
@@ -122,47 +88,22 @@ proxies:
   network: tcp
   tls: true
   servername: tgju.org
+- name: DE - zhuhai.uk 02
+  type: vless
+  server: static1.berluno.ir
+  port: 1155
+  udp: true
+  uuid: 03db478b-737a-46e2-9da4-914c474fd6a6
+  network: tcp
+  tls: true
+  servername: ''
   reality-opts:
     public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
     short-id: 6ab3373ea7da156f
-- name: DE - zhuhai.uk 02
-  type: http
-  server: 167.172.172.190
+- name: 德国|@ripaojiedian
+  type: ss
+  server: a-3f5364904830.cuivert.ir
   port: 443
   udp: true
-- name: '🇩🇪 德国 | DEU #11'
-  type: vless
-  server: img.lumenassets.top
-  port: 443
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  network: tcp
-  tls: true
-  servername: img.lumenassets.top
-- name: '🇩🇪 德国 | DEU #14'
-  type: vless
-  server: grs2.camellora1.ir
-  port: 80
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  network: tcp
-  tls: false
-  servername: ''
-- name: '🇩🇪 德国 | DEU #19'
-  type: vless
-  server: grs3.camellora1.ir
-  port: 80
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  network: tcp
-  tls: false
-  servername: ''
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  type: vless
-  server: g-input-1.kryvento.ir
-  port: 443
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  network: tcp
-  tls: true
-  servername: g-output-1.kryvento.ir
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo

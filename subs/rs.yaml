@@ -1,0 +1,11 @@
+proxies:
+- name: 🇩🇪DE_4|1.7MB/s
+  type: vless
+  server: 87.86.210.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision-udp443

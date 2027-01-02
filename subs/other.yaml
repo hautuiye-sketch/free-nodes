@@ -20,12 +20,3 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇰🇿[www.v2nodes.com] vless-KZ-1...
-  type: vless
-  server: 2.27.130.64
-  port: 443
-  udp: true
-  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-  network: tcp
-  tls: false
-  servername: ''

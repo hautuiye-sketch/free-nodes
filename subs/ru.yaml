@@ -1,5 +1,5 @@
 proxies:
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+- name: '🇧🇷 巴西 | BRA #4'
   type: vless
   server: 201.24.113.15
   port: 7443
@@ -12,46 +12,3 @@ proxies:
     path: /apifp=chrome
     headers:
       Host: rockdash113.argonaft2.online
-- name: '🇩🇪 德国 | DEU #8'
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: tcp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-- name: '🇩🇪 德国 | DEU #16'
-  type: vless
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: tcp
-  tls: true
-  servername: stream.study.golangwikito.cfd
-- name: '@monix_shop8 🇰🇿'
-  type: hysteria2
-  server: 84.38.185.57
-  port: 443
-  udp: true
-  password: ''
-  sni: kz2.lumacache.com
-  skip-cert-verify: true
-- name: '@monix_shop8 🇺🇸'
-  type: hysteria2
-  server: 84.38.185.57
-  port: 443
-  udp: true
-  password: ''
-  sni: us3.lumacache.com
-  skip-cert-verify: true
-- name: '🇩🇪 德国 | DEU #6'
-  type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  network: tcp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
